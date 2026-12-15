@@ -1,25 +1,25 @@
 {
- "updated_kst": "2026-12-15 16:16",
+ "updated_kst": "2026-12-16 05:13",
  "latest": {
-  "run_id": "49486420030",
+  "run_id": "49636846142",
   "mode": "cards",
-  "dry_run": true,
-  "started_kst": "2026-12-15 15:16",
-  "finished_kst": "2026-12-15 16:16",
-  "result": "test",
-  "summary": "시험 기록 (게시 안 함)",
+  "dry_run": false,
+  "started_kst": "2026-12-16 05:13",
+  "finished_kst": "2026-12-16 05:13",
+  "result": "nothing",
+  "summary": "끝난 경기 없음 (진행 중 2경기)",
   "notes": [],
   "posted": []
  },
  "runs": [
   {
-   "run_id": "49486420030",
+   "run_id": "49636846142",
    "mode": "cards",
-   "dry_run": true,
-   "started_kst": "2026-12-15 15:16",
-   "finished_kst": "2026-12-15 16:16",
-   "result": "test",
-   "summary": "시험 기록 (게시 안 함)",
+   "dry_run": false,
+   "started_kst": "2026-12-16 05:13",
+   "finished_kst": "2026-12-16 05:13",
+   "result": "nothing",
+   "summary": "끝난 경기 없음 (진행 중 2경기)",
    "notes": [],
    "posted": []
   }
