@@ -1,0 +1,59 @@
+{
+ "updated_kst": "2026-12-15 16:12",
+ "latest": {
+  "run_id": "49485844362",
+  "mode": "cards",
+  "dry_run": true,
+  "started_kst": "2026-12-15 15:12",
+  "finished_kst": "2026-12-15 16:12",
+  "result": "posted",
+  "summary": "카드 2장 올림",
+  "notes": [
+   "사진 못 찾아 다시 시도할 경기 1개",
+   "다음 실행 대기 1개"
+  ],
+  "posted": [
+   {
+    "kind": "card",
+    "title": "MIL 104 @ DAL 119",
+    "instagram": "https://www.instagram.com/p/Dg9XpIkDa1V/",
+    "threads": "https://www.threads.com/@nba.sosick/post/Dg9Xmksm5gy"
+   },
+   {
+    "kind": "card",
+    "title": "MIN 119 @ UTAH 115",
+    "instagram": "https://www.instagram.com/p/Dg9Y5imF2j-/",
+    "threads": "https://www.threads.com/@nba.sosick/post/Dg9Y2z_kVry"
+   }
+  ]
+ },
+ "runs": [
+  {
+   "run_id": "49485844362",
+   "mode": "cards",
+   "dry_run": true,
+   "started_kst": "2026-12-15 15:12",
+   "finished_kst": "2026-12-15 16:12",
+   "result": "posted",
+   "summary": "카드 2장 올림",
+   "notes": [
+    "사진 못 찾아 다시 시도할 경기 1개",
+    "다음 실행 대기 1개"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "MIL 104 @ DAL 119",
+     "instagram": "https://www.instagram.com/p/Dg9XpIkDa1V/",
+     "threads": "https://www.threads.com/@nba.sosick/post/Dg9Xmksm5gy"
+    },
+    {
+     "kind": "card",
+     "title": "MIN 119 @ UTAH 115",
+     "instagram": "https://www.instagram.com/p/Dg9Y5imF2j-/",
+     "threads": "https://www.threads.com/@nba.sosick/post/Dg9Y2z_kVry"
+    }
+   ]
+  }
+ ]
+}
