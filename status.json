@@ -1,22 +1,15 @@
 {
- "updated_kst": "2026-12-16 21:18",
+ "updated_kst": "2026-12-16 21:21",
  "latest": {
-  "run_id": "49794358066",
-  "mode": "cards",
+  "run_id": "49795280263",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-16 21:16",
-  "finished_kst": "2026-12-16 21:18",
-  "result": "posted",
-  "summary": "카드 1장 올림",
+  "started_kst": "2026-12-16 21:21",
+  "finished_kst": "2026-12-16 21:21",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "DEN 120 @ POR 111",
-    "instagram": "https://www.instagram.com/p/DhAlazfl0Rv/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhAlYGnlXqX"
-   }
-  ]
+  "posted": []
  },
  "runs": [
   {
@@ -208,6 +201,17 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhAlYGnlXqX"
     }
    ]
+  },
+  {
+   "run_id": "49795280263",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-16 21:21",
+   "finished_kst": "2026-12-16 21:21",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [],
+   "posted": []
   }
  ]
 }
