@@ -1,14 +1,17 @@
 {
- "updated_kst": "2026-12-16 12:13",
+ "updated_kst": "2026-12-16 13:03",
  "latest": {
-  "run_id": "49708115375",
-  "mode": "highlights",
+  "run_id": "49715027950",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-16 12:13",
-  "finished_kst": "2026-12-16 12:13",
+  "started_kst": "2026-12-16 13:03",
+  "finished_kst": "2026-12-16 13:03",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [],
+  "summary": "이번엔 올린 것 없음",
+  "notes": [
+   "사진 못 찾아 다시 시도할 경기 1개",
+   "아직 진행 중 1경기"
+  ],
   "posted": []
  },
  "runs": [
@@ -98,6 +101,20 @@
    "result": "nothing",
    "summary": "올릴 만한 하이라이트 없음",
    "notes": [],
+   "posted": []
+  },
+  {
+   "run_id": "49715027950",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-16 13:03",
+   "finished_kst": "2026-12-16 13:03",
+   "result": "nothing",
+   "summary": "이번엔 올린 것 없음",
+   "notes": [
+    "사진 못 찾아 다시 시도할 경기 1개",
+    "아직 진행 중 1경기"
+   ],
    "posted": []
   }
  ]
