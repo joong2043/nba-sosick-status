@@ -1,24 +1,17 @@
 {
- "updated_kst": "2026-12-16 14:05",
+ "updated_kst": "2026-12-16 14:13",
  "latest": {
-  "run_id": "49723167183",
-  "mode": "cards",
+  "run_id": "49724568423",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-16 14:03",
-  "finished_kst": "2026-12-16 14:05",
-  "result": "posted",
-  "summary": "카드 1장 올림",
+  "started_kst": "2026-12-16 14:13",
+  "finished_kst": "2026-12-16 14:13",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "아직 진행 중 1경기"
+   "점수 매긴 후보 4개, 최고 60점 (장면 30 / 선수 28 / 상황 0 / 팀 2 / 이야기 0): 터치 패스에서 이어진 코너 3점, 평범한 어시스트"
   ],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "SA 117 @ CLE 113",
-    "instagram": "https://www.instagram.com/p/Dg_z6__jcrx/",
-    "threads": "https://www.threads.com/@nba.sosick/post/Dg_z4y_EQtw"
-   }
-  ]
+  "posted": []
  },
  "runs": [
   {
@@ -155,6 +148,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/Dg_z4y_EQtw"
     }
    ]
+  },
+  {
+   "run_id": "49724568423",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-16 14:13",
+   "finished_kst": "2026-12-16 14:13",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "점수 매긴 후보 4개, 최고 60점 (장면 30 / 선수 28 / 상황 0 / 팀 2 / 이야기 0): 터치 패스에서 이어진 코너 3점, 평범한 어시스트"
+   ],
+   "posted": []
   }
  ]
 }
