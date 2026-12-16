@@ -1,17 +1,24 @@
 {
- "updated_kst": "2026-12-16 13:16",
+ "updated_kst": "2026-12-16 14:05",
  "latest": {
-  "run_id": "49716415995",
-  "mode": "highlights",
+  "run_id": "49723167183",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-16 13:13",
-  "finished_kst": "2026-12-16 13:16",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "started_kst": "2026-12-16 14:03",
+  "finished_kst": "2026-12-16 14:05",
+  "result": "posted",
+  "summary": "카드 1장 올림",
   "notes": [
-   "점수 매긴 후보 2개, 최고 81점 (장면 33 / 선수 28 / 상황 9 / 팀 6 / 이야기 5): 웸반야마 앨리웁 덩크"
+   "아직 진행 중 1경기"
   ],
-  "posted": []
+  "posted": [
+   {
+    "kind": "card",
+    "title": "SA 117 @ CLE 113",
+    "instagram": "https://www.instagram.com/p/Dg_z6__jcrx/",
+    "threads": "https://www.threads.com/@nba.sosick/post/Dg_z4y_EQtw"
+   }
+  ]
  },
  "runs": [
   {
@@ -128,6 +135,26 @@
     "점수 매긴 후보 2개, 최고 81점 (장면 33 / 선수 28 / 상황 9 / 팀 6 / 이야기 5): 웸반야마 앨리웁 덩크"
    ],
    "posted": []
+  },
+  {
+   "run_id": "49723167183",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-16 14:03",
+   "finished_kst": "2026-12-16 14:05",
+   "result": "posted",
+   "summary": "카드 1장 올림",
+   "notes": [
+    "아직 진행 중 1경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "SA 117 @ CLE 113",
+     "instagram": "https://www.instagram.com/p/Dg_z6__jcrx/",
+     "threads": "https://www.threads.com/@nba.sosick/post/Dg_z4y_EQtw"
+    }
+   ]
   }
  ]
 }
