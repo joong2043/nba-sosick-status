@@ -1,16 +1,14 @@
 {
- "updated_kst": "2026-12-16 15:03",
+ "updated_kst": "2026-12-16 15:13",
  "latest": {
-  "run_id": "49731455334",
-  "mode": "cards",
+  "run_id": "49732912794",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-16 15:03",
-  "finished_kst": "2026-12-16 15:03",
+  "started_kst": "2026-12-16 15:13",
+  "finished_kst": "2026-12-16 15:13",
   "result": "nothing",
-  "summary": "오늘 올릴 카드 다 올림",
-  "notes": [
-   "아직 진행 중 1경기"
-  ],
+  "summary": "올릴 만한 하이라이트 없음",
+  "notes": [],
   "posted": []
  },
  "runs": [
@@ -173,6 +171,17 @@
    "notes": [
     "아직 진행 중 1경기"
    ],
+   "posted": []
+  },
+  {
+   "run_id": "49732912794",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-16 15:13",
+   "finished_kst": "2026-12-16 15:13",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [],
    "posted": []
   }
  ]
