@@ -1,17 +1,25 @@
 {
- "updated_kst": "2026-12-17 14:18",
+ "updated_kst": "2026-12-17 15:07",
  "latest": {
-  "run_id": "49981864365",
-  "mode": "highlights",
+  "run_id": "49988633117",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-17 14:17",
-  "finished_kst": "2026-12-17 14:18",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "started_kst": "2026-12-17 15:03",
+  "finished_kst": "2026-12-17 15:07",
+  "result": "posted",
+  "summary": "카드 1장 올림",
   "notes": [
-   "최고: 라멜로 추격 3점 76점 (장면 30 / 선수 28 / 상황 12 / 팀 4 / 이야기 2), 점수 매긴 후보 7개"
+   "사진 못 찾아 다시 시도할 경기 2개",
+   "다음 실행 대기 2개"
   ],
-  "posted": []
+  "posted": [
+   {
+    "kind": "card",
+    "title": "LAL 121 @ MIN 118",
+    "instagram": "https://www.instagram.com/p/DhCfwHaG4MY/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhCfuJ9lgpm"
+   }
+  ]
  },
  "runs": [
   {
@@ -421,6 +429,27 @@
     "최고: 라멜로 추격 3점 76점 (장면 30 / 선수 28 / 상황 12 / 팀 4 / 이야기 2), 점수 매긴 후보 7개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "49988633117",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-17 15:03",
+   "finished_kst": "2026-12-17 15:07",
+   "result": "posted",
+   "summary": "카드 1장 올림",
+   "notes": [
+    "사진 못 찾아 다시 시도할 경기 2개",
+    "다음 실행 대기 2개"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "LAL 121 @ MIN 118",
+     "instagram": "https://www.instagram.com/p/DhCfwHaG4MY/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhCfuJ9lgpm"
+    }
+   ]
   }
  ]
 }
