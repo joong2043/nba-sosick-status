@@ -1,22 +1,42 @@
 {
- "updated_kst": "2026-12-17 12:34",
+ "updated_kst": "2026-12-17 13:19",
  "latest": {
-  "run_id": "49965742809",
-  "mode": "highlights",
+  "run_id": "49972537393",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-17 12:30",
-  "finished_kst": "2026-12-17 12:34",
+  "started_kst": "2026-12-17 13:03",
+  "finished_kst": "2026-12-17 13:19",
   "result": "posted",
-  "summary": "하이라이트 1개 올림",
+  "summary": "카드 4장 올림",
   "notes": [
-   "최고: 야니스 앨리웁 덩크 81점 (장면 33 / 선수 35 / 상황 9 / 팀 4 / 이야기 0), 점수 매긴 후보 38개"
+   "사진 못 찾아 다시 시도할 경기 2개",
+   "다음 실행 대기 3개",
+   "아직 진행 중 1경기"
   ],
   "posted": [
    {
-    "kind": "highlight",
-    "title": "마이애미 106 @ 멤피스 110 (17.2 - 4th)",
-    "instagram": "https://www.instagram.com/reel/DhCOROiuLXa/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhCOKdFO7Ip"
+    "kind": "card",
+    "title": "PHX 120 @ DET 108",
+    "instagram": "https://www.instagram.com/p/DhCMfnTjeqM/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhCMcvwjG7E"
+   },
+   {
+    "kind": "card",
+    "title": "GS 106 @ IND 129",
+    "instagram": "https://www.instagram.com/p/DhCNvxxmgrv/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhCNsvtDKYx"
+   },
+   {
+    "kind": "card",
+    "title": "DAL 124 @ BKN 118",
+    "instagram": "https://www.instagram.com/p/DhCTeIejan0/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhCTbW1FPxw"
+   },
+   {
+    "kind": "card",
+    "title": "SA 106 @ TOR 93",
+    "instagram": "https://www.instagram.com/p/DhCSMz1HZYS/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhCSKIYlLZm"
    }
   ]
  },
@@ -320,6 +340,46 @@
      "title": "마이애미 106 @ 멤피스 110 (17.2 - 4th)",
      "instagram": "https://www.instagram.com/reel/DhCOROiuLXa/",
      "threads": "https://www.threads.com/@nba.sosick/post/DhCOKdFO7Ip"
+    }
+   ]
+  },
+  {
+   "run_id": "49972537393",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-17 13:03",
+   "finished_kst": "2026-12-17 13:19",
+   "result": "posted",
+   "summary": "카드 4장 올림",
+   "notes": [
+    "사진 못 찾아 다시 시도할 경기 2개",
+    "다음 실행 대기 3개",
+    "아직 진행 중 1경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "PHX 120 @ DET 108",
+     "instagram": "https://www.instagram.com/p/DhCMfnTjeqM/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhCMcvwjG7E"
+    },
+    {
+     "kind": "card",
+     "title": "GS 106 @ IND 129",
+     "instagram": "https://www.instagram.com/p/DhCNvxxmgrv/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhCNsvtDKYx"
+    },
+    {
+     "kind": "card",
+     "title": "DAL 124 @ BKN 118",
+     "instagram": "https://www.instagram.com/p/DhCTeIejan0/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhCTbW1FPxw"
+    },
+    {
+     "kind": "card",
+     "title": "SA 106 @ TOR 93",
+     "instagram": "https://www.instagram.com/p/DhCSMz1HZYS/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhCSKIYlLZm"
     }
    ]
   }
