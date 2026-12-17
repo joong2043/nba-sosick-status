@@ -1,35 +1,22 @@
 {
- "updated_kst": "2026-12-17 12:29",
+ "updated_kst": "2026-12-17 12:34",
  "latest": {
-  "run_id": "49964340144",
-  "mode": "cards",
+  "run_id": "49965742809",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-17 12:03",
-  "finished_kst": "2026-12-17 12:29",
+  "started_kst": "2026-12-17 12:30",
+  "finished_kst": "2026-12-17 12:34",
   "result": "posted",
-  "summary": "카드 3장 올림",
+  "summary": "하이라이트 1개 올림",
   "notes": [
-   "다음 실행 대기 1개",
-   "아직 진행 중 4경기"
+   "최고: 야니스 앨리웁 덩크 81점 (장면 33 / 선수 35 / 상황 9 / 팀 4 / 이야기 0), 점수 매긴 후보 38개"
   ],
   "posted": [
    {
-    "kind": "card",
-    "title": "WSH 114 @ BOS 119",
-    "instagram": "https://www.instagram.com/p/DhCLP1Uj__8/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhCLMzFDKTR"
-   },
-   {
-    "kind": "card",
-    "title": "PHX 120 @ DET 108",
-    "instagram": "https://www.instagram.com/p/DhCMfnTjeqM/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhCMcvwjG7E"
-   },
-   {
-    "kind": "card",
-    "title": "GS 106 @ IND 129",
-    "instagram": "https://www.instagram.com/p/DhCNvxxmgrv/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhCNsvtDKYx"
+    "kind": "highlight",
+    "title": "마이애미 106 @ 멤피스 110 (17.2 - 4th)",
+    "instagram": "https://www.instagram.com/reel/DhCOROiuLXa/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhCOKdFO7Ip"
    }
   ]
  },
@@ -313,6 +300,26 @@
      "title": "GS 106 @ IND 129",
      "instagram": "https://www.instagram.com/p/DhCNvxxmgrv/",
      "threads": "https://www.threads.com/@nba.sosick/post/DhCNsvtDKYx"
+    }
+   ]
+  },
+  {
+   "run_id": "49965742809",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-17 12:30",
+   "finished_kst": "2026-12-17 12:34",
+   "result": "posted",
+   "summary": "하이라이트 1개 올림",
+   "notes": [
+    "최고: 야니스 앨리웁 덩크 81점 (장면 33 / 선수 35 / 상황 9 / 팀 4 / 이야기 0), 점수 매긴 후보 38개"
+   ],
+   "posted": [
+    {
+     "kind": "highlight",
+     "title": "마이애미 106 @ 멤피스 110 (17.2 - 4th)",
+     "instagram": "https://www.instagram.com/reel/DhCOROiuLXa/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhCOKdFO7Ip"
     }
    ]
   }
