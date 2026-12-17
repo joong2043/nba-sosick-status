@@ -1,17 +1,30 @@
 {
- "updated_kst": "2026-12-17 15:14",
+ "updated_kst": "2026-12-17 16:21",
  "latest": {
-  "run_id": "49990063602",
-  "mode": "highlights",
+  "run_id": "49997827315",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-17 15:13",
-  "finished_kst": "2026-12-17 15:14",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "started_kst": "2026-12-17 16:07",
+  "finished_kst": "2026-12-17 16:21",
+  "result": "posted",
+  "summary": "카드 2장 올림",
   "notes": [
-   "최고: 라멜로 경기 막판 마지막 3점 시도가 블락당함 (득점 아님) 58점 (장면 12 / 선수 28 / 상황 12 / 팀 4 / 이야기 2), 점수 매긴 후보 1개"
+   "다음 실행 대기 2개"
   ],
-  "posted": []
+  "posted": [
+   {
+    "kind": "card",
+    "title": "SAC 102 @ OKC 113",
+    "instagram": "https://www.instagram.com/p/DhCnD3cD50I/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhCnA6nFoUI"
+   },
+   {
+    "kind": "card",
+    "title": "MIL 111 @ HOU 122",
+    "instagram": "https://www.instagram.com/p/DhCoT_8oChP/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhCoRHmlsQo"
+   }
+  ]
  },
  "runs": [
   {
@@ -455,6 +468,32 @@
     "최고: 라멜로 경기 막판 마지막 3점 시도가 블락당함 (득점 아님) 58점 (장면 12 / 선수 28 / 상황 12 / 팀 4 / 이야기 2), 점수 매긴 후보 1개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "49997827315",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-17 16:07",
+   "finished_kst": "2026-12-17 16:21",
+   "result": "posted",
+   "summary": "카드 2장 올림",
+   "notes": [
+    "다음 실행 대기 2개"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "SAC 102 @ OKC 113",
+     "instagram": "https://www.instagram.com/p/DhCnD3cD50I/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhCnA6nFoUI"
+    },
+    {
+     "kind": "card",
+     "title": "MIL 111 @ HOU 122",
+     "instagram": "https://www.instagram.com/p/DhCoT_8oChP/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhCoRHmlsQo"
+    }
+   ]
   }
  ]
 }
