@@ -1,42 +1,22 @@
 {
- "updated_kst": "2026-12-17 13:19",
+ "updated_kst": "2026-12-17 13:24",
  "latest": {
-  "run_id": "49972537393",
-  "mode": "cards",
+  "run_id": "49973901049",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-17 13:03",
-  "finished_kst": "2026-12-17 13:19",
+  "started_kst": "2026-12-17 13:20",
+  "finished_kst": "2026-12-17 13:24",
   "result": "posted",
-  "summary": "카드 4장 올림",
+  "summary": "하이라이트 1개 올림",
   "notes": [
-   "사진 못 찾아 다시 시도할 경기 2개",
-   "다음 실행 대기 3개",
-   "아직 진행 중 1경기"
+   "최고: 브런슨 자이언 위로 역전 득점 84점 (장면 36 / 선수 28 / 상황 12 / 팀 6 / 이야기 2), 점수 매긴 후보 9개"
   ],
   "posted": [
    {
-    "kind": "card",
-    "title": "PHX 120 @ DET 108",
-    "instagram": "https://www.instagram.com/p/DhCMfnTjeqM/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhCMcvwjG7E"
-   },
-   {
-    "kind": "card",
-    "title": "GS 106 @ IND 129",
-    "instagram": "https://www.instagram.com/p/DhCNvxxmgrv/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhCNsvtDKYx"
-   },
-   {
-    "kind": "card",
-    "title": "DAL 124 @ BKN 118",
-    "instagram": "https://www.instagram.com/p/DhCTeIejan0/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhCTbW1FPxw"
-   },
-   {
-    "kind": "card",
-    "title": "SA 106 @ TOR 93",
-    "instagram": "https://www.instagram.com/p/DhCSMz1HZYS/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhCSKIYlLZm"
+    "kind": "highlight",
+    "title": "뉴욕 114 @ 뉴올리언스 113 (Final)",
+    "instagram": "https://www.instagram.com/reel/DhCUCCLJa5k/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhCT6Iyo2Vu"
    }
   ]
  },
@@ -380,6 +360,26 @@
      "title": "SA 106 @ TOR 93",
      "instagram": "https://www.instagram.com/p/DhCSMz1HZYS/",
      "threads": "https://www.threads.com/@nba.sosick/post/DhCSKIYlLZm"
+    }
+   ]
+  },
+  {
+   "run_id": "49973901049",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-17 13:20",
+   "finished_kst": "2026-12-17 13:24",
+   "result": "posted",
+   "summary": "하이라이트 1개 올림",
+   "notes": [
+    "최고: 브런슨 자이언 위로 역전 득점 84점 (장면 36 / 선수 28 / 상황 12 / 팀 6 / 이야기 2), 점수 매긴 후보 9개"
+   ],
+   "posted": [
+    {
+     "kind": "highlight",
+     "title": "뉴욕 114 @ 뉴올리언스 113 (Final)",
+     "instagram": "https://www.instagram.com/reel/DhCUCCLJa5k/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhCT6Iyo2Vu"
     }
    ]
   }
