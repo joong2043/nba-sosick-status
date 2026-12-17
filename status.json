@@ -1,25 +1,17 @@
 {
- "updated_kst": "2026-12-17 15:07",
+ "updated_kst": "2026-12-17 15:14",
  "latest": {
-  "run_id": "49988633117",
-  "mode": "cards",
+  "run_id": "49990063602",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-17 15:03",
-  "finished_kst": "2026-12-17 15:07",
-  "result": "posted",
-  "summary": "카드 1장 올림",
+  "started_kst": "2026-12-17 15:13",
+  "finished_kst": "2026-12-17 15:14",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "사진 못 찾아 다시 시도할 경기 2개",
-   "다음 실행 대기 2개"
+   "최고: 라멜로 경기 막판 마지막 3점 시도가 블락당함 (득점 아님) 58점 (장면 12 / 선수 28 / 상황 12 / 팀 4 / 이야기 2), 점수 매긴 후보 1개"
   ],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "LAL 121 @ MIN 118",
-    "instagram": "https://www.instagram.com/p/DhCfwHaG4MY/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhCfuJ9lgpm"
-   }
-  ]
+  "posted": []
  },
  "runs": [
   {
@@ -450,6 +442,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhCfuJ9lgpm"
     }
    ]
+  },
+  {
+   "run_id": "49990063602",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-17 15:13",
+   "finished_kst": "2026-12-17 15:14",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 라멜로 경기 막판 마지막 3점 시도가 블락당함 (득점 아님) 58점 (장면 12 / 선수 28 / 상황 12 / 팀 4 / 이야기 2), 점수 매긴 후보 1개"
+   ],
+   "posted": []
   }
  ]
 }
