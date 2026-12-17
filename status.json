@@ -1,16 +1,14 @@
 {
- "updated_kst": "2026-12-17 10:14",
+ "updated_kst": "2026-12-17 11:03",
  "latest": {
-  "run_id": "49948594768",
-  "mode": "highlights",
+  "run_id": "49955926198",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-17 10:13",
-  "finished_kst": "2026-12-17 10:14",
+  "started_kst": "2026-12-17 11:03",
+  "finished_kst": "2026-12-17 11:03",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [
-   "최고: 테이텀 스틸에서 이어진 3점 73점 (장면 30 / 선수 35 / 상황 2 / 팀 6 / 이야기 0), 점수 매긴 후보 26개"
-  ],
+  "summary": "끝난 경기 없음 (진행 중 13경기)",
+  "notes": [],
   "posted": []
  },
  "runs": [
@@ -237,6 +235,17 @@
    "notes": [
     "최고: 테이텀 스틸에서 이어진 3점 73점 (장면 30 / 선수 35 / 상황 2 / 팀 6 / 이야기 0), 점수 매긴 후보 26개"
    ],
+   "posted": []
+  },
+  {
+   "run_id": "49955926198",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-17 11:03",
+   "finished_kst": "2026-12-17 11:03",
+   "result": "nothing",
+   "summary": "끝난 경기 없음 (진행 중 13경기)",
+   "notes": [],
    "posted": []
   }
  ]
