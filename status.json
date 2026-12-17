@@ -1,14 +1,16 @@
 {
- "updated_kst": "2026-12-17 11:03",
+ "updated_kst": "2026-12-17 11:14",
  "latest": {
-  "run_id": "49955926198",
-  "mode": "cards",
+  "run_id": "49957376979",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-17 11:03",
-  "finished_kst": "2026-12-17 11:03",
+  "started_kst": "2026-12-17 11:13",
+  "finished_kst": "2026-12-17 11:14",
   "result": "nothing",
-  "summary": "끝난 경기 없음 (진행 중 13경기)",
-  "notes": [],
+  "summary": "올릴 만한 하이라이트 없음",
+  "notes": [
+   "최고: 듀란트 앨리웁 덩크 72점 (장면 33 / 선수 35 / 상황 0 / 팀 4 / 이야기 0), 점수 매긴 후보 36개"
+  ],
   "posted": []
  },
  "runs": [
@@ -246,6 +248,19 @@
    "result": "nothing",
    "summary": "끝난 경기 없음 (진행 중 13경기)",
    "notes": [],
+   "posted": []
+  },
+  {
+   "run_id": "49957376979",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-17 11:13",
+   "finished_kst": "2026-12-17 11:14",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 듀란트 앨리웁 덩크 72점 (장면 33 / 선수 35 / 상황 0 / 팀 4 / 이야기 0), 점수 매긴 후보 36개"
+   ],
    "posted": []
   }
  ]
