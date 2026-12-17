@@ -1,17 +1,37 @@
 {
- "updated_kst": "2026-12-17 11:14",
+ "updated_kst": "2026-12-17 12:29",
  "latest": {
-  "run_id": "49957376979",
-  "mode": "highlights",
+  "run_id": "49964340144",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-17 11:13",
-  "finished_kst": "2026-12-17 11:14",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "started_kst": "2026-12-17 12:03",
+  "finished_kst": "2026-12-17 12:29",
+  "result": "posted",
+  "summary": "카드 3장 올림",
   "notes": [
-   "최고: 듀란트 앨리웁 덩크 72점 (장면 33 / 선수 35 / 상황 0 / 팀 4 / 이야기 0), 점수 매긴 후보 36개"
+   "다음 실행 대기 1개",
+   "아직 진행 중 4경기"
   ],
-  "posted": []
+  "posted": [
+   {
+    "kind": "card",
+    "title": "WSH 114 @ BOS 119",
+    "instagram": "https://www.instagram.com/p/DhCLP1Uj__8/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhCLMzFDKTR"
+   },
+   {
+    "kind": "card",
+    "title": "PHX 120 @ DET 108",
+    "instagram": "https://www.instagram.com/p/DhCMfnTjeqM/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhCMcvwjG7E"
+   },
+   {
+    "kind": "card",
+    "title": "GS 106 @ IND 129",
+    "instagram": "https://www.instagram.com/p/DhCNvxxmgrv/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhCNsvtDKYx"
+   }
+  ]
  },
  "runs": [
   {
@@ -262,6 +282,39 @@
     "최고: 듀란트 앨리웁 덩크 72점 (장면 33 / 선수 35 / 상황 0 / 팀 4 / 이야기 0), 점수 매긴 후보 36개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "49964340144",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-17 12:03",
+   "finished_kst": "2026-12-17 12:29",
+   "result": "posted",
+   "summary": "카드 3장 올림",
+   "notes": [
+    "다음 실행 대기 1개",
+    "아직 진행 중 4경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "WSH 114 @ BOS 119",
+     "instagram": "https://www.instagram.com/p/DhCLP1Uj__8/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhCLMzFDKTR"
+    },
+    {
+     "kind": "card",
+     "title": "PHX 120 @ DET 108",
+     "instagram": "https://www.instagram.com/p/DhCMfnTjeqM/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhCMcvwjG7E"
+    },
+    {
+     "kind": "card",
+     "title": "GS 106 @ IND 129",
+     "instagram": "https://www.instagram.com/p/DhCNvxxmgrv/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhCNsvtDKYx"
+    }
+   ]
   }
  ]
 }
