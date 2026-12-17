@@ -1,22 +1,35 @@
 {
- "updated_kst": "2026-12-17 13:24",
+ "updated_kst": "2026-12-17 14:17",
  "latest": {
-  "run_id": "49973901049",
-  "mode": "highlights",
+  "run_id": "49980484170",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-17 13:20",
-  "finished_kst": "2026-12-17 13:24",
+  "started_kst": "2026-12-17 14:03",
+  "finished_kst": "2026-12-17 14:17",
   "result": "posted",
-  "summary": "하이라이트 1개 올림",
+  "summary": "카드 3장 올림",
   "notes": [
-   "최고: 브런슨 자이언 위로 역전 득점 84점 (장면 36 / 선수 28 / 상황 12 / 팀 6 / 이야기 2), 점수 매긴 후보 9개"
+   "사진 못 찾아 다시 시도할 경기 2개",
+   "다음 실행 대기 2개"
   ],
   "posted": [
    {
-    "kind": "highlight",
-    "title": "뉴욕 114 @ 뉴올리언스 113 (Final)",
-    "instagram": "https://www.instagram.com/reel/DhCUCCLJa5k/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhCT6Iyo2Vu"
+    "kind": "card",
+    "title": "DAL 124 @ BKN 118",
+    "instagram": "https://www.instagram.com/p/DhCTeIejan0/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhCTbW1FPxw"
+   },
+   {
+    "kind": "card",
+    "title": "MIA 106 @ MEM 113",
+    "instagram": "https://www.instagram.com/p/DhCY0WAGh2R/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhCYygDkSu9"
+   },
+   {
+    "kind": "card",
+    "title": "NY 114 @ NO 113",
+    "instagram": "https://www.instagram.com/p/DhCaFwaGlyU/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhCaCw2DreM"
    }
   ]
  },
@@ -380,6 +393,39 @@
      "title": "뉴욕 114 @ 뉴올리언스 113 (Final)",
      "instagram": "https://www.instagram.com/reel/DhCUCCLJa5k/",
      "threads": "https://www.threads.com/@nba.sosick/post/DhCT6Iyo2Vu"
+    }
+   ]
+  },
+  {
+   "run_id": "49980484170",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-17 14:03",
+   "finished_kst": "2026-12-17 14:17",
+   "result": "posted",
+   "summary": "카드 3장 올림",
+   "notes": [
+    "사진 못 찾아 다시 시도할 경기 2개",
+    "다음 실행 대기 2개"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "DAL 124 @ BKN 118",
+     "instagram": "https://www.instagram.com/p/DhCTeIejan0/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhCTbW1FPxw"
+    },
+    {
+     "kind": "card",
+     "title": "MIA 106 @ MEM 113",
+     "instagram": "https://www.instagram.com/p/DhCY0WAGh2R/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhCYygDkSu9"
+    },
+    {
+     "kind": "card",
+     "title": "NY 114 @ NO 113",
+     "instagram": "https://www.instagram.com/p/DhCaFwaGlyU/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhCaCw2DreM"
     }
    ]
   }
