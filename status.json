@@ -1,32 +1,17 @@
 {
- "updated_kst": "2026-12-18 15:13",
+ "updated_kst": "2026-12-18 15:28",
  "latest": {
-  "run_id": "50238198943",
-  "mode": "highlights",
+  "run_id": "50240206336",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-18 15:13",
-  "finished_kst": "2026-12-18 15:13",
+  "started_kst": "2026-12-18 15:28",
+  "finished_kst": "2026-12-18 15:28",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [
-   "최고: 드로잔 자유투로 통산 득점 올라윈 제침 49점 (장면 12 / 선수 28 / 상황 5 / 팀 4 / 이야기 0), 점수 매긴 후보 1개"
-  ],
+  "summary": "오늘 올릴 카드 다 올림",
+  "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "49731455334",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-16 15:03",
-   "finished_kst": "2026-12-16 15:03",
-   "result": "nothing",
-   "summary": "오늘 올릴 카드 다 올림",
-   "notes": [
-    "아직 진행 중 1경기"
-   ],
-   "posted": []
-  },
   {
    "run_id": "49732912794",
    "mode": "highlights",
@@ -519,6 +504,17 @@
    "notes": [
     "최고: 드로잔 자유투로 통산 득점 올라윈 제침 49점 (장면 12 / 선수 28 / 상황 5 / 팀 4 / 이야기 0), 점수 매긴 후보 1개"
    ],
+   "posted": []
+  },
+  {
+   "run_id": "50240206336",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-18 15:28",
+   "finished_kst": "2026-12-18 15:28",
+   "result": "nothing",
+   "summary": "오늘 올릴 카드 다 올림",
+   "notes": [],
    "posted": []
   }
  ]
