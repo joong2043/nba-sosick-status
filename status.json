@@ -1,33 +1,24 @@
 {
- "updated_kst": "2026-12-18 13:14",
+ "updated_kst": "2026-12-18 14:05",
  "latest": {
-  "run_id": "50222990217",
-  "mode": "highlights",
+  "run_id": "50229212245",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-18 13:13",
-  "finished_kst": "2026-12-18 13:14",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [
-   "최고: 플레밍스 4쿼터 접전 상황 앤드원 64점 (장면 33 / 선수 20 / 상황 9 / 팀 2 / 이야기 0), 점수 매긴 후보 2개"
-  ],
-  "posted": []
+  "started_kst": "2026-12-18 14:03",
+  "finished_kst": "2026-12-18 14:05",
+  "result": "posted",
+  "summary": "카드 1장 올림",
+  "notes": [],
+  "posted": [
+   {
+    "kind": "card",
+    "title": "ATL 122 @ DEN 115",
+    "instagram": "https://www.instagram.com/p/DhE9hltJEUQ/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhE9f46FWzA"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "49715027950",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-16 13:03",
-   "finished_kst": "2026-12-16 13:03",
-   "result": "nothing",
-   "summary": "이번엔 올린 것 없음",
-   "notes": [
-    "사진 못 찾아 다시 시도할 경기 1개",
-    "아직 진행 중 1경기"
-   ],
-   "posted": []
-  },
   {
    "run_id": "49716415995",
    "mode": "highlights",
@@ -525,6 +516,24 @@
     "최고: 플레밍스 4쿼터 접전 상황 앤드원 64점 (장면 33 / 선수 20 / 상황 9 / 팀 2 / 이야기 0), 점수 매긴 후보 2개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "50229212245",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-18 14:03",
+   "finished_kst": "2026-12-18 14:05",
+   "result": "posted",
+   "summary": "카드 1장 올림",
+   "notes": [],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "ATL 122 @ DEN 115",
+     "instagram": "https://www.instagram.com/p/DhE9hltJEUQ/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhE9f46FWzA"
+    }
+   ]
   }
  ]
 }
