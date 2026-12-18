@@ -1,28 +1,17 @@
 {
- "updated_kst": "2026-12-17 16:22",
+ "updated_kst": "2026-12-18 10:03",
  "latest": {
-  "run_id": "49998944779",
-  "mode": "highlights",
+  "run_id": "50197803141",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-17 16:22",
-  "finished_kst": "2026-12-17 16:22",
+  "started_kst": "2026-12-18 10:03",
+  "finished_kst": "2026-12-18 10:03",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "summary": "끝난 경기 없음 (진행 중 3경기)",
   "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "49636846142",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-16 05:13",
-   "finished_kst": "2026-12-16 05:13",
-   "result": "nothing",
-   "summary": "끝난 경기 없음 (진행 중 2경기)",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "49637906789",
    "mode": "highlights",
@@ -488,6 +477,17 @@
    "finished_kst": "2026-12-17 16:22",
    "result": "nothing",
    "summary": "올릴 만한 하이라이트 없음",
+   "notes": [],
+   "posted": []
+  },
+  {
+   "run_id": "50197803141",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-18 10:03",
+   "finished_kst": "2026-12-18 10:03",
+   "result": "nothing",
+   "summary": "끝난 경기 없음 (진행 중 3경기)",
    "notes": [],
    "posted": []
   }
