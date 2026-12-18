@@ -1,37 +1,19 @@
 {
- "updated_kst": "2026-12-18 12:17",
+ "updated_kst": "2026-12-18 13:03",
  "latest": {
-  "run_id": "50215432956",
-  "mode": "highlights",
+  "run_id": "50221712108",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-18 12:13",
-  "finished_kst": "2026-12-18 12:17",
-  "result": "posted",
-  "summary": "하이라이트 1개 올림",
+  "started_kst": "2026-12-18 13:03",
+  "finished_kst": "2026-12-18 13:03",
+  "result": "nothing",
+  "summary": "오늘 올릴 카드 다 올림",
   "notes": [
-   "최고: 맥시 로고샷급 장거리 3점 82점 (장면 33 / 선수 28 / 상황 12 / 팀 4 / 이야기 5), 점수 매긴 후보 5개"
+   "아직 진행 중 1경기"
   ],
-  "posted": [
-   {
-    "kind": "highlight",
-    "title": "댈러스 108 @ 필라델피아 111 (Final)",
-    "instagram": "https://www.instagram.com/reel/DhExJBVB1me/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhExCrbo3Ix"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "49706683370",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-16 12:03",
-   "finished_kst": "2026-12-16 12:03",
-   "result": "nothing",
-   "summary": "끝난 경기 없음 (진행 중 2경기)",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "49708115375",
    "mode": "highlights",
@@ -528,6 +510,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhExCrbo3Ix"
     }
    ]
+  },
+  {
+   "run_id": "50221712108",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-18 13:03",
+   "finished_kst": "2026-12-18 13:03",
+   "result": "nothing",
+   "summary": "오늘 올릴 카드 다 올림",
+   "notes": [
+    "아직 진행 중 1경기"
+   ],
+   "posted": []
   }
  ]
 }
