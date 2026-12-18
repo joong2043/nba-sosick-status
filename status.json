@@ -1,39 +1,17 @@
 {
- "updated_kst": "2026-12-18 14:14",
+ "updated_kst": "2026-12-18 15:03",
  "latest": {
-  "run_id": "50230520331",
-  "mode": "highlights",
+  "run_id": "50236867161",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-18 14:13",
-  "finished_kst": "2026-12-18 14:14",
+  "started_kst": "2026-12-18 15:03",
+  "finished_kst": "2026-12-18 15:03",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [
-   "최고: 머레이 평범한 3점슛 72점 (장면 30 / 선수 28 / 상황 5 / 팀 4 / 이야기 5), 점수 매긴 후보 3개"
-  ],
+  "summary": "오늘 올릴 카드 다 올림",
+  "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "49723167183",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-16 14:03",
-   "finished_kst": "2026-12-16 14:05",
-   "result": "posted",
-   "summary": "카드 1장 올림",
-   "notes": [
-    "아직 진행 중 1경기"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "SA 117 @ CLE 113",
-     "instagram": "https://www.instagram.com/p/Dg_z6__jcrx/",
-     "threads": "https://www.threads.com/@nba.sosick/post/Dg_z4y_EQtw"
-    }
-   ]
-  },
   {
    "run_id": "49724568423",
    "mode": "highlights",
@@ -528,6 +506,17 @@
    "notes": [
     "최고: 머레이 평범한 3점슛 72점 (장면 30 / 선수 28 / 상황 5 / 팀 4 / 이야기 5), 점수 매긴 후보 3개"
    ],
+   "posted": []
+  },
+  {
+   "run_id": "50236867161",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-18 15:03",
+   "finished_kst": "2026-12-18 15:03",
+   "result": "nothing",
+   "summary": "오늘 올릴 카드 다 올림",
+   "notes": [],
    "posted": []
   }
  ]
