@@ -1,28 +1,17 @@
 {
- "updated_kst": "2026-12-18 15:28",
+ "updated_kst": "2026-12-18 15:32",
  "latest": {
-  "run_id": "50240206336",
-  "mode": "cards",
+  "run_id": "50240815786",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-18 15:28",
-  "finished_kst": "2026-12-18 15:28",
+  "started_kst": "2026-12-18 15:32",
+  "finished_kst": "2026-12-18 15:32",
   "result": "nothing",
-  "summary": "오늘 올릴 카드 다 올림",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "49732912794",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-16 15:13",
-   "finished_kst": "2026-12-16 15:13",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "49794358066",
    "mode": "cards",
@@ -514,6 +503,17 @@
    "finished_kst": "2026-12-18 15:28",
    "result": "nothing",
    "summary": "오늘 올릴 카드 다 올림",
+   "notes": [],
+   "posted": []
+  },
+  {
+   "run_id": "50240815786",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-18 15:32",
+   "finished_kst": "2026-12-18 15:32",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
    "notes": [],
    "posted": []
   }
