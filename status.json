@@ -1,28 +1,26 @@
 {
- "updated_kst": "2026-12-18 11:03",
+ "updated_kst": "2026-12-18 11:17",
  "latest": {
-  "run_id": "50206190973",
-  "mode": "cards",
+  "run_id": "50207575459",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-18 11:03",
-  "finished_kst": "2026-12-18 11:03",
-  "result": "nothing",
-  "summary": "끝난 경기 없음 (진행 중 3경기)",
-  "notes": [],
-  "posted": []
+  "started_kst": "2026-12-18 11:13",
+  "finished_kst": "2026-12-18 11:17",
+  "result": "posted",
+  "summary": "하이라이트 1개 올림",
+  "notes": [
+   "최고: 르브론 플래그 앨리웁 직후 앤드원 응수 83점 (장면 30 / 선수 35 / 상황 12 / 팀 4 / 이야기 2), 점수 매긴 후보 5개"
+  ],
+  "posted": [
+   {
+    "kind": "highlight",
+    "title": "댈러스 100 @ 필라델피아 102 (3:18 - 4th)",
+    "instagram": "https://www.instagram.com/reel/DhEqRNLg-t8/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhEqIhSwOio"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "49690715191",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-16 10:13",
-   "finished_kst": "2026-12-16 10:13",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "49698060209",
    "mode": "cards",
@@ -492,6 +490,26 @@
    "summary": "끝난 경기 없음 (진행 중 3경기)",
    "notes": [],
    "posted": []
+  },
+  {
+   "run_id": "50207575459",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-18 11:13",
+   "finished_kst": "2026-12-18 11:17",
+   "result": "posted",
+   "summary": "하이라이트 1개 올림",
+   "notes": [
+    "최고: 르브론 플래그 앨리웁 직후 앤드원 응수 83점 (장면 30 / 선수 35 / 상황 12 / 팀 4 / 이야기 2), 점수 매긴 후보 5개"
+   ],
+   "posted": [
+    {
+     "kind": "highlight",
+     "title": "댈러스 100 @ 필라델피아 102 (3:18 - 4th)",
+     "instagram": "https://www.instagram.com/reel/DhEqRNLg-t8/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhEqIhSwOio"
+    }
+   ]
   }
  ]
 }
