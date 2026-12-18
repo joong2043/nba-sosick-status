@@ -1,37 +1,19 @@
 {
- "updated_kst": "2026-12-18 14:05",
+ "updated_kst": "2026-12-18 14:14",
  "latest": {
-  "run_id": "50229212245",
-  "mode": "cards",
+  "run_id": "50230520331",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-18 14:03",
-  "finished_kst": "2026-12-18 14:05",
-  "result": "posted",
-  "summary": "카드 1장 올림",
-  "notes": [],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "ATL 122 @ DEN 115",
-    "instagram": "https://www.instagram.com/p/DhE9hltJEUQ/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhE9f46FWzA"
-   }
-  ]
+  "started_kst": "2026-12-18 14:13",
+  "finished_kst": "2026-12-18 14:14",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
+  "notes": [
+   "최고: 머레이 평범한 3점슛 72점 (장면 30 / 선수 28 / 상황 5 / 팀 4 / 이야기 5), 점수 매긴 후보 3개"
+  ],
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "49716415995",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-16 13:13",
-   "finished_kst": "2026-12-16 13:16",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "점수 매긴 후보 2개, 최고 81점 (장면 33 / 선수 28 / 상황 9 / 팀 6 / 이야기 5): 웸반야마 앨리웁 덩크"
-   ],
-   "posted": []
-  },
   {
    "run_id": "49723167183",
    "mode": "cards",
@@ -534,6 +516,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhE9f46FWzA"
     }
    ]
+  },
+  {
+   "run_id": "50230520331",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-18 14:13",
+   "finished_kst": "2026-12-18 14:14",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 머레이 평범한 3점슛 72점 (장면 30 / 선수 28 / 상황 5 / 팀 4 / 이야기 5), 점수 매긴 후보 3개"
+   ],
+   "posted": []
   }
  ]
 }
