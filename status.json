@@ -1,37 +1,26 @@
 {
- "updated_kst": "2026-12-18 11:17",
+ "updated_kst": "2026-12-18 12:05",
  "latest": {
-  "run_id": "50207575459",
-  "mode": "highlights",
+  "run_id": "50214124317",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-18 11:13",
-  "finished_kst": "2026-12-18 11:17",
+  "started_kst": "2026-12-18 12:03",
+  "finished_kst": "2026-12-18 12:05",
   "result": "posted",
-  "summary": "하이라이트 1개 올림",
+  "summary": "카드 1장 올림",
   "notes": [
-   "최고: 르브론 플래그 앨리웁 직후 앤드원 응수 83점 (장면 30 / 선수 35 / 상황 12 / 팀 4 / 이야기 2), 점수 매긴 후보 5개"
+   "아직 진행 중 1경기"
   ],
   "posted": [
    {
-    "kind": "highlight",
-    "title": "댈러스 100 @ 필라델피아 102 (3:18 - 4th)",
-    "instagram": "https://www.instagram.com/reel/DhEqRNLg-t8/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhEqIhSwOio"
+    "kind": "card",
+    "title": "DAL 108 @ PHI 111",
+    "instagram": "https://www.instagram.com/p/DhEv0AJpDwW/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhEvxHuoAgQ"
    }
   ]
  },
  "runs": [
-  {
-   "run_id": "49698060209",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-16 11:03",
-   "finished_kst": "2026-12-16 11:03",
-   "result": "nothing",
-   "summary": "끝난 경기 없음 (진행 중 2경기)",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "49699528096",
    "mode": "highlights",
@@ -508,6 +497,26 @@
      "title": "댈러스 100 @ 필라델피아 102 (3:18 - 4th)",
      "instagram": "https://www.instagram.com/reel/DhEqRNLg-t8/",
      "threads": "https://www.threads.com/@nba.sosick/post/DhEqIhSwOio"
+    }
+   ]
+  },
+  {
+   "run_id": "50214124317",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-18 12:03",
+   "finished_kst": "2026-12-18 12:05",
+   "result": "posted",
+   "summary": "카드 1장 올림",
+   "notes": [
+    "아직 진행 중 1경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "DAL 108 @ PHI 111",
+     "instagram": "https://www.instagram.com/p/DhEv0AJpDwW/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhEvxHuoAgQ"
     }
    ]
   }
