@@ -1,30 +1,38 @@
 {
- "updated_kst": "2026-12-19 11:14",
+ "updated_kst": "2026-12-19 12:32",
  "latest": {
-  "run_id": "50430197364",
-  "mode": "highlights",
+  "run_id": "50435248652",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-19 11:13",
-  "finished_kst": "2026-12-19 11:14",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "started_kst": "2026-12-19 12:03",
+  "finished_kst": "2026-12-19 12:32",
+  "result": "posted",
+  "summary": "카드 3장 올림",
   "notes": [
-   "최고: 테이텀 3점슛 76점 (장면 30 / 선수 35 / 상황 0 / 팀 6 / 이야기 5), 점수 매긴 후보 42개"
+   "다음 실행 대기 1개"
   ],
-  "posted": []
+  "posted": [
+   {
+    "kind": "card",
+    "title": "OKC 109 @ CHA 121",
+    "instagram": "https://www.instagram.com/p/DhHVIbPDahi/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhHVFcQESDX"
+   },
+   {
+    "kind": "card",
+    "title": "NY 105 @ WSH 108",
+    "instagram": "https://www.instagram.com/p/DhHWZukDRb0/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhHWW2WkUew"
+   },
+   {
+    "kind": "card",
+    "title": "UTAH 129 @ BOS 144",
+    "instagram": "https://www.instagram.com/p/DhHXrNGDQ5b/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhHXoBtEaJF"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "49955926198",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-17 11:03",
-   "finished_kst": "2026-12-17 11:03",
-   "result": "nothing",
-   "summary": "끝난 경기 없음 (진행 중 13경기)",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "49957376979",
    "mode": "highlights",
@@ -513,6 +521,38 @@
     "최고: 테이텀 3점슛 76점 (장면 30 / 선수 35 / 상황 0 / 팀 6 / 이야기 5), 점수 매긴 후보 42개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "50435248652",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-19 12:03",
+   "finished_kst": "2026-12-19 12:32",
+   "result": "posted",
+   "summary": "카드 3장 올림",
+   "notes": [
+    "다음 실행 대기 1개"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "OKC 109 @ CHA 121",
+     "instagram": "https://www.instagram.com/p/DhHVIbPDahi/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhHVFcQESDX"
+    },
+    {
+     "kind": "card",
+     "title": "NY 105 @ WSH 108",
+     "instagram": "https://www.instagram.com/p/DhHWZukDRb0/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhHWW2WkUew"
+    },
+    {
+     "kind": "card",
+     "title": "UTAH 129 @ BOS 144",
+     "instagram": "https://www.instagram.com/p/DhHXrNGDQ5b/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhHXoBtEaJF"
+    }
+   ]
   }
  ]
 }
