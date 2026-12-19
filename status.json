@@ -1,30 +1,17 @@
 {
- "updated_kst": "2026-12-19 15:03",
+ "updated_kst": "2026-12-19 15:05",
  "latest": {
-  "run_id": "50452124170",
+  "run_id": "50452275676",
   "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-19 15:03",
-  "finished_kst": "2026-12-19 15:03",
+  "started_kst": "2026-12-19 15:05",
+  "finished_kst": "2026-12-19 15:05",
   "result": "nothing",
   "summary": "오늘 올릴 카드 다 올림",
   "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "49981864365",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-17 14:17",
-   "finished_kst": "2026-12-17 14:18",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 라멜로 추격 3점 76점 (장면 30 / 선수 28 / 상황 12 / 팀 4 / 이야기 2), 점수 매긴 후보 7개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "49988633117",
    "mode": "cards",
@@ -492,6 +479,17 @@
    "dry_run": false,
    "started_kst": "2026-12-19 15:03",
    "finished_kst": "2026-12-19 15:03",
+   "result": "nothing",
+   "summary": "오늘 올릴 카드 다 올림",
+   "notes": [],
+   "posted": []
+  },
+  {
+   "run_id": "50452275676",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-19 15:05",
+   "finished_kst": "2026-12-19 15:05",
    "result": "nothing",
    "summary": "오늘 올릴 카드 다 올림",
    "notes": [],
