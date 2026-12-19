@@ -1,43 +1,17 @@
 {
- "updated_kst": "2026-12-19 15:13",
+ "updated_kst": "2026-12-19 21:04",
  "latest": {
-  "run_id": "50453049547",
+  "run_id": "50485111568",
   "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-19 15:13",
-  "finished_kst": "2026-12-19 15:13",
+  "started_kst": "2026-12-19 21:04",
+  "finished_kst": "2026-12-19 21:04",
   "result": "nothing",
   "summary": "올릴 만한 하이라이트 없음",
   "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "49997827315",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-17 16:07",
-   "finished_kst": "2026-12-17 16:21",
-   "result": "posted",
-   "summary": "카드 2장 올림",
-   "notes": [
-    "다음 실행 대기 2개"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "SAC 102 @ OKC 113",
-     "instagram": "https://www.instagram.com/p/DhCnD3cD50I/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhCnA6nFoUI"
-    },
-    {
-     "kind": "card",
-     "title": "MIL 111 @ HOU 122",
-     "instagram": "https://www.instagram.com/p/DhCoT_8oChP/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhCoRHmlsQo"
-    }
-   ]
-  },
   {
    "run_id": "49998944779",
    "mode": "highlights",
@@ -480,6 +454,17 @@
    "dry_run": false,
    "started_kst": "2026-12-19 15:13",
    "finished_kst": "2026-12-19 15:13",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [],
+   "posted": []
+  },
+  {
+   "run_id": "50485111568",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-19 21:04",
+   "finished_kst": "2026-12-19 21:04",
    "result": "nothing",
    "summary": "올릴 만한 하이라이트 없음",
    "notes": [],
