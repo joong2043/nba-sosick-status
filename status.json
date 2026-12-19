@@ -1,38 +1,19 @@
 {
- "updated_kst": "2026-12-19 15:05",
+ "updated_kst": "2026-12-19 15:11",
  "latest": {
-  "run_id": "50452275676",
-  "mode": "cards",
+  "run_id": "50452716945",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-19 15:05",
-  "finished_kst": "2026-12-19 15:05",
+  "started_kst": "2026-12-19 15:10",
+  "finished_kst": "2026-12-19 15:11",
   "result": "nothing",
-  "summary": "오늘 올릴 카드 다 올림",
-  "notes": [],
+  "summary": "올릴 만한 하이라이트 없음",
+  "notes": [
+   "최고: 여러 장면 이어붙인 경기 막판 영상 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 5개"
+  ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "49988633117",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-17 15:03",
-   "finished_kst": "2026-12-17 15:07",
-   "result": "posted",
-   "summary": "카드 1장 올림",
-   "notes": [
-    "사진 못 찾아 다시 시도할 경기 2개",
-    "다음 실행 대기 2개"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "LAL 121 @ MIN 118",
-     "instagram": "https://www.instagram.com/p/DhCfwHaG4MY/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhCfuJ9lgpm"
-    }
-   ]
-  },
   {
    "run_id": "49990063602",
    "mode": "highlights",
@@ -493,6 +474,19 @@
    "result": "nothing",
    "summary": "오늘 올릴 카드 다 올림",
    "notes": [],
+   "posted": []
+  },
+  {
+   "run_id": "50452716945",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-19 15:10",
+   "finished_kst": "2026-12-19 15:11",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 여러 장면 이어붙인 경기 막판 영상 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 5개"
+   ],
    "posted": []
   }
  ]
