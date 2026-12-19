@@ -1,57 +1,19 @@
 {
- "updated_kst": "2026-12-19 13:34",
+ "updated_kst": "2026-12-19 13:35",
  "latest": {
-  "run_id": "50441028200",
-  "mode": "cards",
+  "run_id": "50441984830",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-19 13:03",
-  "finished_kst": "2026-12-19 13:34",
-  "result": "posted",
-  "summary": "카드 3장 올림",
+  "started_kst": "2026-12-19 13:35",
+  "finished_kst": "2026-12-19 13:35",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "다음 실행 대기 4개"
+   "최고: 두 팀 경기 하이라이트 모음 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 2개"
   ],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "ORL 101 @ BKN 97",
-    "instagram": "https://www.instagram.com/p/DhHdgzvACRN/"
-   },
-   {
-    "kind": "card",
-    "title": "GS 112 @ TOR 115",
-    "instagram": "https://www.instagram.com/p/DhHbtKOoAir/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhHbqS1DfvM"
-   },
-   {
-    "kind": "card",
-    "title": "HOU 131 @ MEM 104",
-    "instagram": "https://www.instagram.com/p/DhHeww2iZwM/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhHet-HDcAl"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "49965742809",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-17 12:30",
-   "finished_kst": "2026-12-17 12:34",
-   "result": "posted",
-   "summary": "하이라이트 1개 올림",
-   "notes": [
-    "최고: 야니스 앨리웁 덩크 81점 (장면 33 / 선수 35 / 상황 9 / 팀 4 / 이야기 0), 점수 매긴 후보 38개"
-   ],
-   "posted": [
-    {
-     "kind": "highlight",
-     "title": "마이애미 106 @ 멤피스 110 (17.2 - 4th)",
-     "instagram": "https://www.instagram.com/reel/DhCOROiuLXa/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhCOKdFO7Ip"
-    }
-   ]
-  },
   {
    "run_id": "49972537393",
    "mode": "cards",
@@ -557,6 +519,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhHet-HDcAl"
     }
    ]
+  },
+  {
+   "run_id": "50441984830",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-19 13:35",
+   "finished_kst": "2026-12-19 13:35",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 두 팀 경기 하이라이트 모음 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 2개"
+   ],
+   "posted": []
   }
  ]
 }
