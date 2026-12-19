@@ -1,51 +1,26 @@
 {
- "updated_kst": "2026-12-19 12:32",
+ "updated_kst": "2026-12-19 12:39",
  "latest": {
-  "run_id": "50435248652",
-  "mode": "cards",
+  "run_id": "50436252040",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-19 12:03",
-  "finished_kst": "2026-12-19 12:32",
+  "started_kst": "2026-12-19 12:33",
+  "finished_kst": "2026-12-19 12:39",
   "result": "posted",
-  "summary": "카드 3장 올림",
+  "summary": "하이라이트 1개 올림",
   "notes": [
-   "다음 실행 대기 1개"
+   "최고: 커리 장거리 3점 85점 (장면 30 / 선수 35 / 상황 12 / 팀 8 / 이야기 0), 점수 매긴 후보 43개"
   ],
   "posted": [
    {
-    "kind": "card",
-    "title": "OKC 109 @ CHA 121",
-    "instagram": "https://www.instagram.com/p/DhHVIbPDahi/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhHVFcQESDX"
-   },
-   {
-    "kind": "card",
-    "title": "NY 105 @ WSH 108",
-    "instagram": "https://www.instagram.com/p/DhHWZukDRb0/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhHWW2WkUew"
-   },
-   {
-    "kind": "card",
-    "title": "UTAH 129 @ BOS 144",
-    "instagram": "https://www.instagram.com/p/DhHXrNGDQ5b/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhHXoBtEaJF"
+    "kind": "highlight",
+    "title": "골스 112 @ 토론토 115 (Final)",
+    "instagram": "https://www.instagram.com/reel/DhHYaAix8-6/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhHYNhIK1hb"
    }
   ]
  },
  "runs": [
-  {
-   "run_id": "49957376979",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-17 11:13",
-   "finished_kst": "2026-12-17 11:14",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 듀란트 앨리웁 덩크 72점 (장면 33 / 선수 35 / 상황 0 / 팀 4 / 이야기 0), 점수 매긴 후보 36개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "49964340144",
    "mode": "cards",
@@ -551,6 +526,26 @@
      "title": "UTAH 129 @ BOS 144",
      "instagram": "https://www.instagram.com/p/DhHXrNGDQ5b/",
      "threads": "https://www.threads.com/@nba.sosick/post/DhHXoBtEaJF"
+    }
+   ]
+  },
+  {
+   "run_id": "50436252040",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-19 12:33",
+   "finished_kst": "2026-12-19 12:39",
+   "result": "posted",
+   "summary": "하이라이트 1개 올림",
+   "notes": [
+    "최고: 커리 장거리 3점 85점 (장면 30 / 선수 35 / 상황 12 / 팀 8 / 이야기 0), 점수 매긴 후보 43개"
+   ],
+   "posted": [
+    {
+     "kind": "highlight",
+     "title": "골스 112 @ 토론토 115 (Final)",
+     "instagram": "https://www.instagram.com/reel/DhHYaAix8-6/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhHYNhIK1hb"
     }
    ]
   }
