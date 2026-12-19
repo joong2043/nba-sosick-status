@@ -1,59 +1,37 @@
 {
- "updated_kst": "2026-12-19 12:39",
+ "updated_kst": "2026-12-19 13:34",
  "latest": {
-  "run_id": "50436252040",
-  "mode": "highlights",
+  "run_id": "50441028200",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-19 12:33",
-  "finished_kst": "2026-12-19 12:39",
+  "started_kst": "2026-12-19 13:03",
+  "finished_kst": "2026-12-19 13:34",
   "result": "posted",
-  "summary": "하이라이트 1개 올림",
+  "summary": "카드 3장 올림",
   "notes": [
-   "최고: 커리 장거리 3점 85점 (장면 30 / 선수 35 / 상황 12 / 팀 8 / 이야기 0), 점수 매긴 후보 43개"
+   "다음 실행 대기 4개"
   ],
   "posted": [
    {
-    "kind": "highlight",
-    "title": "골스 112 @ 토론토 115 (Final)",
-    "instagram": "https://www.instagram.com/reel/DhHYaAix8-6/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhHYNhIK1hb"
+    "kind": "card",
+    "title": "ORL 101 @ BKN 97",
+    "instagram": "https://www.instagram.com/p/DhHdgzvACRN/"
+   },
+   {
+    "kind": "card",
+    "title": "GS 112 @ TOR 115",
+    "instagram": "https://www.instagram.com/p/DhHbtKOoAir/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhHbqS1DfvM"
+   },
+   {
+    "kind": "card",
+    "title": "HOU 131 @ MEM 104",
+    "instagram": "https://www.instagram.com/p/DhHeww2iZwM/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhHet-HDcAl"
    }
   ]
  },
  "runs": [
-  {
-   "run_id": "49964340144",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-17 12:03",
-   "finished_kst": "2026-12-17 12:29",
-   "result": "posted",
-   "summary": "카드 3장 올림",
-   "notes": [
-    "다음 실행 대기 1개",
-    "아직 진행 중 4경기"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "WSH 114 @ BOS 119",
-     "instagram": "https://www.instagram.com/p/DhCLP1Uj__8/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhCLMzFDKTR"
-    },
-    {
-     "kind": "card",
-     "title": "PHX 120 @ DET 108",
-     "instagram": "https://www.instagram.com/p/DhCMfnTjeqM/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhCMcvwjG7E"
-    },
-    {
-     "kind": "card",
-     "title": "GS 106 @ IND 129",
-     "instagram": "https://www.instagram.com/p/DhCNvxxmgrv/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhCNsvtDKYx"
-    }
-   ]
-  },
   {
    "run_id": "49965742809",
    "mode": "highlights",
@@ -546,6 +524,37 @@
      "title": "골스 112 @ 토론토 115 (Final)",
      "instagram": "https://www.instagram.com/reel/DhHYaAix8-6/",
      "threads": "https://www.threads.com/@nba.sosick/post/DhHYNhIK1hb"
+    }
+   ]
+  },
+  {
+   "run_id": "50441028200",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-19 13:03",
+   "finished_kst": "2026-12-19 13:34",
+   "result": "posted",
+   "summary": "카드 3장 올림",
+   "notes": [
+    "다음 실행 대기 4개"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "ORL 101 @ BKN 97",
+     "instagram": "https://www.instagram.com/p/DhHdgzvACRN/"
+    },
+    {
+     "kind": "card",
+     "title": "GS 112 @ TOR 115",
+     "instagram": "https://www.instagram.com/p/DhHbtKOoAir/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhHbqS1DfvM"
+    },
+    {
+     "kind": "card",
+     "title": "HOU 131 @ MEM 104",
+     "instagram": "https://www.instagram.com/p/DhHeww2iZwM/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhHet-HDcAl"
     }
    ]
   }
