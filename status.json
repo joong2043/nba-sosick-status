@@ -1,32 +1,17 @@
 {
- "updated_kst": "2026-12-19 15:11",
+ "updated_kst": "2026-12-19 15:13",
  "latest": {
-  "run_id": "50452716945",
+  "run_id": "50453049547",
   "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-19 15:10",
-  "finished_kst": "2026-12-19 15:11",
+  "started_kst": "2026-12-19 15:13",
+  "finished_kst": "2026-12-19 15:13",
   "result": "nothing",
   "summary": "올릴 만한 하이라이트 없음",
-  "notes": [
-   "최고: 여러 장면 이어붙인 경기 막판 영상 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 5개"
-  ],
+  "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "49990063602",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-17 15:13",
-   "finished_kst": "2026-12-17 15:14",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 라멜로 경기 막판 마지막 3점 시도가 블락당함 (득점 아님) 58점 (장면 12 / 선수 28 / 상황 12 / 팀 4 / 이야기 2), 점수 매긴 후보 1개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "49997827315",
    "mode": "cards",
@@ -487,6 +472,17 @@
    "notes": [
     "최고: 여러 장면 이어붙인 경기 막판 영상 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 5개"
    ],
+   "posted": []
+  },
+  {
+   "run_id": "50453049547",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-19 15:13",
+   "finished_kst": "2026-12-19 15:13",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [],
    "posted": []
   }
  ]
