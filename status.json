@@ -1,52 +1,17 @@
 {
- "updated_kst": "2026-12-19 14:38",
+ "updated_kst": "2026-12-19 15:03",
  "latest": {
-  "run_id": "50447602495",
-  "mode": "highlights",
+  "run_id": "50452124170",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-19 14:38",
-  "finished_kst": "2026-12-19 14:38",
+  "started_kst": "2026-12-19 15:03",
+  "finished_kst": "2026-12-19 15:03",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [
-   "최고: 두 팀 경기 하이라이트 모음 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 3개"
-  ],
+  "summary": "오늘 올릴 카드 다 올림",
+  "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "49980484170",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-17 14:03",
-   "finished_kst": "2026-12-17 14:17",
-   "result": "posted",
-   "summary": "카드 3장 올림",
-   "notes": [
-    "사진 못 찾아 다시 시도할 경기 2개",
-    "다음 실행 대기 2개"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "DAL 124 @ BKN 118",
-     "instagram": "https://www.instagram.com/p/DhCTeIejan0/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhCTbW1FPxw"
-    },
-    {
-     "kind": "card",
-     "title": "MIA 106 @ MEM 113",
-     "instagram": "https://www.instagram.com/p/DhCY0WAGh2R/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhCYygDkSu9"
-    },
-    {
-     "kind": "card",
-     "title": "NY 114 @ NO 113",
-     "instagram": "https://www.instagram.com/p/DhCaFwaGlyU/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhCaCw2DreM"
-    }
-   ]
-  },
   {
    "run_id": "49981864365",
    "mode": "highlights",
@@ -519,6 +484,17 @@
    "notes": [
     "최고: 두 팀 경기 하이라이트 모음 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 3개"
    ],
+   "posted": []
+  },
+  {
+   "run_id": "50452124170",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-19 15:03",
+   "finished_kst": "2026-12-19 15:03",
+   "result": "nothing",
+   "summary": "오늘 올릴 카드 다 올림",
+   "notes": [],
    "posted": []
   }
  ]
