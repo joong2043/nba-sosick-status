@@ -1,39 +1,19 @@
 {
- "updated_kst": "2026-12-20 11:13",
+ "updated_kst": "2026-12-20 12:03",
  "latest": {
-  "run_id": "50569114226",
-  "mode": "highlights",
+  "run_id": "50573506473",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-20 11:13",
-  "finished_kst": "2026-12-20 11:13",
+  "started_kst": "2026-12-20 12:03",
+  "finished_kst": "2026-12-20 12:03",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "summary": "오늘 올릴 카드 다 올림",
   "notes": [
-   "최고: 플래그 평범한 덩크 64점 (장면 30 / 선수 28 / 상황 0 / 팀 4 / 이야기 2), 점수 매긴 후보 4개"
+   "아직 진행 중 2경기"
   ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "50207575459",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-18 11:13",
-   "finished_kst": "2026-12-18 11:17",
-   "result": "posted",
-   "summary": "하이라이트 1개 올림",
-   "notes": [
-    "최고: 르브론 플래그 앨리웁 직후 앤드원 응수 83점 (장면 30 / 선수 35 / 상황 12 / 팀 4 / 이야기 2), 점수 매긴 후보 5개"
-   ],
-   "posted": [
-    {
-     "kind": "highlight",
-     "title": "댈러스 100 @ 필라델피아 102 (3:18 - 4th)",
-     "instagram": "https://www.instagram.com/reel/DhEqRNLg-t8/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhEqIhSwOio"
-    }
-   ]
-  },
   {
    "run_id": "50214124317",
    "mode": "cards",
@@ -480,6 +460,19 @@
    "summary": "올릴 만한 하이라이트 없음",
    "notes": [
     "최고: 플래그 평범한 덩크 64점 (장면 30 / 선수 28 / 상황 0 / 팀 4 / 이야기 2), 점수 매긴 후보 4개"
+   ],
+   "posted": []
+  },
+  {
+   "run_id": "50573506473",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-20 12:03",
+   "finished_kst": "2026-12-20 12:03",
+   "result": "nothing",
+   "summary": "오늘 올릴 카드 다 올림",
+   "notes": [
+    "아직 진행 중 2경기"
    ],
    "posted": []
   }
