@@ -1,32 +1,26 @@
 {
- "updated_kst": "2026-12-20 10:13",
+ "updated_kst": "2026-12-20 11:05",
  "latest": {
-  "run_id": "50563642826",
-  "mode": "highlights",
+  "run_id": "50568177721",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-20 10:13",
-  "finished_kst": "2026-12-20 10:13",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "started_kst": "2026-12-20 11:03",
+  "finished_kst": "2026-12-20 11:05",
+  "result": "posted",
+  "summary": "카드 1장 올림",
   "notes": [
-   "최고: 모란트 수비 버텨내고 앤드원 77점 (장면 30 / 선수 28 / 상황 12 / 팀 2 / 이야기 5), 점수 매긴 후보 6개"
+   "아직 진행 중 3경기"
   ],
-  "posted": []
+  "posted": [
+   {
+    "kind": "card",
+    "title": "POR 119 @ CHA 108",
+    "instagram": "https://www.instagram.com/p/DhJygaEjbpg/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhJycxlEeMT"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "50199240001",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-18 10:13",
-   "finished_kst": "2026-12-18 10:14",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 르브론 평범한 덩크 71점 (장면 30 / 선수 35 / 상황 2 / 팀 4 / 이야기 0), 점수 매긴 후보 8개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "50206190973",
    "mode": "cards",
@@ -473,6 +467,26 @@
     "최고: 모란트 수비 버텨내고 앤드원 77점 (장면 30 / 선수 28 / 상황 12 / 팀 2 / 이야기 5), 점수 매긴 후보 6개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "50568177721",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-20 11:03",
+   "finished_kst": "2026-12-20 11:05",
+   "result": "posted",
+   "summary": "카드 1장 올림",
+   "notes": [
+    "아직 진행 중 3경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "POR 119 @ CHA 108",
+     "instagram": "https://www.instagram.com/p/DhJygaEjbpg/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhJycxlEeMT"
+    }
+   ]
   }
  ]
 }
