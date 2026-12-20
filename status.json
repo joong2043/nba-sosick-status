@@ -1,37 +1,19 @@
 {
- "updated_kst": "2026-12-20 11:05",
+ "updated_kst": "2026-12-20 11:13",
  "latest": {
-  "run_id": "50568177721",
-  "mode": "cards",
+  "run_id": "50569114226",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-20 11:03",
-  "finished_kst": "2026-12-20 11:05",
-  "result": "posted",
-  "summary": "카드 1장 올림",
+  "started_kst": "2026-12-20 11:13",
+  "finished_kst": "2026-12-20 11:13",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "아직 진행 중 3경기"
+   "최고: 플래그 평범한 덩크 64점 (장면 30 / 선수 28 / 상황 0 / 팀 4 / 이야기 2), 점수 매긴 후보 4개"
   ],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "POR 119 @ CHA 108",
-    "instagram": "https://www.instagram.com/p/DhJygaEjbpg/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhJycxlEeMT"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "50206190973",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-18 11:03",
-   "finished_kst": "2026-12-18 11:03",
-   "result": "nothing",
-   "summary": "끝난 경기 없음 (진행 중 3경기)",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "50207575459",
    "mode": "highlights",
@@ -487,6 +469,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhJycxlEeMT"
     }
    ]
+  },
+  {
+   "run_id": "50569114226",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-20 11:13",
+   "finished_kst": "2026-12-20 11:13",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 플래그 평범한 덩크 64점 (장면 30 / 선수 28 / 상황 0 / 팀 4 / 이야기 2), 점수 매긴 후보 4개"
+   ],
+   "posted": []
   }
  ]
 }
