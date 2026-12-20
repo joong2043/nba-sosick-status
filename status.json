@@ -1,39 +1,19 @@
 {
- "updated_kst": "2026-12-20 13:05",
+ "updated_kst": "2026-12-20 13:13",
  "latest": {
-  "run_id": "50578712573",
-  "mode": "cards",
+  "run_id": "50579581620",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-20 13:03",
-  "finished_kst": "2026-12-20 13:05",
-  "result": "posted",
-  "summary": "카드 1장 올림",
+  "started_kst": "2026-12-20 13:13",
+  "finished_kst": "2026-12-20 13:13",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "아직 진행 중 1경기"
+   "최고: 머레이 4쿼터 접전 중 앤드원 76점 (장면 30 / 선수 28 / 상황 12 / 팀 4 / 이야기 2), 점수 매긴 후보 4개"
   ],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "CHI 107 @ DAL 128",
-    "instagram": "https://www.instagram.com/p/DhKAPdNjUtL/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhKANm_DXx9"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "50221712108",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-18 13:03",
-   "finished_kst": "2026-12-18 13:03",
-   "result": "nothing",
-   "summary": "오늘 올릴 카드 다 올림",
-   "notes": [
-    "아직 진행 중 1경기"
-   ],
-   "posted": []
-  },
   {
    "run_id": "50222990217",
    "mode": "highlights",
@@ -475,6 +455,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhKANm_DXx9"
     }
    ]
+  },
+  {
+   "run_id": "50579581620",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-20 13:13",
+   "finished_kst": "2026-12-20 13:13",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 머레이 4쿼터 접전 중 앤드원 76점 (장면 30 / 선수 28 / 상황 12 / 팀 4 / 이야기 2), 점수 매긴 후보 4개"
+   ],
+   "posted": []
   }
  ]
 }
