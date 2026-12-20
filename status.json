@@ -1,35 +1,17 @@
 {
- "updated_kst": "2026-12-20 15:05",
+ "updated_kst": "2026-12-20 15:08",
  "latest": {
-  "run_id": "50589024238",
+  "run_id": "50589423939",
   "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-20 15:03",
-  "finished_kst": "2026-12-20 15:05",
-  "result": "posted",
-  "summary": "카드 1장 올림",
+  "started_kst": "2026-12-20 15:07",
+  "finished_kst": "2026-12-20 15:08",
+  "result": "nothing",
+  "summary": "오늘 올릴 카드 다 올림",
   "notes": [],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "LAL 114 @ DEN 106",
-    "instagram": "https://www.instagram.com/p/DhKN8-RjuRC/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhKN7IpFdJ7"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "50236867161",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-18 15:03",
-   "finished_kst": "2026-12-18 15:03",
-   "result": "nothing",
-   "summary": "오늘 올릴 카드 다 올림",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "50238198943",
    "mode": "highlights",
@@ -473,6 +455,17 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhKN7IpFdJ7"
     }
    ]
+  },
+  {
+   "run_id": "50589423939",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-20 15:07",
+   "finished_kst": "2026-12-20 15:08",
+   "result": "nothing",
+   "summary": "오늘 올릴 카드 다 올림",
+   "notes": [],
+   "posted": []
   }
  ]
 }
