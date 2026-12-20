@@ -1,39 +1,26 @@
 {
- "updated_kst": "2026-12-20 12:14",
+ "updated_kst": "2026-12-20 13:05",
  "latest": {
-  "run_id": "50574395660",
-  "mode": "highlights",
+  "run_id": "50578712573",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-20 12:13",
-  "finished_kst": "2026-12-20 12:14",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "started_kst": "2026-12-20 13:03",
+  "finished_kst": "2026-12-20 13:05",
+  "result": "posted",
+  "summary": "카드 1장 올림",
   "notes": [
-   "최고: 플래그 수비 뚫고 앤드원 67점 (장면 30 / 선수 28 / 상황 0 / 팀 4 / 이야기 5), 점수 매긴 후보 14개"
+   "아직 진행 중 1경기"
   ],
-  "posted": []
+  "posted": [
+   {
+    "kind": "card",
+    "title": "CHI 107 @ DAL 128",
+    "instagram": "https://www.instagram.com/p/DhKAPdNjUtL/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhKANm_DXx9"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "50215432956",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-18 12:13",
-   "finished_kst": "2026-12-18 12:17",
-   "result": "posted",
-   "summary": "하이라이트 1개 올림",
-   "notes": [
-    "최고: 맥시 로고샷급 장거리 3점 82점 (장면 33 / 선수 28 / 상황 12 / 팀 4 / 이야기 5), 점수 매긴 후보 5개"
-   ],
-   "posted": [
-    {
-     "kind": "highlight",
-     "title": "댈러스 108 @ 필라델피아 111 (Final)",
-     "instagram": "https://www.instagram.com/reel/DhExJBVB1me/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhExCrbo3Ix"
-    }
-   ]
-  },
   {
    "run_id": "50221712108",
    "mode": "cards",
@@ -468,6 +455,26 @@
     "최고: 플래그 수비 뚫고 앤드원 67점 (장면 30 / 선수 28 / 상황 0 / 팀 4 / 이야기 5), 점수 매긴 후보 14개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "50578712573",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-20 13:03",
+   "finished_kst": "2026-12-20 13:05",
+   "result": "posted",
+   "summary": "카드 1장 올림",
+   "notes": [
+    "아직 진행 중 1경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "CHI 107 @ DAL 128",
+     "instagram": "https://www.instagram.com/p/DhKAPdNjUtL/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhKANm_DXx9"
+    }
+   ]
   }
  ]
 }
