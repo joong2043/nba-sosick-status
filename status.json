@@ -1,32 +1,19 @@
 {
- "updated_kst": "2026-12-20 13:13",
+ "updated_kst": "2026-12-20 14:04",
  "latest": {
-  "run_id": "50579581620",
-  "mode": "highlights",
+  "run_id": "50583871026",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-20 13:13",
-  "finished_kst": "2026-12-20 13:13",
+  "started_kst": "2026-12-20 14:03",
+  "finished_kst": "2026-12-20 14:04",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "summary": "이번엔 올린 것 없음",
   "notes": [
-   "최고: 머레이 4쿼터 접전 중 앤드원 76점 (장면 30 / 선수 28 / 상황 12 / 팀 4 / 이야기 2), 점수 매긴 후보 4개"
+   "사진 못 찾아 다시 시도할 경기 1개"
   ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "50222990217",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-18 13:13",
-   "finished_kst": "2026-12-18 13:14",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 플레밍스 4쿼터 접전 상황 앤드원 64점 (장면 33 / 선수 20 / 상황 9 / 팀 2 / 이야기 0), 점수 매긴 후보 2개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "50229212245",
    "mode": "cards",
@@ -466,6 +453,19 @@
    "summary": "올릴 만한 하이라이트 없음",
    "notes": [
     "최고: 머레이 4쿼터 접전 중 앤드원 76점 (장면 30 / 선수 28 / 상황 12 / 팀 4 / 이야기 2), 점수 매긴 후보 4개"
+   ],
+   "posted": []
+  },
+  {
+   "run_id": "50583871026",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-20 14:03",
+   "finished_kst": "2026-12-20 14:04",
+   "result": "nothing",
+   "summary": "이번엔 올린 것 없음",
+   "notes": [
+    "사진 못 찾아 다시 시도할 경기 1개"
    ],
    "posted": []
   }
