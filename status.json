@@ -1,39 +1,19 @@
 {
- "updated_kst": "2026-12-20 12:03",
+ "updated_kst": "2026-12-20 12:14",
  "latest": {
-  "run_id": "50573506473",
-  "mode": "cards",
+  "run_id": "50574395660",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-20 12:03",
-  "finished_kst": "2026-12-20 12:03",
+  "started_kst": "2026-12-20 12:13",
+  "finished_kst": "2026-12-20 12:14",
   "result": "nothing",
-  "summary": "오늘 올릴 카드 다 올림",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "아직 진행 중 2경기"
+   "최고: 플래그 수비 뚫고 앤드원 67점 (장면 30 / 선수 28 / 상황 0 / 팀 4 / 이야기 5), 점수 매긴 후보 14개"
   ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "50214124317",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-18 12:03",
-   "finished_kst": "2026-12-18 12:05",
-   "result": "posted",
-   "summary": "카드 1장 올림",
-   "notes": [
-    "아직 진행 중 1경기"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "DAL 108 @ PHI 111",
-     "instagram": "https://www.instagram.com/p/DhEv0AJpDwW/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhEvxHuoAgQ"
-    }
-   ]
-  },
   {
    "run_id": "50215432956",
    "mode": "highlights",
@@ -473,6 +453,19 @@
    "summary": "오늘 올릴 카드 다 올림",
    "notes": [
     "아직 진행 중 2경기"
+   ],
+   "posted": []
+  },
+  {
+   "run_id": "50574395660",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-20 12:13",
+   "finished_kst": "2026-12-20 12:14",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 플래그 수비 뚫고 앤드원 67점 (장면 30 / 선수 28 / 상황 0 / 팀 4 / 이야기 5), 점수 매긴 후보 14개"
    ],
    "posted": []
   }
