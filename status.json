@@ -1,32 +1,24 @@
 {
- "updated_kst": "2026-12-20 14:14",
+ "updated_kst": "2026-12-20 15:05",
  "latest": {
-  "run_id": "50584755616",
-  "mode": "highlights",
+  "run_id": "50589024238",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-20 14:13",
-  "finished_kst": "2026-12-20 14:14",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [
-   "최고: 브라운 평범한 3점슛 59점 (장면 30 / 선수 20 / 상황 5 / 팀 4 / 이야기 0), 점수 매긴 후보 2개"
-  ],
-  "posted": []
+  "started_kst": "2026-12-20 15:03",
+  "finished_kst": "2026-12-20 15:05",
+  "result": "posted",
+  "summary": "카드 1장 올림",
+  "notes": [],
+  "posted": [
+   {
+    "kind": "card",
+    "title": "LAL 114 @ DEN 106",
+    "instagram": "https://www.instagram.com/p/DhKN8-RjuRC/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhKN7IpFdJ7"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "50230520331",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-18 14:13",
-   "finished_kst": "2026-12-18 14:14",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 머레이 평범한 3점슛 72점 (장면 30 / 선수 28 / 상황 5 / 팀 4 / 이야기 5), 점수 매긴 후보 3개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "50236867161",
    "mode": "cards",
@@ -463,6 +455,24 @@
     "최고: 브라운 평범한 3점슛 59점 (장면 30 / 선수 20 / 상황 5 / 팀 4 / 이야기 0), 점수 매긴 후보 2개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "50589024238",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-20 15:03",
+   "finished_kst": "2026-12-20 15:05",
+   "result": "posted",
+   "summary": "카드 1장 올림",
+   "notes": [],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "LAL 114 @ DEN 106",
+     "instagram": "https://www.instagram.com/p/DhKN8-RjuRC/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhKN7IpFdJ7"
+    }
+   ]
   }
  ]
 }
