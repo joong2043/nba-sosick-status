@@ -1,28 +1,19 @@
 {
- "updated_kst": "2026-12-21 15:03",
+ "updated_kst": "2026-12-21 15:14",
  "latest": {
-  "run_id": "50739860426",
-  "mode": "cards",
+  "run_id": "50741160073",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-21 15:03",
-  "finished_kst": "2026-12-21 15:03",
+  "started_kst": "2026-12-21 15:13",
+  "finished_kst": "2026-12-21 15:14",
   "result": "nothing",
-  "summary": "오늘 올릴 카드 다 올림",
-  "notes": [],
+  "summary": "올릴 만한 하이라이트 없음",
+  "notes": [
+   "최고: 스트루스 평범한 3점슛 59점 (장면 30 / 선수 20 / 상황 5 / 팀 2 / 이야기 2), 점수 매긴 후보 2개"
+  ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "50452124170",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-19 15:03",
-   "finished_kst": "2026-12-19 15:03",
-   "result": "nothing",
-   "summary": "오늘 올릴 카드 다 올림",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "50452275676",
    "mode": "cards",
@@ -463,6 +454,19 @@
    "result": "nothing",
    "summary": "오늘 올릴 카드 다 올림",
    "notes": [],
+   "posted": []
+  },
+  {
+   "run_id": "50741160073",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-21 15:13",
+   "finished_kst": "2026-12-21 15:14",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 스트루스 평범한 3점슛 59점 (장면 30 / 선수 20 / 상황 5 / 팀 2 / 이야기 2), 점수 매긴 후보 2개"
+   ],
    "posted": []
   }
  ]
