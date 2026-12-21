@@ -1,30 +1,17 @@
 {
- "updated_kst": "2026-12-21 16:07",
+ "updated_kst": "2026-12-21 16:14",
  "latest": {
-  "run_id": "50748559829",
-  "mode": "cards",
+  "run_id": "50749475523",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-21 16:07",
-  "finished_kst": "2026-12-21 16:07",
+  "started_kst": "2026-12-21 16:14",
+  "finished_kst": "2026-12-21 16:14",
   "result": "nothing",
-  "summary": "오늘 올릴 카드 다 올림",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "50452716945",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-19 15:10",
-   "finished_kst": "2026-12-19 15:11",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 여러 장면 이어붙인 경기 막판 영상 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 5개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "50453049547",
    "mode": "highlights",
@@ -464,6 +451,17 @@
    "finished_kst": "2026-12-21 16:07",
    "result": "nothing",
    "summary": "오늘 올릴 카드 다 올림",
+   "notes": [],
+   "posted": []
+  },
+  {
+   "run_id": "50749475523",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-21 16:14",
+   "finished_kst": "2026-12-21 16:14",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
    "notes": [],
    "posted": []
   }
