@@ -1,32 +1,17 @@
 {
- "updated_kst": "2026-12-21 14:13",
+ "updated_kst": "2026-12-21 15:03",
  "latest": {
-  "run_id": "50733513765",
-  "mode": "highlights",
+  "run_id": "50739860426",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-21 14:13",
-  "finished_kst": "2026-12-21 14:13",
+  "started_kst": "2026-12-21 15:03",
+  "finished_kst": "2026-12-21 15:03",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [
-   "최고: 스트루스 장거리 3점슛 63점 (장면 30 / 선수 20 / 상황 9 / 팀 2 / 이야기 2), 점수 매긴 후보 3개"
-  ],
+  "summary": "오늘 올릴 카드 다 올림",
+  "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "50447602495",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-19 14:38",
-   "finished_kst": "2026-12-19 14:38",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 두 팀 경기 하이라이트 모음 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 3개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "50452124170",
    "mode": "cards",
@@ -467,6 +452,17 @@
    "notes": [
     "최고: 스트루스 장거리 3점슛 63점 (장면 30 / 선수 20 / 상황 9 / 팀 2 / 이야기 2), 점수 매긴 후보 3개"
    ],
+   "posted": []
+  },
+  {
+   "run_id": "50739860426",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-21 15:03",
+   "finished_kst": "2026-12-21 15:03",
+   "result": "nothing",
+   "summary": "오늘 올릴 카드 다 올림",
+   "notes": [],
    "posted": []
   }
  ]
