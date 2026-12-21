@@ -1,39 +1,32 @@
 {
- "updated_kst": "2026-12-21 12:32",
+ "updated_kst": "2026-12-21 13:16",
  "latest": {
-  "run_id": "50719589536",
-  "mode": "highlights",
+  "run_id": "50725289926",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-21 12:29",
-  "finished_kst": "2026-12-21 12:32",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "started_kst": "2026-12-21 13:03",
+  "finished_kst": "2026-12-21 13:16",
+  "result": "posted",
+  "summary": "카드 2장 올림",
   "notes": [
-   "최고: 폴 조지 평범한 3점 81점 (장면 30 / 선수 28 / 상황 12 / 팀 6 / 이야기 5), 점수 매긴 후보 17개"
+   "아직 진행 중 1경기"
   ],
-  "posted": []
+  "posted": [
+   {
+    "kind": "card",
+    "title": "DET 115 @ BOS 118",
+    "instagram": "https://www.instagram.com/p/DhMlD7DDa64/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhMlBB2Ed44"
+   },
+   {
+    "kind": "card",
+    "title": "GS 116 @ MIL 101",
+    "instagram": "https://www.instagram.com/p/DhMmRILDeJB/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhMmPaJkXR4"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "50436252040",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-19 12:33",
-   "finished_kst": "2026-12-19 12:39",
-   "result": "posted",
-   "summary": "하이라이트 1개 올림",
-   "notes": [
-    "최고: 커리 장거리 3점 85점 (장면 30 / 선수 35 / 상황 12 / 팀 8 / 이야기 0), 점수 매긴 후보 43개"
-   ],
-   "posted": [
-    {
-     "kind": "highlight",
-     "title": "골스 112 @ 토론토 115 (Final)",
-     "instagram": "https://www.instagram.com/reel/DhHYaAix8-6/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhHYNhIK1hb"
-    }
-   ]
-  },
   {
    "run_id": "50441028200",
    "mode": "cards",
@@ -502,6 +495,32 @@
     "최고: 폴 조지 평범한 3점 81점 (장면 30 / 선수 28 / 상황 12 / 팀 6 / 이야기 5), 점수 매긴 후보 17개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "50725289926",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-21 13:03",
+   "finished_kst": "2026-12-21 13:16",
+   "result": "posted",
+   "summary": "카드 2장 올림",
+   "notes": [
+    "아직 진행 중 1경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "DET 115 @ BOS 118",
+     "instagram": "https://www.instagram.com/p/DhMlD7DDa64/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhMlBB2Ed44"
+    },
+    {
+     "kind": "card",
+     "title": "GS 116 @ MIL 101",
+     "instagram": "https://www.instagram.com/p/DhMmRILDeJB/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhMmPaJkXR4"
+    }
+   ]
   }
  ]
 }
