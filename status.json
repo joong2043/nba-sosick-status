@@ -1,50 +1,26 @@
 {
- "updated_kst": "2026-12-21 11:29",
+ "updated_kst": "2026-12-21 11:34",
  "latest": {
-  "run_id": "50711530857",
-  "mode": "cards",
+  "run_id": "50712710054",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-21 11:03",
-  "finished_kst": "2026-12-21 11:29",
+  "started_kst": "2026-12-21 11:29",
+  "finished_kst": "2026-12-21 11:34",
   "result": "posted",
-  "summary": "카드 3장 올림",
+  "summary": "하이라이트 1개 올림",
   "notes": [
-   "사진 못 찾아 다시 시도할 경기 1개",
-   "아직 진행 중 3경기"
+   "최고: 야니스 수비수 둘 위로 앤드원 덩크 80점 (장면 36 / 선수 35 / 상황 0 / 팀 4 / 이야기 5), 점수 매긴 후보 17개"
   ],
   "posted": [
    {
-    "kind": "card",
-    "title": "HOU 106 @ TOR 108",
-    "instagram": "https://www.instagram.com/p/DhMXniqDtIi/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhMXklsGvER"
-   },
-   {
-    "kind": "card",
-    "title": "UTAH 115 @ CLE 119",
-    "instagram": "https://www.instagram.com/p/DhMY1ylDlzm/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhMYy2ukX3N"
-   },
-   {
-    "kind": "card",
-    "title": "SAC 107 @ MIA 119",
-    "instagram": "https://www.instagram.com/p/DhMaC_4DhQK/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhMaBJAEZt3"
+    "kind": "highlight",
+    "title": "새크라멘토 107 @ 마이애미 119 (Final)",
+    "instagram": "https://www.instagram.com/reel/DhMakHphrVv/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhMaZ8iqqPR"
    }
   ]
  },
  "runs": [
-  {
-   "run_id": "50429129101",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-19 11:03",
-   "finished_kst": "2026-12-19 11:03",
-   "result": "nothing",
-   "summary": "끝난 경기 없음 (진행 중 12경기)",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "50430197364",
    "mode": "highlights",
@@ -511,6 +487,26 @@
      "title": "SAC 107 @ MIA 119",
      "instagram": "https://www.instagram.com/p/DhMaC_4DhQK/",
      "threads": "https://www.threads.com/@nba.sosick/post/DhMaBJAEZt3"
+    }
+   ]
+  },
+  {
+   "run_id": "50712710054",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-21 11:29",
+   "finished_kst": "2026-12-21 11:34",
+   "result": "posted",
+   "summary": "하이라이트 1개 올림",
+   "notes": [
+    "최고: 야니스 수비수 둘 위로 앤드원 덩크 80점 (장면 36 / 선수 35 / 상황 0 / 팀 4 / 이야기 5), 점수 매긴 후보 17개"
+   ],
+   "posted": [
+    {
+     "kind": "highlight",
+     "title": "새크라멘토 107 @ 마이애미 119 (Final)",
+     "instagram": "https://www.instagram.com/reel/DhMakHphrVv/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhMaZ8iqqPR"
     }
    ]
   }
