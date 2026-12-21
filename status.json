@@ -1,39 +1,38 @@
 {
- "updated_kst": "2026-12-21 11:34",
+ "updated_kst": "2026-12-21 12:28",
  "latest": {
-  "run_id": "50712710054",
-  "mode": "highlights",
+  "run_id": "50718406876",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-21 11:29",
-  "finished_kst": "2026-12-21 11:34",
+  "started_kst": "2026-12-21 12:03",
+  "finished_kst": "2026-12-21 12:28",
   "result": "posted",
-  "summary": "하이라이트 1개 올림",
+  "summary": "카드 3장 올림",
   "notes": [
-   "최고: 야니스 수비수 둘 위로 앤드원 덩크 80점 (장면 36 / 선수 35 / 상황 0 / 팀 4 / 이야기 5), 점수 매긴 후보 17개"
+   "아직 진행 중 2경기"
   ],
   "posted": [
    {
-    "kind": "highlight",
-    "title": "새크라멘토 107 @ 마이애미 119 (Final)",
-    "instagram": "https://www.instagram.com/reel/DhMakHphrVv/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhMaZ8iqqPR"
+    "kind": "card",
+    "title": "WSH 102 @ BKN 105",
+    "instagram": "https://www.instagram.com/p/DhMeVzmGgIg/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhMeTq7jD3v"
+   },
+   {
+    "kind": "card",
+    "title": "OKC 120 @ ATL 110",
+    "instagram": "https://www.instagram.com/p/DhMfmT9Gj0u/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhMfitQDDD0"
+   },
+   {
+    "kind": "card",
+    "title": "SA 109 @ NO 96",
+    "instagram": "https://www.instagram.com/p/DhMg0xumiJT/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhMgxxQjP6x"
    }
   ]
  },
  "runs": [
-  {
-   "run_id": "50430197364",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-19 11:13",
-   "finished_kst": "2026-12-19 11:14",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 테이텀 3점슛 76점 (장면 30 / 선수 35 / 상황 0 / 팀 6 / 이야기 5), 점수 매긴 후보 42개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "50435248652",
    "mode": "cards",
@@ -507,6 +506,38 @@
      "title": "새크라멘토 107 @ 마이애미 119 (Final)",
      "instagram": "https://www.instagram.com/reel/DhMakHphrVv/",
      "threads": "https://www.threads.com/@nba.sosick/post/DhMaZ8iqqPR"
+    }
+   ]
+  },
+  {
+   "run_id": "50718406876",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-21 12:03",
+   "finished_kst": "2026-12-21 12:28",
+   "result": "posted",
+   "summary": "카드 3장 올림",
+   "notes": [
+    "아직 진행 중 2경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "WSH 102 @ BKN 105",
+     "instagram": "https://www.instagram.com/p/DhMeVzmGgIg/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhMeTq7jD3v"
+    },
+    {
+     "kind": "card",
+     "title": "OKC 120 @ ATL 110",
+     "instagram": "https://www.instagram.com/p/DhMfmT9Gj0u/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhMfitQDDD0"
+    },
+    {
+     "kind": "card",
+     "title": "SA 109 @ NO 96",
+     "instagram": "https://www.instagram.com/p/DhMg0xumiJT/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhMgxxQjP6x"
     }
    ]
   }
