@@ -1,54 +1,19 @@
 {
- "updated_kst": "2026-12-21 14:03",
+ "updated_kst": "2026-12-21 14:13",
  "latest": {
-  "run_id": "50732307128",
-  "mode": "cards",
+  "run_id": "50733513765",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-21 14:03",
-  "finished_kst": "2026-12-21 14:03",
+  "started_kst": "2026-12-21 14:13",
+  "finished_kst": "2026-12-21 14:13",
   "result": "nothing",
-  "summary": "오늘 올릴 카드 다 올림",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "아직 진행 중 1경기"
+   "최고: 스트루스 장거리 3점슛 63점 (장면 30 / 선수 20 / 상황 9 / 팀 2 / 이야기 2), 점수 매긴 후보 3개"
   ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "50446642771",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-19 14:03",
-   "finished_kst": "2026-12-19 14:37",
-   "result": "posted",
-   "summary": "카드 4장 올림",
-   "notes": [],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "LAC 106 @ MIA 117",
-     "instagram": "https://www.instagram.com/p/DhHiU38j9Gk/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhHiR1iFpfG"
-    },
-    {
-     "kind": "card",
-     "title": "ORL 101 @ BKN 97",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhHjeN0lqb9"
-    },
-    {
-     "kind": "card",
-     "title": "LAL 131 @ MIN 116",
-     "instagram": "https://www.instagram.com/p/DhHkuORD65P/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhHkqpiFktB"
-    },
-    {
-     "kind": "card",
-     "title": "CHI 111 @ SA 107",
-     "instagram": "https://www.instagram.com/p/DhHl_iVDFlg/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhHl8C2lsER"
-    }
-   ]
-  },
   {
    "run_id": "50447602495",
    "mode": "highlights",
@@ -488,6 +453,19 @@
    "summary": "오늘 올릴 카드 다 올림",
    "notes": [
     "아직 진행 중 1경기"
+   ],
+   "posted": []
+  },
+  {
+   "run_id": "50733513765",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-21 14:13",
+   "finished_kst": "2026-12-21 14:13",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 스트루스 장거리 3점슛 63점 (장면 30 / 선수 20 / 상황 9 / 팀 2 / 이야기 2), 점수 매긴 후보 3개"
    ],
    "posted": []
   }
