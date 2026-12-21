@@ -1,70 +1,19 @@
 {
- "updated_kst": "2026-12-21 12:28",
+ "updated_kst": "2026-12-21 12:32",
  "latest": {
-  "run_id": "50718406876",
-  "mode": "cards",
+  "run_id": "50719589536",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-21 12:03",
-  "finished_kst": "2026-12-21 12:28",
-  "result": "posted",
-  "summary": "카드 3장 올림",
+  "started_kst": "2026-12-21 12:29",
+  "finished_kst": "2026-12-21 12:32",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "아직 진행 중 2경기"
+   "최고: 폴 조지 평범한 3점 81점 (장면 30 / 선수 28 / 상황 12 / 팀 6 / 이야기 5), 점수 매긴 후보 17개"
   ],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "WSH 102 @ BKN 105",
-    "instagram": "https://www.instagram.com/p/DhMeVzmGgIg/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhMeTq7jD3v"
-   },
-   {
-    "kind": "card",
-    "title": "OKC 120 @ ATL 110",
-    "instagram": "https://www.instagram.com/p/DhMfmT9Gj0u/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhMfitQDDD0"
-   },
-   {
-    "kind": "card",
-    "title": "SA 109 @ NO 96",
-    "instagram": "https://www.instagram.com/p/DhMg0xumiJT/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhMgxxQjP6x"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "50435248652",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-19 12:03",
-   "finished_kst": "2026-12-19 12:32",
-   "result": "posted",
-   "summary": "카드 3장 올림",
-   "notes": [
-    "다음 실행 대기 1개"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "OKC 109 @ CHA 121",
-     "instagram": "https://www.instagram.com/p/DhHVIbPDahi/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhHVFcQESDX"
-    },
-    {
-     "kind": "card",
-     "title": "NY 105 @ WSH 108",
-     "instagram": "https://www.instagram.com/p/DhHWZukDRb0/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhHWW2WkUew"
-    },
-    {
-     "kind": "card",
-     "title": "UTAH 129 @ BOS 144",
-     "instagram": "https://www.instagram.com/p/DhHXrNGDQ5b/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhHXoBtEaJF"
-    }
-   ]
-  },
   {
    "run_id": "50436252040",
    "mode": "highlights",
@@ -540,6 +489,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhMgxxQjP6x"
     }
    ]
+  },
+  {
+   "run_id": "50719589536",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-21 12:29",
+   "finished_kst": "2026-12-21 12:32",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 폴 조지 평범한 3점 81점 (장면 30 / 선수 28 / 상황 12 / 팀 6 / 이야기 5), 점수 매긴 후보 17개"
+   ],
+   "posted": []
   }
  ]
 }
