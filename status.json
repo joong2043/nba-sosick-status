@@ -1,32 +1,39 @@
 {
- "updated_kst": "2026-12-21 10:13",
+ "updated_kst": "2026-12-21 11:29",
  "latest": {
-  "run_id": "50705986609",
-  "mode": "highlights",
+  "run_id": "50711530857",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-21 10:13",
-  "finished_kst": "2026-12-21 10:13",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "started_kst": "2026-12-21 11:03",
+  "finished_kst": "2026-12-21 11:29",
+  "result": "posted",
+  "summary": "카드 3장 올림",
   "notes": [
-   "최고: 야니스 수비를 버티고 앤드원 74점 (장면 30 / 선수 35 / 상황 0 / 팀 4 / 이야기 5), 점수 매긴 후보 9개"
+   "사진 못 찾아 다시 시도할 경기 1개",
+   "아직 진행 중 3경기"
   ],
-  "posted": []
+  "posted": [
+   {
+    "kind": "card",
+    "title": "HOU 106 @ TOR 108",
+    "instagram": "https://www.instagram.com/p/DhMXniqDtIi/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhMXklsGvER"
+   },
+   {
+    "kind": "card",
+    "title": "UTAH 115 @ CLE 119",
+    "instagram": "https://www.instagram.com/p/DhMY1ylDlzm/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhMYy2ukX3N"
+   },
+   {
+    "kind": "card",
+    "title": "SAC 107 @ MIA 119",
+    "instagram": "https://www.instagram.com/p/DhMaC_4DhQK/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhMaBJAEZt3"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "50423687114",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-19 10:13",
-   "finished_kst": "2026-12-19 10:14",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 길저스알렉산더 평범한 3점슛 73점 (장면 30 / 선수 35 / 상황 2 / 팀 6 / 이야기 0), 점수 매긴 후보 9개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "50429129101",
    "mode": "cards",
@@ -473,6 +480,39 @@
     "최고: 야니스 수비를 버티고 앤드원 74점 (장면 30 / 선수 35 / 상황 0 / 팀 4 / 이야기 5), 점수 매긴 후보 9개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "50711530857",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-21 11:03",
+   "finished_kst": "2026-12-21 11:29",
+   "result": "posted",
+   "summary": "카드 3장 올림",
+   "notes": [
+    "사진 못 찾아 다시 시도할 경기 1개",
+    "아직 진행 중 3경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "HOU 106 @ TOR 108",
+     "instagram": "https://www.instagram.com/p/DhMXniqDtIi/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhMXklsGvER"
+    },
+    {
+     "kind": "card",
+     "title": "UTAH 115 @ CLE 119",
+     "instagram": "https://www.instagram.com/p/DhMY1ylDlzm/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhMYy2ukX3N"
+    },
+    {
+     "kind": "card",
+     "title": "SAC 107 @ MIA 119",
+     "instagram": "https://www.instagram.com/p/DhMaC_4DhQK/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhMaBJAEZt3"
+    }
+   ]
   }
  ]
 }
