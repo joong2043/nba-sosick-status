@@ -1,37 +1,17 @@
 {
- "updated_kst": "2026-12-22 15:19",
+ "updated_kst": "2026-12-22 16:29",
  "latest": {
-  "run_id": "50988111720",
-  "mode": "highlights",
+  "run_id": "51000545004",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-22 15:19",
-  "finished_kst": "2026-12-22 15:19",
+  "started_kst": "2026-12-22 16:29",
+  "finished_kst": "2026-12-22 16:29",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [
-   "최고: 돈치치 어렵게 넣은 앤드원 90점 (장면 30 / 선수 35 / 상황 12 / 팀 8 / 이야기 5), 점수 매긴 후보 6개"
-  ],
+  "summary": "오늘 올릴 카드 다 올림",
+  "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "50589024238",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-20 15:03",
-   "finished_kst": "2026-12-20 15:05",
-   "result": "posted",
-   "summary": "카드 1장 올림",
-   "notes": [],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "LAL 114 @ DEN 106",
-     "instagram": "https://www.instagram.com/p/DhKN8-RjuRC/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhKN7IpFdJ7"
-    }
-   ]
-  },
   {
    "run_id": "50589423939",
    "mode": "cards",
@@ -499,6 +479,17 @@
    "notes": [
     "최고: 돈치치 어렵게 넣은 앤드원 90점 (장면 30 / 선수 35 / 상황 12 / 팀 8 / 이야기 5), 점수 매긴 후보 6개"
    ],
+   "posted": []
+  },
+  {
+   "run_id": "51000545004",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-22 16:29",
+   "finished_kst": "2026-12-22 16:29",
+   "result": "nothing",
+   "summary": "오늘 올릴 카드 다 올림",
+   "notes": [],
    "posted": []
   }
  ]
