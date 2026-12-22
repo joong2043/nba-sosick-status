@@ -1,39 +1,26 @@
 {
- "updated_kst": "2026-12-22 14:04",
+ "updated_kst": "2026-12-22 14:19",
  "latest": {
-  "run_id": "50977393306",
-  "mode": "cards",
+  "run_id": "50978905801",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-22 14:03",
-  "finished_kst": "2026-12-22 14:04",
+  "started_kst": "2026-12-22 14:13",
+  "finished_kst": "2026-12-22 14:19",
   "result": "posted",
-  "summary": "카드 1장 올림",
+  "summary": "하이라이트 1개 올림",
   "notes": [
-   "아직 진행 중 2경기"
+   "최고: 돈치치 3점슛 90점 (장면 30 / 선수 35 / 상황 12 / 팀 8 / 이야기 5), 점수 매긴 후보 6개"
   ],
   "posted": [
    {
-    "kind": "card",
-    "title": "MIL 103 @ SA 118",
-    "instagram": "https://www.instagram.com/p/DhPQkFwjcLF/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhPQgrnjoUY"
+    "kind": "highlight",
+    "title": "인디애나 100 @ 레이커스 101 (4:26 - 4th)",
+    "instagram": "https://www.instagram.com/reel/DhPSSZWuHEe/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhPSCbrBbv0"
    }
   ]
  },
  "runs": [
-  {
-   "run_id": "50579581620",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-20 13:13",
-   "finished_kst": "2026-12-20 13:13",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 머레이 4쿼터 접전 중 앤드원 76점 (장면 30 / 선수 28 / 상황 12 / 팀 4 / 이야기 2), 점수 매긴 후보 4개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "50583871026",
    "mode": "cards",
@@ -487,6 +474,26 @@
      "title": "MIL 103 @ SA 118",
      "instagram": "https://www.instagram.com/p/DhPQkFwjcLF/",
      "threads": "https://www.threads.com/@nba.sosick/post/DhPQgrnjoUY"
+    }
+   ]
+  },
+  {
+   "run_id": "50978905801",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-22 14:13",
+   "finished_kst": "2026-12-22 14:19",
+   "result": "posted",
+   "summary": "하이라이트 1개 올림",
+   "notes": [
+    "최고: 돈치치 3점슛 90점 (장면 30 / 선수 35 / 상황 12 / 팀 8 / 이야기 5), 점수 매긴 후보 6개"
+   ],
+   "posted": [
+    {
+     "kind": "highlight",
+     "title": "인디애나 100 @ 레이커스 101 (4:26 - 4th)",
+     "instagram": "https://www.instagram.com/reel/DhPSSZWuHEe/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhPSCbrBbv0"
     }
    ]
   }
