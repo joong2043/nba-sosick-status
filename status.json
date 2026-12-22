@@ -1,39 +1,30 @@
 {
- "updated_kst": "2026-12-22 14:19",
+ "updated_kst": "2026-12-22 15:18",
  "latest": {
-  "run_id": "50978905801",
-  "mode": "highlights",
+  "run_id": "50986525285",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-22 14:13",
-  "finished_kst": "2026-12-22 14:19",
+  "started_kst": "2026-12-22 15:03",
+  "finished_kst": "2026-12-22 15:18",
   "result": "posted",
-  "summary": "하이라이트 1개 올림",
-  "notes": [
-   "최고: 돈치치 3점슛 90점 (장면 30 / 선수 35 / 상황 12 / 팀 8 / 이야기 5), 점수 매긴 후보 6개"
-  ],
+  "summary": "카드 2장 올림",
+  "notes": [],
   "posted": [
    {
-    "kind": "highlight",
-    "title": "인디애나 100 @ 레이커스 101 (4:26 - 4th)",
-    "instagram": "https://www.instagram.com/reel/DhPSSZWuHEe/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhPSCbrBbv0"
+    "kind": "card",
+    "title": "IND 108 @ LAL 109",
+    "instagram": "https://www.instagram.com/p/DhPXzt8GhmH/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhPXwVBnK-S"
+   },
+   {
+    "kind": "card",
+    "title": "DEN 126 @ LAC 88",
+    "instagram": "https://www.instagram.com/p/DhPZFEWGp5X/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhPZBUsnO48"
    }
   ]
  },
  "runs": [
-  {
-   "run_id": "50583871026",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-20 14:03",
-   "finished_kst": "2026-12-20 14:04",
-   "result": "nothing",
-   "summary": "이번엔 올린 것 없음",
-   "notes": [
-    "사진 못 찾아 다시 시도할 경기 1개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "50584755616",
    "mode": "highlights",
@@ -494,6 +485,30 @@
      "title": "인디애나 100 @ 레이커스 101 (4:26 - 4th)",
      "instagram": "https://www.instagram.com/reel/DhPSSZWuHEe/",
      "threads": "https://www.threads.com/@nba.sosick/post/DhPSCbrBbv0"
+    }
+   ]
+  },
+  {
+   "run_id": "50986525285",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-22 15:03",
+   "finished_kst": "2026-12-22 15:18",
+   "result": "posted",
+   "summary": "카드 2장 올림",
+   "notes": [],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "IND 108 @ LAL 109",
+     "instagram": "https://www.instagram.com/p/DhPXzt8GhmH/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhPXwVBnK-S"
+    },
+    {
+     "kind": "card",
+     "title": "DEN 126 @ LAC 88",
+     "instagram": "https://www.instagram.com/p/DhPZFEWGp5X/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhPZBUsnO48"
     }
    ]
   }
