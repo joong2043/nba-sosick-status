@@ -1,39 +1,26 @@
 {
- "updated_kst": "2026-12-22 13:32",
+ "updated_kst": "2026-12-22 14:04",
  "latest": {
-  "run_id": "50970014925",
-  "mode": "highlights",
+  "run_id": "50977393306",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-22 13:31",
-  "finished_kst": "2026-12-22 13:32",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "started_kst": "2026-12-22 14:03",
+  "finished_kst": "2026-12-22 14:04",
+  "result": "posted",
+  "summary": "카드 1장 올림",
   "notes": [
-   "최고: 돈치치 3점슛 77점 (장면 30 / 선수 35 / 상황 2 / 팀 8 / 이야기 2), 점수 매긴 후보 15개"
+   "아직 진행 중 2경기"
   ],
-  "posted": []
+  "posted": [
+   {
+    "kind": "card",
+    "title": "MIL 103 @ SA 118",
+    "instagram": "https://www.instagram.com/p/DhPQkFwjcLF/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhPQgrnjoUY"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "50578712573",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-20 13:03",
-   "finished_kst": "2026-12-20 13:05",
-   "result": "posted",
-   "summary": "카드 1장 올림",
-   "notes": [
-    "아직 진행 중 1경기"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "CHI 107 @ DAL 128",
-     "instagram": "https://www.instagram.com/p/DhKAPdNjUtL/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhKANm_DXx9"
-    }
-   ]
-  },
   {
    "run_id": "50579581620",
    "mode": "highlights",
@@ -482,6 +469,26 @@
     "최고: 돈치치 3점슛 77점 (장면 30 / 선수 35 / 상황 2 / 팀 8 / 이야기 2), 점수 매긴 후보 15개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "50977393306",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-22 14:03",
+   "finished_kst": "2026-12-22 14:04",
+   "result": "posted",
+   "summary": "카드 1장 올림",
+   "notes": [
+    "아직 진행 중 2경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "MIL 103 @ SA 118",
+     "instagram": "https://www.instagram.com/p/DhPQkFwjcLF/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhPQgrnjoUY"
+    }
+   ]
   }
  ]
 }
