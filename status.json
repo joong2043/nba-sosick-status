@@ -1,32 +1,33 @@
 {
- "updated_kst": "2026-12-22 12:14",
+ "updated_kst": "2026-12-22 13:30",
  "latest": {
-  "run_id": "50961050705",
-  "mode": "highlights",
+  "run_id": "50968506387",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-22 12:13",
-  "finished_kst": "2026-12-22 12:14",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "started_kst": "2026-12-22 13:03",
+  "finished_kst": "2026-12-22 13:30",
+  "result": "posted",
+  "summary": "카드 2장 올림",
   "notes": [
-   "최고: 파월 앤드원 74점 (장면 30 / 선수 28 / 상황 5 / 팀 6 / 이야기 5), 점수 매긴 후보 13개"
+   "다음 실행 대기 1개",
+   "아직 진행 중 2경기"
   ],
-  "posted": []
+  "posted": [
+   {
+    "kind": "card",
+    "title": "CHI 122 @ MIA 128",
+    "instagram": "https://www.instagram.com/p/DhPKUH2kRK-/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhPKRN4Di-k"
+   },
+   {
+    "kind": "card",
+    "title": "PHX 119 @ MIN 113",
+    "instagram": "https://www.instagram.com/p/DhPLj-KpCe2/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhPLhECDuR3"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "50573506473",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-20 12:03",
-   "finished_kst": "2026-12-20 12:03",
-   "result": "nothing",
-   "summary": "오늘 올릴 카드 다 올림",
-   "notes": [
-    "아직 진행 중 2경기"
-   ],
-   "posted": []
-  },
   {
    "run_id": "50574395660",
    "mode": "highlights",
@@ -468,6 +469,33 @@
     "최고: 파월 앤드원 74점 (장면 30 / 선수 28 / 상황 5 / 팀 6 / 이야기 5), 점수 매긴 후보 13개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "50968506387",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-22 13:03",
+   "finished_kst": "2026-12-22 13:30",
+   "result": "posted",
+   "summary": "카드 2장 올림",
+   "notes": [
+    "다음 실행 대기 1개",
+    "아직 진행 중 2경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "CHI 122 @ MIA 128",
+     "instagram": "https://www.instagram.com/p/DhPKUH2kRK-/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhPKRN4Di-k"
+    },
+    {
+     "kind": "card",
+     "title": "PHX 119 @ MIN 113",
+     "instagram": "https://www.instagram.com/p/DhPLj-KpCe2/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhPLhECDuR3"
+    }
+   ]
   }
  ]
 }
