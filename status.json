@@ -1,39 +1,19 @@
 {
- "updated_kst": "2026-12-22 12:07",
+ "updated_kst": "2026-12-22 12:14",
  "latest": {
-  "run_id": "50959525893",
-  "mode": "cards",
+  "run_id": "50961050705",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-22 12:03",
-  "finished_kst": "2026-12-22 12:07",
-  "result": "posted",
-  "summary": "카드 1장 올림",
+  "started_kst": "2026-12-22 12:13",
+  "finished_kst": "2026-12-22 12:14",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "아직 진행 중 6경기"
+   "최고: 파월 앤드원 74점 (장면 30 / 선수 28 / 상황 5 / 팀 6 / 이야기 5), 점수 매긴 후보 13개"
   ],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "PHI 96 @ CHA 107",
-    "instagram": "https://www.instagram.com/p/DhPDJv4mjeU/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhPDGyTFmhF"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "50569114226",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-20 11:13",
-   "finished_kst": "2026-12-20 11:13",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 플래그 평범한 덩크 64점 (장면 30 / 선수 28 / 상황 0 / 팀 4 / 이야기 2), 점수 매긴 후보 4개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "50573506473",
    "mode": "cards",
@@ -475,6 +455,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhPDGyTFmhF"
     }
    ]
+  },
+  {
+   "run_id": "50961050705",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-22 12:13",
+   "finished_kst": "2026-12-22 12:14",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 파월 앤드원 74점 (장면 30 / 선수 28 / 상황 5 / 팀 6 / 이야기 5), 점수 매긴 후보 13개"
+   ],
+   "posted": []
   }
  ]
 }
