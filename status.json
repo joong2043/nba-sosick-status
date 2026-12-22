@@ -1,46 +1,19 @@
 {
- "updated_kst": "2026-12-22 13:30",
+ "updated_kst": "2026-12-22 13:32",
  "latest": {
-  "run_id": "50968506387",
-  "mode": "cards",
+  "run_id": "50970014925",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-22 13:03",
-  "finished_kst": "2026-12-22 13:30",
-  "result": "posted",
-  "summary": "카드 2장 올림",
+  "started_kst": "2026-12-22 13:31",
+  "finished_kst": "2026-12-22 13:32",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "다음 실행 대기 1개",
-   "아직 진행 중 2경기"
+   "최고: 돈치치 3점슛 77점 (장면 30 / 선수 35 / 상황 2 / 팀 8 / 이야기 2), 점수 매긴 후보 15개"
   ],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "CHI 122 @ MIA 128",
-    "instagram": "https://www.instagram.com/p/DhPKUH2kRK-/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhPKRN4Di-k"
-   },
-   {
-    "kind": "card",
-    "title": "PHX 119 @ MIN 113",
-    "instagram": "https://www.instagram.com/p/DhPLj-KpCe2/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhPLhECDuR3"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "50574395660",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-20 12:13",
-   "finished_kst": "2026-12-20 12:14",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 플래그 수비 뚫고 앤드원 67점 (장면 30 / 선수 28 / 상황 0 / 팀 4 / 이야기 5), 점수 매긴 후보 14개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "50578712573",
    "mode": "cards",
@@ -496,6 +469,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhPLhECDuR3"
     }
    ]
+  },
+  {
+   "run_id": "50970014925",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-22 13:31",
+   "finished_kst": "2026-12-22 13:32",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 돈치치 3점슛 77점 (장면 30 / 선수 35 / 상황 2 / 팀 8 / 이야기 2), 점수 매긴 후보 15개"
+   ],
+   "posted": []
   }
  ]
 }
