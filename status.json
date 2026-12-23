@@ -1,37 +1,19 @@
 {
- "updated_kst": "2026-12-23 15:05",
+ "updated_kst": "2026-12-23 15:14",
  "latest": {
-  "run_id": "51261912793",
-  "mode": "cards",
+  "run_id": "51263579328",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-23 15:03",
-  "finished_kst": "2026-12-23 15:05",
-  "result": "posted",
-  "summary": "카드 1장 올림",
-  "notes": [],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "DAL 128 @ GS 118",
-    "instagram": "https://www.instagram.com/p/DhR8ZEEjWTh/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhR8WE2ERMw"
-   }
-  ]
+  "started_kst": "2026-12-23 15:13",
+  "finished_kst": "2026-12-23 15:14",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
+  "notes": [
+   "최고: 플래그 3점슛 69점 (장면 30 / 선수 28 / 상황 5 / 팀 4 / 이야기 2), 점수 매긴 후보 4개"
+  ],
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "50733513765",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-21 14:13",
-   "finished_kst": "2026-12-21 14:13",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 스트루스 장거리 3점슛 63점 (장면 30 / 선수 20 / 상황 9 / 팀 2 / 이야기 2), 점수 매긴 후보 3개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "50739860426",
    "mode": "cards",
@@ -460,6 +442,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhR8WE2ERMw"
     }
    ]
+  },
+  {
+   "run_id": "51263579328",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-23 15:13",
+   "finished_kst": "2026-12-23 15:14",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 플래그 3점슛 69점 (장면 30 / 선수 28 / 상황 5 / 팀 4 / 이야기 2), 점수 매긴 후보 4개"
+   ],
+   "posted": []
   }
  ]
 }
