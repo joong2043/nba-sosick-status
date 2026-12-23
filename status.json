@@ -1,33 +1,17 @@
 {
- "updated_kst": "2026-12-23 10:14",
+ "updated_kst": "2026-12-23 11:03",
  "latest": {
-  "run_id": "51216125954",
-  "mode": "highlights",
+  "run_id": "51224236772",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-23 10:13",
-  "finished_kst": "2026-12-23 10:14",
+  "started_kst": "2026-12-23 11:03",
+  "finished_kst": "2026-12-23 11:03",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [
-   "최고: AD 강력한 앨리웁 덩크 63점 (장면 33 / 선수 28 / 상황 0 / 팀 2 / 이야기 0), 점수 매긴 후보 5개"
-  ],
+  "summary": "끝난 경기 없음 (진행 중 3경기)",
+  "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "50704854675",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-21 10:03",
-   "finished_kst": "2026-12-21 10:05",
-   "result": "nothing",
-   "summary": "이번엔 올린 것 없음",
-   "notes": [
-    "사진 못 찾아 다시 시도할 경기 2개",
-    "아직 진행 중 7경기"
-   ],
-   "posted": []
-  },
   {
    "run_id": "50705986609",
    "mode": "highlights",
@@ -492,6 +476,17 @@
    "notes": [
     "최고: AD 강력한 앨리웁 덩크 63점 (장면 33 / 선수 28 / 상황 0 / 팀 2 / 이야기 0), 점수 매긴 후보 5개"
    ],
+   "posted": []
+  },
+  {
+   "run_id": "51224236772",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-23 11:03",
+   "finished_kst": "2026-12-23 11:03",
+   "result": "nothing",
+   "summary": "끝난 경기 없음 (진행 중 3경기)",
+   "notes": [],
    "posted": []
   }
  ]
