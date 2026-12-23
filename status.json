@@ -1,51 +1,26 @@
 {
- "updated_kst": "2026-12-23 12:13",
+ "updated_kst": "2026-12-23 13:05",
  "latest": {
-  "run_id": "51235489485",
-  "mode": "highlights",
+  "run_id": "51243273772",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-23 12:13",
-  "finished_kst": "2026-12-23 12:13",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "started_kst": "2026-12-23 13:03",
+  "finished_kst": "2026-12-23 13:05",
+  "result": "posted",
+  "summary": "카드 1장 올림",
   "notes": [
-   "최고: 퀴클리 3점슛 62점 (장면 30 / 선수 20 / 상황 5 / 팀 2 / 이야기 5), 점수 매긴 후보 5개"
+   "아직 진행 중 1경기"
   ],
-  "posted": []
+  "posted": [
+   {
+    "kind": "card",
+    "title": "DET 127 @ OKC 117",
+    "instagram": "https://www.instagram.com/p/DhRumr_jQdD/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhRujk8Dh26"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "50718406876",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-21 12:03",
-   "finished_kst": "2026-12-21 12:28",
-   "result": "posted",
-   "summary": "카드 3장 올림",
-   "notes": [
-    "아직 진행 중 2경기"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "WSH 102 @ BKN 105",
-     "instagram": "https://www.instagram.com/p/DhMeVzmGgIg/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhMeTq7jD3v"
-    },
-    {
-     "kind": "card",
-     "title": "OKC 120 @ ATL 110",
-     "instagram": "https://www.instagram.com/p/DhMfmT9Gj0u/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhMfitQDDD0"
-    },
-    {
-     "kind": "card",
-     "title": "SA 109 @ NO 96",
-     "instagram": "https://www.instagram.com/p/DhMg0xumiJT/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhMgxxQjP6x"
-    }
-   ]
-  },
   {
    "run_id": "50719589536",
    "mode": "highlights",
@@ -470,6 +445,26 @@
     "최고: 퀴클리 3점슛 62점 (장면 30 / 선수 20 / 상황 5 / 팀 2 / 이야기 5), 점수 매긴 후보 5개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "51243273772",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-23 13:03",
+   "finished_kst": "2026-12-23 13:05",
+   "result": "posted",
+   "summary": "카드 1장 올림",
+   "notes": [
+    "아직 진행 중 1경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "DET 127 @ OKC 117",
+     "instagram": "https://www.instagram.com/p/DhRumr_jQdD/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhRujk8Dh26"
+    }
+   ]
   }
  ]
 }
