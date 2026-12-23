@@ -1,30 +1,17 @@
 {
- "updated_kst": "2026-12-22 16:30",
+ "updated_kst": "2026-12-23 10:03",
  "latest": {
-  "run_id": "51000782859",
-  "mode": "highlights",
+  "run_id": "51214431678",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-22 16:30",
-  "finished_kst": "2026-12-22 16:30",
+  "started_kst": "2026-12-23 10:03",
+  "finished_kst": "2026-12-23 10:03",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "summary": "끝난 경기 없음 (진행 중 3경기)",
   "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "50589903009",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-20 15:13",
-   "finished_kst": "2026-12-20 15:13",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 두 팀 이름만 있는 경기 하이라이트 모음, 선수 이름 없음 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 1개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "50590123376",
    "mode": "highlights",
@@ -489,6 +476,17 @@
    "finished_kst": "2026-12-22 16:30",
    "result": "nothing",
    "summary": "올릴 만한 하이라이트 없음",
+   "notes": [],
+   "posted": []
+  },
+  {
+   "run_id": "51214431678",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-23 10:03",
+   "finished_kst": "2026-12-23 10:03",
+   "result": "nothing",
+   "summary": "끝난 경기 없음 (진행 중 3경기)",
    "notes": [],
    "posted": []
   }
