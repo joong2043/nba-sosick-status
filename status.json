@@ -1,46 +1,19 @@
 {
- "updated_kst": "2026-12-23 12:05",
+ "updated_kst": "2026-12-23 12:13",
  "latest": {
-  "run_id": "51233885734",
-  "mode": "cards",
+  "run_id": "51235489485",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-23 12:03",
-  "finished_kst": "2026-12-23 12:05",
-  "result": "posted",
-  "summary": "카드 1장 올림",
+  "started_kst": "2026-12-23 12:13",
+  "finished_kst": "2026-12-23 12:13",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "아직 진행 중 2경기"
+   "최고: 퀴클리 3점슛 62점 (장면 30 / 선수 20 / 상황 5 / 팀 2 / 이야기 5), 점수 매긴 후보 5개"
   ],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "TOR 102 @ WSH 109",
-    "instagram": "https://www.instagram.com/p/DhRnsX-Dbsf/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhRnqkblm8s"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "50712710054",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-21 11:29",
-   "finished_kst": "2026-12-21 11:34",
-   "result": "posted",
-   "summary": "하이라이트 1개 올림",
-   "notes": [
-    "최고: 야니스 수비수 둘 위로 앤드원 덩크 80점 (장면 36 / 선수 35 / 상황 0 / 팀 4 / 이야기 5), 점수 매긴 후보 17개"
-   ],
-   "posted": [
-    {
-     "kind": "highlight",
-     "title": "새크라멘토 107 @ 마이애미 119 (Final)",
-     "instagram": "https://www.instagram.com/reel/DhMakHphrVv/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhMaZ8iqqPR"
-    }
-   ]
-  },
   {
    "run_id": "50718406876",
    "mode": "cards",
@@ -484,6 +457,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhRnqkblm8s"
     }
    ]
+  },
+  {
+   "run_id": "51235489485",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-23 12:13",
+   "finished_kst": "2026-12-23 12:13",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 퀴클리 3점슛 62점 (장면 30 / 선수 20 / 상황 5 / 팀 2 / 이야기 5), 점수 매긴 후보 5개"
+   ],
+   "posted": []
   }
  ]
 }
