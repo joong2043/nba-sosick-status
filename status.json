@@ -1,37 +1,26 @@
 {
- "updated_kst": "2026-12-24 16:21",
+ "updated_kst": "2026-12-24 16:34",
  "latest": {
-  "run_id": "51534719065",
-  "mode": "cards",
+  "run_id": "51535509886",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-24 16:19",
-  "finished_kst": "2026-12-24 16:21",
+  "started_kst": "2026-12-24 16:24",
+  "finished_kst": "2026-12-24 16:34",
   "result": "posted",
-  "summary": "카드 1장 올림",
-  "notes": [],
+  "summary": "하이라이트 1개 올림",
+  "notes": [
+   "최고: 커리 로고 근처 장거리 3점 90점 (장면 33 / 선수 35 / 상황 9 / 팀 8 / 이야기 5), 점수 매긴 후보 1개"
+  ],
   "posted": [
    {
-    "kind": "card",
-    "title": "GS 109 @ LAC 114",
-    "instagram": "https://www.instagram.com/p/DhUp4ftDqSe/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhUp1YGlkFJ"
+    "kind": "highlight",
+    "title": "골스 109 @ 클리퍼스 114 (Final)",
+    "instagram": "https://www.instagram.com/reel/DhUrVi3tnqc/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhUrOreSjO5"
    }
   ]
  },
  "runs": [
-  {
-   "run_id": "50988111720",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-22 15:19",
-   "finished_kst": "2026-12-22 15:19",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 돈치치 어렵게 넣은 앤드원 90점 (장면 30 / 선수 35 / 상황 12 / 팀 8 / 이야기 5), 점수 매긴 후보 6개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "51000545004",
    "mode": "cards",
@@ -471,6 +460,26 @@
      "title": "GS 109 @ LAC 114",
      "instagram": "https://www.instagram.com/p/DhUp4ftDqSe/",
      "threads": "https://www.threads.com/@nba.sosick/post/DhUp1YGlkFJ"
+    }
+   ]
+  },
+  {
+   "run_id": "51535509886",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-24 16:24",
+   "finished_kst": "2026-12-24 16:34",
+   "result": "posted",
+   "summary": "하이라이트 1개 올림",
+   "notes": [
+    "최고: 커리 로고 근처 장거리 3점 90점 (장면 33 / 선수 35 / 상황 9 / 팀 8 / 이야기 5), 점수 매긴 후보 1개"
+   ],
+   "posted": [
+    {
+     "kind": "highlight",
+     "title": "골스 109 @ 클리퍼스 114 (Final)",
+     "instagram": "https://www.instagram.com/reel/DhUrVi3tnqc/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhUrOreSjO5"
     }
    ]
   }
