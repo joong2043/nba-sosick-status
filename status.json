@@ -1,52 +1,19 @@
 {
  "updated_kst": "2026-12-24 13:32",
  "latest": {
-  "run_id": "51505647505",
-  "mode": "cards",
+  "run_id": "51507113154",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-24 13:03",
+  "started_kst": "2026-12-24 13:32",
   "finished_kst": "2026-12-24 13:32",
-  "result": "posted",
-  "summary": "카드 3장 올림",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "다음 실행 대기 1개",
-   "아직 진행 중 3경기"
+   "최고: 돈치치 장거리 3점슛 75점 (장면 30 / 선수 35 / 상황 0 / 팀 8 / 이야기 2), 점수 매긴 후보 9개"
   ],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "POR 104 @ BOS 107",
-    "instagram": "https://www.instagram.com/p/DhUUBVVnZ4c/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhUT-JtEUTs"
-   },
-   {
-    "kind": "card",
-    "title": "SA 94 @ BKN 90",
-    "instagram": "https://www.instagram.com/p/DhUVQKWD_R1/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhUVMxqkY_h"
-   },
-   {
-    "kind": "card",
-    "title": "HOU 124 @ PHI 97",
-    "instagram": "https://www.instagram.com/p/DhUWdVRI7aL/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhUWbpCEeYP"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "50961050705",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-22 12:13",
-   "finished_kst": "2026-12-22 12:14",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 파월 앤드원 74점 (장면 30 / 선수 28 / 상황 5 / 팀 6 / 이야기 5), 점수 매긴 후보 13개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "50968506387",
    "mode": "cards",
@@ -504,6 +471,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhUWbpCEeYP"
     }
    ]
+  },
+  {
+   "run_id": "51507113154",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-24 13:32",
+   "finished_kst": "2026-12-24 13:32",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 돈치치 장거리 3점슛 75점 (장면 30 / 선수 35 / 상황 0 / 팀 8 / 이야기 2), 점수 매긴 후보 9개"
+   ],
+   "posted": []
   }
  ]
 }
