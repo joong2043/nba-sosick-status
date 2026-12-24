@@ -1,30 +1,19 @@
 {
- "updated_kst": "2026-12-24 11:03",
+ "updated_kst": "2026-12-24 11:14",
  "latest": {
-  "run_id": "51487897769",
-  "mode": "cards",
+  "run_id": "51489404340",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-24 11:03",
-  "finished_kst": "2026-12-24 11:03",
+  "started_kst": "2026-12-24 11:13",
+  "finished_kst": "2026-12-24 11:14",
   "result": "nothing",
-  "summary": "끝난 경기 없음 (진행 중 15경기)",
-  "notes": [],
+  "summary": "올릴 만한 하이라이트 없음",
+  "notes": [
+   "최고: 웸반야마 앨리웁 71점 (장면 30 / 선수 35 / 상황 0 / 팀 6 / 이야기 0), 점수 매긴 후보 21개"
+  ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "50942489075",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-22 10:13",
-   "finished_kst": "2026-12-22 10:14",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 아브디야 덩크 60점 (장면 30 / 선수 28 / 상황 0 / 팀 2 / 이야기 0), 점수 매긴 후보 7개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "50950253919",
    "mode": "cards",
@@ -452,6 +441,19 @@
    "result": "nothing",
    "summary": "끝난 경기 없음 (진행 중 15경기)",
    "notes": [],
+   "posted": []
+  },
+  {
+   "run_id": "51489404340",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-24 11:13",
+   "finished_kst": "2026-12-24 11:14",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 웸반야마 앨리웁 71점 (장면 30 / 선수 35 / 상황 0 / 팀 6 / 이야기 0), 점수 매긴 후보 21개"
+   ],
    "posted": []
   }
  ]
