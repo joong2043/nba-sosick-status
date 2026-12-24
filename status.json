@@ -1,43 +1,24 @@
 {
- "updated_kst": "2026-12-24 15:19",
+ "updated_kst": "2026-12-24 16:21",
  "latest": {
-  "run_id": "51524531924",
-  "mode": "highlights",
+  "run_id": "51534719065",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-24 15:19",
-  "finished_kst": "2026-12-24 15:19",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [
-   "최고: 고든 리버스 앨리웁 덩크 64점 (장면 33 / 선수 20 / 상황 9 / 팀 2 / 이야기 0), 점수 매긴 후보 4개"
-  ],
-  "posted": []
+  "started_kst": "2026-12-24 16:19",
+  "finished_kst": "2026-12-24 16:21",
+  "result": "posted",
+  "summary": "카드 1장 올림",
+  "notes": [],
+  "posted": [
+   {
+    "kind": "card",
+    "title": "GS 109 @ LAC 114",
+    "instagram": "https://www.instagram.com/p/DhUp4ftDqSe/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhUp1YGlkFJ"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "50986525285",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-22 15:03",
-   "finished_kst": "2026-12-22 15:18",
-   "result": "posted",
-   "summary": "카드 2장 올림",
-   "notes": [],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "IND 108 @ LAL 109",
-     "instagram": "https://www.instagram.com/p/DhPXzt8GhmH/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhPXwVBnK-S"
-    },
-    {
-     "kind": "card",
-     "title": "DEN 126 @ LAC 88",
-     "instagram": "https://www.instagram.com/p/DhPZFEWGp5X/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhPZBUsnO48"
-    }
-   ]
-  },
   {
    "run_id": "50988111720",
    "mode": "highlights",
@@ -474,6 +455,24 @@
     "최고: 고든 리버스 앨리웁 덩크 64점 (장면 33 / 선수 20 / 상황 9 / 팀 2 / 이야기 0), 점수 매긴 후보 4개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "51534719065",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-24 16:19",
+   "finished_kst": "2026-12-24 16:21",
+   "result": "posted",
+   "summary": "카드 1장 올림",
+   "notes": [],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "GS 109 @ LAC 114",
+     "instagram": "https://www.instagram.com/p/DhUp4ftDqSe/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhUp1YGlkFJ"
+    }
+   ]
   }
  ]
 }
