@@ -1,39 +1,30 @@
 {
- "updated_kst": "2026-12-24 14:13",
+ "updated_kst": "2026-12-24 15:19",
  "latest": {
-  "run_id": "51515711960",
-  "mode": "highlights",
+  "run_id": "51523001242",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-24 14:13",
-  "finished_kst": "2026-12-24 14:13",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [
-   "최고: 머레이 3점슛 67점 (장면 30 / 선수 28 / 상황 0 / 팀 4 / 이야기 5), 점수 매긴 후보 5개"
-  ],
-  "posted": []
+  "started_kst": "2026-12-24 15:03",
+  "finished_kst": "2026-12-24 15:19",
+  "result": "posted",
+  "summary": "카드 2장 올림",
+  "notes": [],
+  "posted": [
+   {
+    "kind": "card",
+    "title": "DEN 132 @ LAL 110",
+    "instagram": "https://www.instagram.com/p/DhUhcOAGiZf/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhUhZD4lgGq"
+   },
+   {
+    "kind": "card",
+    "title": "DAL 117 @ SAC 111",
+    "instagram": "https://www.instagram.com/p/DhUirpqGu5W/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhUio2iliif"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "50977393306",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-22 14:03",
-   "finished_kst": "2026-12-22 14:04",
-   "result": "posted",
-   "summary": "카드 1장 올림",
-   "notes": [
-    "아직 진행 중 2경기"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "MIL 103 @ SA 118",
-     "instagram": "https://www.instagram.com/p/DhPQkFwjcLF/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhPQgrnjoUY"
-    }
-   ]
-  },
   {
    "run_id": "50978905801",
    "mode": "highlights",
@@ -477,6 +468,30 @@
     "최고: 머레이 3점슛 67점 (장면 30 / 선수 28 / 상황 0 / 팀 4 / 이야기 5), 점수 매긴 후보 5개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "51523001242",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-24 15:03",
+   "finished_kst": "2026-12-24 15:19",
+   "result": "posted",
+   "summary": "카드 2장 올림",
+   "notes": [],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "DEN 132 @ LAL 110",
+     "instagram": "https://www.instagram.com/p/DhUhcOAGiZf/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhUhZD4lgGq"
+    },
+    {
+     "kind": "card",
+     "title": "DAL 117 @ SAC 111",
+     "instagram": "https://www.instagram.com/p/DhUirpqGu5W/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhUio2iliif"
+    }
+   ]
   }
  ]
 }
