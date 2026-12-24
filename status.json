@@ -1,30 +1,26 @@
 {
- "updated_kst": "2026-12-24 11:14",
+ "updated_kst": "2026-12-24 12:06",
  "latest": {
-  "run_id": "51489404340",
-  "mode": "highlights",
+  "run_id": "51496869079",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-24 11:13",
-  "finished_kst": "2026-12-24 11:14",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "started_kst": "2026-12-24 12:03",
+  "finished_kst": "2026-12-24 12:06",
+  "result": "posted",
+  "summary": "카드 1장 올림",
   "notes": [
-   "최고: 웸반야마 앨리웁 71점 (장면 30 / 선수 35 / 상황 0 / 팀 6 / 이야기 0), 점수 매긴 후보 21개"
+   "아직 진행 중 10경기"
   ],
-  "posted": []
+  "posted": [
+   {
+    "kind": "card",
+    "title": "CHI 143 @ MIA 110",
+    "instagram": "https://www.instagram.com/p/DhUMpP2jvlJ/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhUMl38gGLE"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "50950253919",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-22 11:03",
-   "finished_kst": "2026-12-22 11:03",
-   "result": "nothing",
-   "summary": "끝난 경기 없음 (진행 중 10경기)",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "50951831288",
    "mode": "highlights",
@@ -455,6 +451,26 @@
     "최고: 웸반야마 앨리웁 71점 (장면 30 / 선수 35 / 상황 0 / 팀 6 / 이야기 0), 점수 매긴 후보 21개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "51496869079",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-24 12:03",
+   "finished_kst": "2026-12-24 12:06",
+   "result": "posted",
+   "summary": "카드 1장 올림",
+   "notes": [
+    "아직 진행 중 10경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "CHI 143 @ MIA 110",
+     "instagram": "https://www.instagram.com/p/DhUMpP2jvlJ/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhUMl38gGLE"
+    }
+   ]
   }
  ]
 }
