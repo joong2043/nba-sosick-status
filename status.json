@@ -1,39 +1,19 @@
 {
- "updated_kst": "2026-12-24 14:04",
+ "updated_kst": "2026-12-24 14:13",
  "latest": {
-  "run_id": "51514244138",
-  "mode": "cards",
+  "run_id": "51515711960",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-24 14:03",
-  "finished_kst": "2026-12-24 14:04",
-  "result": "posted",
-  "summary": "카드 1장 올림",
+  "started_kst": "2026-12-24 14:13",
+  "finished_kst": "2026-12-24 14:13",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "아직 진행 중 3경기"
+   "최고: 머레이 3점슛 67점 (장면 30 / 선수 28 / 상황 0 / 팀 4 / 이야기 5), 점수 매긴 후보 5개"
   ],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "OKC 108 @ NO 98",
-    "instagram": "https://www.instagram.com/p/DhUaJ67jZL1/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhUaGjtFZxO"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "50970014925",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-22 13:31",
-   "finished_kst": "2026-12-22 13:32",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 돈치치 3점슛 77점 (장면 30 / 선수 35 / 상황 2 / 팀 8 / 이야기 2), 점수 매긴 후보 15개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "50977393306",
    "mode": "cards",
@@ -484,6 +464,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhUaGjtFZxO"
     }
    ]
+  },
+  {
+   "run_id": "51515711960",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-24 14:13",
+   "finished_kst": "2026-12-24 14:13",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 머레이 3점슛 67점 (장면 30 / 선수 28 / 상황 0 / 팀 4 / 이야기 5), 점수 매긴 후보 5개"
+   ],
+   "posted": []
   }
  ]
 }
