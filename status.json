@@ -1,50 +1,19 @@
 {
  "updated_kst": "2026-12-24 15:19",
  "latest": {
-  "run_id": "51523001242",
-  "mode": "cards",
+  "run_id": "51524531924",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-24 15:03",
+  "started_kst": "2026-12-24 15:19",
   "finished_kst": "2026-12-24 15:19",
-  "result": "posted",
-  "summary": "카드 2장 올림",
-  "notes": [],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "DEN 132 @ LAL 110",
-    "instagram": "https://www.instagram.com/p/DhUhcOAGiZf/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhUhZD4lgGq"
-   },
-   {
-    "kind": "card",
-    "title": "DAL 117 @ SAC 111",
-    "instagram": "https://www.instagram.com/p/DhUirpqGu5W/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhUio2iliif"
-   }
-  ]
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
+  "notes": [
+   "최고: 고든 리버스 앨리웁 덩크 64점 (장면 33 / 선수 20 / 상황 9 / 팀 2 / 이야기 0), 점수 매긴 후보 4개"
+  ],
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "50978905801",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-22 14:13",
-   "finished_kst": "2026-12-22 14:19",
-   "result": "posted",
-   "summary": "하이라이트 1개 올림",
-   "notes": [
-    "최고: 돈치치 3점슛 90점 (장면 30 / 선수 35 / 상황 12 / 팀 8 / 이야기 5), 점수 매긴 후보 6개"
-   ],
-   "posted": [
-    {
-     "kind": "highlight",
-     "title": "인디애나 100 @ 레이커스 101 (4:26 - 4th)",
-     "instagram": "https://www.instagram.com/reel/DhPSSZWuHEe/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhPSCbrBbv0"
-    }
-   ]
-  },
   {
    "run_id": "50986525285",
    "mode": "cards",
@@ -492,6 +461,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhUio2iliif"
     }
    ]
+  },
+  {
+   "run_id": "51524531924",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-24 15:19",
+   "finished_kst": "2026-12-24 15:19",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 고든 리버스 앨리웁 덩크 64점 (장면 33 / 선수 20 / 상황 9 / 팀 2 / 이야기 0), 점수 매긴 후보 4개"
+   ],
+   "posted": []
   }
  ]
 }
