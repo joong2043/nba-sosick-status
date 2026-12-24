@@ -1,46 +1,26 @@
 {
- "updated_kst": "2026-12-24 13:32",
+ "updated_kst": "2026-12-24 14:04",
  "latest": {
-  "run_id": "51507113154",
-  "mode": "highlights",
+  "run_id": "51514244138",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-24 13:32",
-  "finished_kst": "2026-12-24 13:32",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "started_kst": "2026-12-24 14:03",
+  "finished_kst": "2026-12-24 14:04",
+  "result": "posted",
+  "summary": "카드 1장 올림",
   "notes": [
-   "최고: 돈치치 장거리 3점슛 75점 (장면 30 / 선수 35 / 상황 0 / 팀 8 / 이야기 2), 점수 매긴 후보 9개"
+   "아직 진행 중 3경기"
   ],
-  "posted": []
+  "posted": [
+   {
+    "kind": "card",
+    "title": "OKC 108 @ NO 98",
+    "instagram": "https://www.instagram.com/p/DhUaJ67jZL1/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhUaGjtFZxO"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "50968506387",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-22 13:03",
-   "finished_kst": "2026-12-22 13:30",
-   "result": "posted",
-   "summary": "카드 2장 올림",
-   "notes": [
-    "다음 실행 대기 1개",
-    "아직 진행 중 2경기"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "CHI 122 @ MIA 128",
-     "instagram": "https://www.instagram.com/p/DhPKUH2kRK-/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhPKRN4Di-k"
-    },
-    {
-     "kind": "card",
-     "title": "PHX 119 @ MIN 113",
-     "instagram": "https://www.instagram.com/p/DhPLj-KpCe2/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhPLhECDuR3"
-    }
-   ]
-  },
   {
    "run_id": "50970014925",
    "mode": "highlights",
@@ -484,6 +464,26 @@
     "최고: 돈치치 장거리 3점슛 75점 (장면 30 / 선수 35 / 상황 0 / 팀 8 / 이야기 2), 점수 매긴 후보 9개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "51514244138",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-24 14:03",
+   "finished_kst": "2026-12-24 14:04",
+   "result": "posted",
+   "summary": "카드 1장 올림",
+   "notes": [
+    "아직 진행 중 3경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "OKC 108 @ NO 98",
+     "instagram": "https://www.instagram.com/p/DhUaJ67jZL1/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhUaGjtFZxO"
+    }
+   ]
   }
  ]
 }
