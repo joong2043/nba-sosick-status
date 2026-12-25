@@ -1,30 +1,17 @@
 {
- "updated_kst": "2026-12-25 16:36",
+ "updated_kst": "2026-12-25 16:39",
  "latest": {
-  "run_id": "51748496179",
-  "mode": "cards",
+  "run_id": "51748901606",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-25 16:36",
-  "finished_kst": "2026-12-25 16:36",
+  "started_kst": "2026-12-25 16:39",
+  "finished_kst": "2026-12-25 16:39",
   "result": "nothing",
-  "summary": "올릴 경기 없음",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "51263579328",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-23 15:13",
-   "finished_kst": "2026-12-23 15:14",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 플래그 3점슛 69점 (장면 30 / 선수 28 / 상황 5 / 팀 4 / 이야기 2), 점수 매긴 후보 4개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "51272426088",
    "mode": "cards",
@@ -429,6 +416,17 @@
    "finished_kst": "2026-12-25 16:36",
    "result": "nothing",
    "summary": "올릴 경기 없음",
+   "notes": [],
+   "posted": []
+  },
+  {
+   "run_id": "51748901606",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-25 16:39",
+   "finished_kst": "2026-12-25 16:39",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
    "notes": [],
    "posted": []
   }
