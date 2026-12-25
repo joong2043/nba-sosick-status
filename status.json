@@ -1,37 +1,17 @@
 {
- "updated_kst": "2026-12-25 14:03",
+ "updated_kst": "2026-12-25 14:13",
  "latest": {
-  "run_id": "51728850519",
-  "mode": "cards",
+  "run_id": "51730122789",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-25 14:03",
-  "finished_kst": "2026-12-25 14:03",
+  "started_kst": "2026-12-25 14:13",
+  "finished_kst": "2026-12-25 14:13",
   "result": "nothing",
-  "summary": "올릴 경기 없음",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "51244844220",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-23 13:13",
-   "finished_kst": "2026-12-23 13:19",
-   "result": "posted",
-   "summary": "하이라이트 1개 올림",
-   "notes": [
-    "최고: 길저스알렉산더 스텝백 3점 81점 (장면 30 / 선수 35 / 상황 5 / 팀 6 / 이야기 5), 점수 매긴 후보 4개"
-   ],
-   "posted": [
-    {
-     "kind": "highlight",
-     "title": "디트로이트 127 @ OKC 117 (Final)",
-     "instagram": "https://www.instagram.com/reel/DhRwI5LBrHt/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhRv7cCOfD8"
-    }
-   ]
-  },
   {
    "run_id": "51252498868",
    "mode": "cards",
@@ -447,6 +427,17 @@
    "finished_kst": "2026-12-25 14:03",
    "result": "nothing",
    "summary": "올릴 경기 없음",
+   "notes": [],
+   "posted": []
+  },
+  {
+   "run_id": "51730122789",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-25 14:13",
+   "finished_kst": "2026-12-25 14:13",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
    "notes": [],
    "posted": []
   }
