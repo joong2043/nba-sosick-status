@@ -1,35 +1,17 @@
 {
- "updated_kst": "2026-12-25 15:13",
+ "updated_kst": "2026-12-25 16:36",
  "latest": {
-  "run_id": "51737688658",
-  "mode": "highlights",
+  "run_id": "51748496179",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-25 15:13",
-  "finished_kst": "2026-12-25 15:13",
+  "started_kst": "2026-12-25 16:36",
+  "finished_kst": "2026-12-25 16:36",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "summary": "올릴 경기 없음",
   "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "51261912793",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-23 15:03",
-   "finished_kst": "2026-12-23 15:05",
-   "result": "posted",
-   "summary": "카드 1장 올림",
-   "notes": [],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "DAL 128 @ GS 118",
-     "instagram": "https://www.instagram.com/p/DhR8ZEEjWTh/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhR8WE2ERMw"
-    }
-   ]
-  },
   {
    "run_id": "51263579328",
    "mode": "highlights",
@@ -436,6 +418,17 @@
    "finished_kst": "2026-12-25 15:13",
    "result": "nothing",
    "summary": "올릴 만한 하이라이트 없음",
+   "notes": [],
+   "posted": []
+  },
+  {
+   "run_id": "51748496179",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-25 16:36",
+   "finished_kst": "2026-12-25 16:36",
+   "result": "nothing",
+   "summary": "올릴 경기 없음",
    "notes": [],
    "posted": []
   }
