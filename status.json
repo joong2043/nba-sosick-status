@@ -1,37 +1,17 @@
 {
- "updated_kst": "2026-12-25 12:13",
+ "updated_kst": "2026-12-25 13:03",
  "latest": {
-  "run_id": "51715195296",
-  "mode": "highlights",
+  "run_id": "51721414021",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-25 12:13",
-  "finished_kst": "2026-12-25 12:13",
+  "started_kst": "2026-12-25 13:03",
+  "finished_kst": "2026-12-25 13:03",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "summary": "올릴 경기 없음",
   "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "51233885734",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-23 12:03",
-   "finished_kst": "2026-12-23 12:05",
-   "result": "posted",
-   "summary": "카드 1장 올림",
-   "notes": [
-    "아직 진행 중 2경기"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "TOR 102 @ WSH 109",
-     "instagram": "https://www.instagram.com/p/DhRnsX-Dbsf/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhRnqkblm8s"
-    }
-   ]
-  },
   {
    "run_id": "51235489485",
    "mode": "highlights",
@@ -467,6 +447,17 @@
    "finished_kst": "2026-12-25 12:13",
    "result": "nothing",
    "summary": "올릴 만한 하이라이트 없음",
+   "notes": [],
+   "posted": []
+  },
+  {
+   "run_id": "51721414021",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-25 13:03",
+   "finished_kst": "2026-12-25 13:03",
+   "result": "nothing",
+   "summary": "올릴 경기 없음",
    "notes": [],
    "posted": []
   }
