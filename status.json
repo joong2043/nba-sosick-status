@@ -1,39 +1,26 @@
 {
- "updated_kst": "2026-12-26 12:14",
+ "updated_kst": "2026-12-26 13:08",
  "latest": {
-  "run_id": "51888804594",
-  "mode": "highlights",
+  "run_id": "51894100906",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-26 12:13",
-  "finished_kst": "2026-12-26 12:14",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "started_kst": "2026-12-26 13:03",
+  "finished_kst": "2026-12-26 13:08",
+  "result": "posted",
+  "summary": "카드 1장 올림",
   "notes": [
-   "최고: 길저스알렉산더 띄워 준 앨리웁 패스로 쉬운 득점 76점 (장면 30 / 선수 35 / 상황 0 / 팀 6 / 이야기 5), 점수 매긴 후보 13개"
+   "아직 진행 중 1경기"
   ],
-  "posted": []
+  "posted": [
+   {
+    "kind": "card",
+    "title": "OKC 114 @ MIN 107",
+    "instagram": "https://www.instagram.com/p/DhZdT2ADS9W/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhZdQXZHHND"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "51496869079",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-24 12:03",
-   "finished_kst": "2026-12-24 12:06",
-   "result": "posted",
-   "summary": "카드 1장 올림",
-   "notes": [
-    "아직 진행 중 10경기"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "CHI 143 @ MIA 110",
-     "instagram": "https://www.instagram.com/p/DhUMpP2jvlJ/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhUMl38gGLE"
-    }
-   ]
-  },
   {
    "run_id": "51498369426",
    "mode": "highlights",
@@ -458,6 +445,26 @@
     "최고: 길저스알렉산더 띄워 준 앨리웁 패스로 쉬운 득점 76점 (장면 30 / 선수 35 / 상황 0 / 팀 6 / 이야기 5), 점수 매긴 후보 13개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "51894100906",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-26 13:03",
+   "finished_kst": "2026-12-26 13:08",
+   "result": "posted",
+   "summary": "카드 1장 올림",
+   "notes": [
+    "아직 진행 중 1경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "OKC 114 @ MIN 107",
+     "instagram": "https://www.instagram.com/p/DhZdT2ADS9W/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhZdQXZHHND"
+    }
+   ]
   }
  ]
 }
