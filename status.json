@@ -1,49 +1,19 @@
 {
- "updated_kst": "2026-12-26 10:30",
+ "updated_kst": "2026-12-26 10:31",
  "latest": {
-  "run_id": "51874776291",
-  "mode": "cards",
+  "run_id": "51875894932",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-26 10:03",
-  "finished_kst": "2026-12-26 10:30",
-  "result": "posted",
-  "summary": "카드 3장 올림",
+  "started_kst": "2026-12-26 10:30",
+  "finished_kst": "2026-12-26 10:31",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "아직 진행 중 2경기"
+   "최고: 르브론 부자 맞대결 화제 영상 (특정 득점 장면 없음) 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 3개"
   ],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "SA 93 @ NY 91",
-    "instagram": "https://www.instagram.com/p/DhZIzZej8ml/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhZIxcvDfMm"
-   },
-   {
-    "kind": "card",
-    "title": "MIA 85 @ BOS 131",
-    "instagram": "https://www.instagram.com/p/DhZKBa-ibSD/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhZJ-objVb3"
-   },
-   {
-    "kind": "card",
-    "title": "PHI 126 @ LAL 104",
-    "instagram": "https://www.instagram.com/p/DhZLP6UG8Mf/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhZLM1jDXs6"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "51273502167",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-23 16:12",
-   "finished_kst": "2026-12-23 16:12",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "51478721526",
    "mode": "cards",
@@ -471,6 +441,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhZLM1jDXs6"
     }
    ]
+  },
+  {
+   "run_id": "51875894932",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-26 10:30",
+   "finished_kst": "2026-12-26 10:31",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 르브론 부자 맞대결 화제 영상 (특정 득점 장면 없음) 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 3개"
+   ],
+   "posted": []
   }
  ]
 }
