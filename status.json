@@ -1,37 +1,19 @@
 {
- "updated_kst": "2026-12-26 16:13",
+ "updated_kst": "2026-12-26 16:15",
  "latest": {
-  "run_id": "51913651933",
-  "mode": "cards",
+  "run_id": "51914094259",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-26 16:10",
-  "finished_kst": "2026-12-26 16:13",
-  "result": "posted",
-  "summary": "카드 1장 올림",
-  "notes": [],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "DEN 116 @ GS 108",
-    "instagram": "https://www.instagram.com/p/DhZydkVnr_9/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhZyZzvFYB6"
-   }
-  ]
+  "started_kst": "2026-12-26 16:14",
+  "finished_kst": "2026-12-26 16:15",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
+  "notes": [
+   "최고: 경기 하이라이트 모음 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 2개"
+  ],
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "51524531924",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-24 15:19",
-   "finished_kst": "2026-12-24 15:19",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 고든 리버스 앨리웁 덩크 64점 (장면 33 / 선수 20 / 상황 9 / 팀 2 / 이야기 0), 점수 매긴 후보 4개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "51534719065",
    "mode": "cards",
@@ -423,6 +405,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhZyZzvFYB6"
     }
    ]
+  },
+  {
+   "run_id": "51914094259",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-26 16:14",
+   "finished_kst": "2026-12-26 16:15",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 경기 하이라이트 모음 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 2개"
+   ],
+   "posted": []
   }
  ]
 }
