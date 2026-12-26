@@ -1,46 +1,19 @@
 {
- "updated_kst": "2026-12-26 13:08",
+ "updated_kst": "2026-12-26 13:13",
  "latest": {
-  "run_id": "51894100906",
-  "mode": "cards",
+  "run_id": "51895155957",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-26 13:03",
-  "finished_kst": "2026-12-26 13:08",
-  "result": "posted",
-  "summary": "카드 1장 올림",
+  "started_kst": "2026-12-26 13:13",
+  "finished_kst": "2026-12-26 13:13",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "아직 진행 중 1경기"
+   "최고: 매케인 제한시간 종료 직전 뱅크 로고 3점 69점 (장면 33 / 선수 20 / 상황 5 / 팀 6 / 이야기 5), 점수 매긴 후보 10개"
   ],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "OKC 114 @ MIN 107",
-    "instagram": "https://www.instagram.com/p/DhZdT2ADS9W/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhZdQXZHHND"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "51498369426",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-24 12:13",
-   "finished_kst": "2026-12-24 12:21",
-   "result": "posted",
-   "summary": "하이라이트 1개 올림",
-   "notes": [
-    "최고: 테이텀 슬램덩크 85점 (장면 30 / 선수 35 / 상황 12 / 팀 6 / 이야기 2), 점수 매긴 후보 22개"
-   ],
-   "posted": [
-    {
-     "kind": "highlight",
-     "title": "포틀랜드 102 @ 보스턴 105 (5.1 - OT)",
-     "instagram": "https://www.instagram.com/reel/DhUOYv1BFEb/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhUOQR8SunC"
-    }
-   ]
-  },
   {
    "run_id": "51505647505",
    "mode": "cards",
@@ -465,6 +438,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhZdQXZHHND"
     }
    ]
+  },
+  {
+   "run_id": "51895155957",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-26 13:13",
+   "finished_kst": "2026-12-26 13:13",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 매케인 제한시간 종료 직전 뱅크 로고 3점 69점 (장면 33 / 선수 20 / 상황 5 / 팀 6 / 이야기 5), 점수 매긴 후보 10개"
+   ],
+   "posted": []
   }
  ]
 }
