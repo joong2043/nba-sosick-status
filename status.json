@@ -1,39 +1,19 @@
 {
- "updated_kst": "2026-12-26 14:14",
+ "updated_kst": "2026-12-26 15:03",
  "latest": {
-  "run_id": "51901430478",
-  "mode": "highlights",
+  "run_id": "51906606205",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-26 14:13",
-  "finished_kst": "2026-12-26 14:14",
+  "started_kst": "2026-12-26 15:03",
+  "finished_kst": "2026-12-26 15:03",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "summary": "오늘 올릴 카드 다 올림",
   "notes": [
-   "최고: 요키치 3쿼터 앤드원 71점 (장면 30 / 선수 35 / 상황 2 / 팀 4 / 이야기 0), 점수 매긴 후보 3개"
+   "아직 진행 중 1경기"
   ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "51514244138",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-24 14:03",
-   "finished_kst": "2026-12-24 14:04",
-   "result": "posted",
-   "summary": "카드 1장 올림",
-   "notes": [
-    "아직 진행 중 3경기"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "OKC 108 @ NO 98",
-     "instagram": "https://www.instagram.com/p/DhUaJ67jZL1/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhUaGjtFZxO"
-    }
-   ]
-  },
   {
    "run_id": "51515711960",
    "mode": "highlights",
@@ -429,6 +409,19 @@
    "summary": "올릴 만한 하이라이트 없음",
    "notes": [
     "최고: 요키치 3쿼터 앤드원 71점 (장면 30 / 선수 35 / 상황 2 / 팀 4 / 이야기 0), 점수 매긴 후보 3개"
+   ],
+   "posted": []
+  },
+  {
+   "run_id": "51906606205",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-26 15:03",
+   "finished_kst": "2026-12-26 15:03",
+   "result": "nothing",
+   "summary": "오늘 올릴 카드 다 올림",
+   "notes": [
+    "아직 진행 중 1경기"
    ],
    "posted": []
   }
