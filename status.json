@@ -1,32 +1,19 @@
 {
- "updated_kst": "2026-12-26 12:03",
+ "updated_kst": "2026-12-26 12:14",
  "latest": {
-  "run_id": "51887728686",
-  "mode": "cards",
+  "run_id": "51888804594",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-26 12:03",
-  "finished_kst": "2026-12-26 12:03",
+  "started_kst": "2026-12-26 12:13",
+  "finished_kst": "2026-12-26 12:14",
   "result": "nothing",
-  "summary": "오늘 올릴 카드 다 올림",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "아직 진행 중 2경기"
+   "최고: 길저스알렉산더 띄워 준 앨리웁 패스로 쉬운 득점 76점 (장면 30 / 선수 35 / 상황 0 / 팀 6 / 이야기 5), 점수 매긴 후보 13개"
   ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "51489404340",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-24 11:13",
-   "finished_kst": "2026-12-24 11:14",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 웸반야마 앨리웁 71점 (장면 30 / 선수 35 / 상황 0 / 팀 6 / 이야기 0), 점수 매긴 후보 21개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "51496869079",
    "mode": "cards",
@@ -456,6 +443,19 @@
    "summary": "오늘 올릴 카드 다 올림",
    "notes": [
     "아직 진행 중 2경기"
+   ],
+   "posted": []
+  },
+  {
+   "run_id": "51888804594",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-26 12:13",
+   "finished_kst": "2026-12-26 12:14",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 길저스알렉산더 띄워 준 앨리웁 패스로 쉬운 득점 76점 (장면 30 / 선수 35 / 상황 0 / 팀 6 / 이야기 5), 점수 매긴 후보 13개"
    ],
    "posted": []
   }
