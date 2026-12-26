@@ -1,30 +1,19 @@
 {
- "updated_kst": "2026-12-26 11:14",
+ "updated_kst": "2026-12-26 12:03",
  "latest": {
-  "run_id": "51882364414",
-  "mode": "highlights",
+  "run_id": "51887728686",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-26 11:13",
-  "finished_kst": "2026-12-26 11:14",
+  "started_kst": "2026-12-26 12:03",
+  "finished_kst": "2026-12-26 12:03",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "summary": "오늘 올릴 카드 다 올림",
   "notes": [
-   "최고: 라멜로 볼 특유의 외발 3점 64점 (장면 30 / 선수 28 / 상황 2 / 팀 4 / 이야기 0), 점수 매긴 후보 7개"
+   "아직 진행 중 2경기"
   ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "51487897769",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-24 11:03",
-   "finished_kst": "2026-12-24 11:03",
-   "result": "nothing",
-   "summary": "끝난 경기 없음 (진행 중 15경기)",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "51489404340",
    "mode": "highlights",
@@ -454,6 +443,19 @@
    "summary": "올릴 만한 하이라이트 없음",
    "notes": [
     "최고: 라멜로 볼 특유의 외발 3점 64점 (장면 30 / 선수 28 / 상황 2 / 팀 4 / 이야기 0), 점수 매긴 후보 7개"
+   ],
+   "posted": []
+  },
+  {
+   "run_id": "51887728686",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-26 12:03",
+   "finished_kst": "2026-12-26 12:03",
+   "result": "nothing",
+   "summary": "오늘 올릴 카드 다 올림",
+   "notes": [
+    "아직 진행 중 2경기"
    ],
    "posted": []
   }
