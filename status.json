@@ -1,28 +1,38 @@
 {
- "updated_kst": "2026-12-25 16:39",
+ "updated_kst": "2026-12-26 10:30",
  "latest": {
-  "run_id": "51748901606",
-  "mode": "highlights",
+  "run_id": "51874776291",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-25 16:39",
-  "finished_kst": "2026-12-25 16:39",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [],
-  "posted": []
+  "started_kst": "2026-12-26 10:03",
+  "finished_kst": "2026-12-26 10:30",
+  "result": "posted",
+  "summary": "카드 3장 올림",
+  "notes": [
+   "아직 진행 중 2경기"
+  ],
+  "posted": [
+   {
+    "kind": "card",
+    "title": "SA 93 @ NY 91",
+    "instagram": "https://www.instagram.com/p/DhZIzZej8ml/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhZIxcvDfMm"
+   },
+   {
+    "kind": "card",
+    "title": "MIA 85 @ BOS 131",
+    "instagram": "https://www.instagram.com/p/DhZKBa-ibSD/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhZJ-objVb3"
+   },
+   {
+    "kind": "card",
+    "title": "PHI 126 @ LAL 104",
+    "instagram": "https://www.instagram.com/p/DhZLP6UG8Mf/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhZLM1jDXs6"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "51272426088",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-23 16:06",
-   "finished_kst": "2026-12-23 16:06",
-   "result": "nothing",
-   "summary": "오늘 올릴 카드 다 올림",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "51273502167",
    "mode": "highlights",
@@ -429,6 +439,38 @@
    "summary": "올릴 만한 하이라이트 없음",
    "notes": [],
    "posted": []
+  },
+  {
+   "run_id": "51874776291",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-26 10:03",
+   "finished_kst": "2026-12-26 10:30",
+   "result": "posted",
+   "summary": "카드 3장 올림",
+   "notes": [
+    "아직 진행 중 2경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "SA 93 @ NY 91",
+     "instagram": "https://www.instagram.com/p/DhZIzZej8ml/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhZIxcvDfMm"
+    },
+    {
+     "kind": "card",
+     "title": "MIA 85 @ BOS 131",
+     "instagram": "https://www.instagram.com/p/DhZKBa-ibSD/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhZJ-objVb3"
+    },
+    {
+     "kind": "card",
+     "title": "PHI 126 @ LAL 104",
+     "instagram": "https://www.instagram.com/p/DhZLP6UG8Mf/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhZLM1jDXs6"
+    }
+   ]
   }
  ]
 }
