@@ -1,52 +1,19 @@
 {
- "updated_kst": "2026-12-26 13:13",
+ "updated_kst": "2026-12-26 14:03",
  "latest": {
-  "run_id": "51895155957",
-  "mode": "highlights",
+  "run_id": "51900368002",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-26 13:13",
-  "finished_kst": "2026-12-26 13:13",
+  "started_kst": "2026-12-26 14:03",
+  "finished_kst": "2026-12-26 14:03",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "summary": "오늘 올릴 카드 다 올림",
   "notes": [
-   "최고: 매케인 제한시간 종료 직전 뱅크 로고 3점 69점 (장면 33 / 선수 20 / 상황 5 / 팀 6 / 이야기 5), 점수 매긴 후보 10개"
+   "아직 진행 중 1경기"
   ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "51505647505",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-24 13:03",
-   "finished_kst": "2026-12-24 13:32",
-   "result": "posted",
-   "summary": "카드 3장 올림",
-   "notes": [
-    "다음 실행 대기 1개",
-    "아직 진행 중 3경기"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "POR 104 @ BOS 107",
-     "instagram": "https://www.instagram.com/p/DhUUBVVnZ4c/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhUT-JtEUTs"
-    },
-    {
-     "kind": "card",
-     "title": "SA 94 @ BKN 90",
-     "instagram": "https://www.instagram.com/p/DhUVQKWD_R1/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhUVMxqkY_h"
-    },
-    {
-     "kind": "card",
-     "title": "HOU 124 @ PHI 97",
-     "instagram": "https://www.instagram.com/p/DhUWdVRI7aL/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhUWbpCEeYP"
-    }
-   ]
-  },
   {
    "run_id": "51507113154",
    "mode": "highlights",
@@ -449,6 +416,19 @@
    "summary": "올릴 만한 하이라이트 없음",
    "notes": [
     "최고: 매케인 제한시간 종료 직전 뱅크 로고 3점 69점 (장면 33 / 선수 20 / 상황 5 / 팀 6 / 이야기 5), 점수 매긴 후보 10개"
+   ],
+   "posted": []
+  },
+  {
+   "run_id": "51900368002",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-26 14:03",
+   "finished_kst": "2026-12-26 14:03",
+   "result": "nothing",
+   "summary": "오늘 올릴 카드 다 올림",
+   "notes": [
+    "아직 진행 중 1경기"
    ],
    "posted": []
   }
