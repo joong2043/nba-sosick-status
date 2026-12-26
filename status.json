@@ -1,32 +1,19 @@
 {
- "updated_kst": "2026-12-26 15:03",
+ "updated_kst": "2026-12-26 15:13",
  "latest": {
-  "run_id": "51906606205",
-  "mode": "cards",
+  "run_id": "51907662879",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-26 15:03",
-  "finished_kst": "2026-12-26 15:03",
+  "started_kst": "2026-12-26 15:13",
+  "finished_kst": "2026-12-26 15:13",
   "result": "nothing",
-  "summary": "오늘 올릴 카드 다 올림",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "아직 진행 중 1경기"
+   "최고: 머레이 스틸에서 이어진 3점 69점 (장면 30 / 선수 28 / 상황 5 / 팀 4 / 이야기 2), 점수 매긴 후보 5개"
   ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "51515711960",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-24 14:13",
-   "finished_kst": "2026-12-24 14:13",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 머레이 3점슛 67점 (장면 30 / 선수 28 / 상황 0 / 팀 4 / 이야기 5), 점수 매긴 후보 5개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "51523001242",
    "mode": "cards",
@@ -422,6 +409,19 @@
    "summary": "오늘 올릴 카드 다 올림",
    "notes": [
     "아직 진행 중 1경기"
+   ],
+   "posted": []
+  },
+  {
+   "run_id": "51907662879",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-26 15:13",
+   "finished_kst": "2026-12-26 15:13",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 머레이 스틸에서 이어진 3점 69점 (장면 30 / 선수 28 / 상황 5 / 팀 4 / 이야기 2), 점수 매긴 후보 5개"
    ],
    "posted": []
   }
