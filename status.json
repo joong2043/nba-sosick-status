@@ -1,30 +1,19 @@
 {
- "updated_kst": "2026-12-26 10:31",
+ "updated_kst": "2026-12-26 11:03",
  "latest": {
-  "run_id": "51875894932",
-  "mode": "highlights",
+  "run_id": "51881284134",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-26 10:30",
-  "finished_kst": "2026-12-26 10:31",
+  "started_kst": "2026-12-26 11:03",
+  "finished_kst": "2026-12-26 11:03",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "summary": "오늘 올릴 카드 다 올림",
   "notes": [
-   "최고: 르브론 부자 맞대결 화제 영상 (특정 득점 장면 없음) 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 3개"
+   "아직 진행 중 2경기"
   ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "51478721526",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-24 10:03",
-   "finished_kst": "2026-12-24 10:03",
-   "result": "nothing",
-   "summary": "끝난 경기 없음 (진행 중 15경기)",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "51480300046",
    "mode": "highlights",
@@ -452,6 +441,19 @@
    "summary": "올릴 만한 하이라이트 없음",
    "notes": [
     "최고: 르브론 부자 맞대결 화제 영상 (특정 득점 장면 없음) 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 3개"
+   ],
+   "posted": []
+  },
+  {
+   "run_id": "51881284134",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-26 11:03",
+   "finished_kst": "2026-12-26 11:03",
+   "result": "nothing",
+   "summary": "오늘 올릴 카드 다 올림",
+   "notes": [
+    "아직 진행 중 2경기"
    ],
    "posted": []
   }
