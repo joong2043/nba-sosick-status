@@ -1,43 +1,24 @@
 {
- "updated_kst": "2026-12-26 15:13",
+ "updated_kst": "2026-12-26 16:13",
  "latest": {
-  "run_id": "51907662879",
-  "mode": "highlights",
+  "run_id": "51913651933",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-26 15:13",
-  "finished_kst": "2026-12-26 15:13",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [
-   "최고: 머레이 스틸에서 이어진 3점 69점 (장면 30 / 선수 28 / 상황 5 / 팀 4 / 이야기 2), 점수 매긴 후보 5개"
-  ],
-  "posted": []
+  "started_kst": "2026-12-26 16:10",
+  "finished_kst": "2026-12-26 16:13",
+  "result": "posted",
+  "summary": "카드 1장 올림",
+  "notes": [],
+  "posted": [
+   {
+    "kind": "card",
+    "title": "DEN 116 @ GS 108",
+    "instagram": "https://www.instagram.com/p/DhZydkVnr_9/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhZyZzvFYB6"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "51523001242",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-24 15:03",
-   "finished_kst": "2026-12-24 15:19",
-   "result": "posted",
-   "summary": "카드 2장 올림",
-   "notes": [],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "DEN 132 @ LAL 110",
-     "instagram": "https://www.instagram.com/p/DhUhcOAGiZf/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhUhZD4lgGq"
-    },
-    {
-     "kind": "card",
-     "title": "DAL 117 @ SAC 111",
-     "instagram": "https://www.instagram.com/p/DhUirpqGu5W/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhUio2iliif"
-    }
-   ]
-  },
   {
    "run_id": "51524531924",
    "mode": "highlights",
@@ -424,6 +405,24 @@
     "최고: 머레이 스틸에서 이어진 3점 69점 (장면 30 / 선수 28 / 상황 5 / 팀 4 / 이야기 2), 점수 매긴 후보 5개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "51913651933",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-26 16:10",
+   "finished_kst": "2026-12-26 16:13",
+   "result": "posted",
+   "summary": "카드 1장 올림",
+   "notes": [],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "DEN 116 @ GS 108",
+     "instagram": "https://www.instagram.com/p/DhZydkVnr_9/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhZyZzvFYB6"
+    }
+   ]
   }
  ]
 }
