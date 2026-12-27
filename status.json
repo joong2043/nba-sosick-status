@@ -1,37 +1,19 @@
 {
- "updated_kst": "2026-12-27 13:06",
+ "updated_kst": "2026-12-27 13:14",
  "latest": {
-  "run_id": "52054223383",
-  "mode": "cards",
+  "run_id": "52055250534",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-27 13:03",
-  "finished_kst": "2026-12-27 13:06",
-  "result": "posted",
-  "summary": "카드 1장 올림",
+  "started_kst": "2026-12-27 13:13",
+  "finished_kst": "2026-12-27 13:14",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "아직 진행 중 1경기"
+   "최고: 개퍼드 앨리웁 덩크 59점 (장면 30 / 선수 20 / 상황 5 / 팀 4 / 이야기 0), 점수 매긴 후보 5개"
   ],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "PHX 109 @ DAL 117",
-    "instagram": "https://www.instagram.com/p/DhcB3ksDnpo/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhcB0YiDikT"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "51715195296",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-25 12:13",
-   "finished_kst": "2026-12-25 12:13",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "51721414021",
    "mode": "cards",
@@ -450,6 +432,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhcB0YiDikT"
     }
    ]
+  },
+  {
+   "run_id": "52055250534",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-27 13:13",
+   "finished_kst": "2026-12-27 13:14",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 개퍼드 앨리웁 덩크 59점 (장면 30 / 선수 20 / 상황 5 / 팀 4 / 이야기 0), 점수 매긴 후보 5개"
+   ],
+   "posted": []
   }
  ]
 }
