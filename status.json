@@ -1,30 +1,19 @@
 {
- "updated_kst": "2026-12-27 13:14",
+ "updated_kst": "2026-12-27 14:03",
  "latest": {
-  "run_id": "52055250534",
-  "mode": "highlights",
+  "run_id": "52060278030",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-27 13:13",
-  "finished_kst": "2026-12-27 13:14",
+  "started_kst": "2026-12-27 14:03",
+  "finished_kst": "2026-12-27 14:03",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "summary": "오늘 올릴 카드 다 올림",
   "notes": [
-   "최고: 개퍼드 앨리웁 덩크 59점 (장면 30 / 선수 20 / 상황 5 / 팀 4 / 이야기 0), 점수 매긴 후보 5개"
+   "아직 진행 중 1경기"
   ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "51721414021",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-25 13:03",
-   "finished_kst": "2026-12-25 13:03",
-   "result": "nothing",
-   "summary": "올릴 경기 없음",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "51722686939",
    "mode": "highlights",
@@ -443,6 +432,19 @@
    "summary": "올릴 만한 하이라이트 없음",
    "notes": [
     "최고: 개퍼드 앨리웁 덩크 59점 (장면 30 / 선수 20 / 상황 5 / 팀 4 / 이야기 0), 점수 매긴 후보 5개"
+   ],
+   "posted": []
+  },
+  {
+   "run_id": "52060278030",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-27 14:03",
+   "finished_kst": "2026-12-27 14:03",
+   "result": "nothing",
+   "summary": "오늘 올릴 카드 다 올림",
+   "notes": [
+    "아직 진행 중 1경기"
    ],
    "posted": []
   }
