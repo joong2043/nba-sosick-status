@@ -1,28 +1,19 @@
 {
- "updated_kst": "2026-12-27 15:03",
+ "updated_kst": "2026-12-27 15:13",
  "latest": {
-  "run_id": "52066335003",
-  "mode": "cards",
+  "run_id": "52067355869",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-27 15:03",
-  "finished_kst": "2026-12-27 15:03",
+  "started_kst": "2026-12-27 15:13",
+  "finished_kst": "2026-12-27 15:13",
   "result": "nothing",
-  "summary": "오늘 올릴 카드 다 올림",
-  "notes": [],
+  "summary": "올릴 만한 하이라이트 없음",
+  "notes": [
+   "최고: 스튜어트 평범한 슬램 덩크 44점 (장면 30 / 선수 12 / 상황 0 / 팀 2 / 이야기 0), 점수 매긴 후보 2개"
+  ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "51730122789",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-25 14:13",
-   "finished_kst": "2026-12-25 14:13",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "51736389539",
    "mode": "cards",
@@ -446,6 +437,19 @@
    "result": "nothing",
    "summary": "오늘 올릴 카드 다 올림",
    "notes": [],
+   "posted": []
+  },
+  {
+   "run_id": "52067355869",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-27 15:13",
+   "finished_kst": "2026-12-27 15:13",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 스튜어트 평범한 슬램 덩크 44점 (장면 30 / 선수 12 / 상황 0 / 팀 2 / 이야기 0), 점수 매긴 후보 2개"
+   ],
    "posted": []
   }
  ]
