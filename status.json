@@ -1,30 +1,26 @@
 {
- "updated_kst": "2026-12-27 10:18",
+ "updated_kst": "2026-12-27 11:07",
  "latest": {
-  "run_id": "52036468929",
-  "mode": "highlights",
+  "run_id": "52041750316",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-27 10:18",
-  "finished_kst": "2026-12-27 10:18",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "started_kst": "2026-12-27 11:03",
+  "finished_kst": "2026-12-27 11:07",
+  "result": "posted",
+  "summary": "카드 1장 올림",
   "notes": [
-   "최고: 랜들 3점슛 74점 (장면 30 / 선수 28 / 상황 12 / 팀 2 / 이야기 2), 점수 매긴 후보 4개"
+   "아직 진행 중 4경기"
   ],
-  "posted": []
+  "posted": [
+   {
+    "kind": "card",
+    "title": "NO 110 @ BKN 113",
+    "instagram": "https://www.instagram.com/p/Dhb0RzEiR1j/",
+    "threads": "https://www.threads.com/@nba.sosick/post/Dhb0Ovelcgq"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "51698585693",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-25 10:03",
-   "finished_kst": "2026-12-25 10:03",
-   "result": "nothing",
-   "summary": "올릴 경기 없음",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "51699885859",
    "mode": "highlights",
@@ -419,6 +415,26 @@
     "최고: 랜들 3점슛 74점 (장면 30 / 선수 28 / 상황 12 / 팀 2 / 이야기 2), 점수 매긴 후보 4개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "52041750316",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-27 11:03",
+   "finished_kst": "2026-12-27 11:07",
+   "result": "posted",
+   "summary": "카드 1장 올림",
+   "notes": [
+    "아직 진행 중 4경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "NO 110 @ BKN 113",
+     "instagram": "https://www.instagram.com/p/Dhb0RzEiR1j/",
+     "threads": "https://www.threads.com/@nba.sosick/post/Dhb0Ovelcgq"
+    }
+   ]
   }
  ]
 }
