@@ -1,37 +1,32 @@
 {
- "updated_kst": "2026-12-26 16:15",
+ "updated_kst": "2026-12-27 10:17",
  "latest": {
-  "run_id": "51914094259",
-  "mode": "highlights",
+  "run_id": "52035383701",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-26 16:14",
-  "finished_kst": "2026-12-26 16:15",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "started_kst": "2026-12-27 10:03",
+  "finished_kst": "2026-12-27 10:17",
+  "result": "posted",
+  "summary": "카드 2장 올림",
   "notes": [
-   "최고: 경기 하이라이트 모음 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 2개"
+   "아직 진행 중 5경기"
   ],
-  "posted": []
+  "posted": [
+   {
+    "kind": "card",
+    "title": "CHA 111 @ ATL 107",
+    "instagram": "https://www.instagram.com/p/DhbtXmqJXkU/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhbtUG_HSd2"
+   },
+   {
+    "kind": "card",
+    "title": "IND 118 @ UTAH 114",
+    "instagram": "https://www.instagram.com/p/DhbunW_JSN6/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhbukTlnYy6"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "51534719065",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-24 16:19",
-   "finished_kst": "2026-12-24 16:21",
-   "result": "posted",
-   "summary": "카드 1장 올림",
-   "notes": [],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "GS 109 @ LAC 114",
-     "instagram": "https://www.instagram.com/p/DhUp4ftDqSe/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhUp1YGlkFJ"
-    }
-   ]
-  },
   {
    "run_id": "51535509886",
    "mode": "highlights",
@@ -418,6 +413,32 @@
     "최고: 경기 하이라이트 모음 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 2개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "52035383701",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-27 10:03",
+   "finished_kst": "2026-12-27 10:17",
+   "result": "posted",
+   "summary": "카드 2장 올림",
+   "notes": [
+    "아직 진행 중 5경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "CHA 111 @ ATL 107",
+     "instagram": "https://www.instagram.com/p/DhbtXmqJXkU/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhbtUG_HSd2"
+    },
+    {
+     "kind": "card",
+     "title": "IND 118 @ UTAH 114",
+     "instagram": "https://www.instagram.com/p/DhbunW_JSN6/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhbukTlnYy6"
+    }
+   ]
   }
  ]
 }
