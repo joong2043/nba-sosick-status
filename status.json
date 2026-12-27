@@ -1,37 +1,19 @@
 {
- "updated_kst": "2026-12-27 11:07",
+ "updated_kst": "2026-12-27 11:14",
  "latest": {
-  "run_id": "52041750316",
-  "mode": "cards",
+  "run_id": "52042836213",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-27 11:03",
-  "finished_kst": "2026-12-27 11:07",
-  "result": "posted",
-  "summary": "카드 1장 올림",
+  "started_kst": "2026-12-27 11:13",
+  "finished_kst": "2026-12-27 11:14",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "아직 진행 중 4경기"
+   "최고: 플래그 앤드원 66점 (장면 30 / 선수 28 / 상황 2 / 팀 4 / 이야기 2), 점수 매긴 후보 11개"
   ],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "NO 110 @ BKN 113",
-    "instagram": "https://www.instagram.com/p/Dhb0RzEiR1j/",
-    "threads": "https://www.threads.com/@nba.sosick/post/Dhb0Ovelcgq"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "51699885859",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-25 10:13",
-   "finished_kst": "2026-12-25 10:13",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "51706281337",
    "mode": "cards",
@@ -435,6 +417,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/Dhb0Ovelcgq"
     }
    ]
+  },
+  {
+   "run_id": "52042836213",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-27 11:13",
+   "finished_kst": "2026-12-27 11:14",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 플래그 앤드원 66점 (장면 30 / 선수 28 / 상황 2 / 팀 4 / 이야기 2), 점수 매긴 후보 11개"
+   ],
+   "posted": []
   }
  ]
 }
