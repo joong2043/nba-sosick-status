@@ -1,52 +1,19 @@
 {
- "updated_kst": "2026-12-27 10:17",
+ "updated_kst": "2026-12-27 10:18",
  "latest": {
-  "run_id": "52035383701",
-  "mode": "cards",
+  "run_id": "52036468929",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-27 10:03",
-  "finished_kst": "2026-12-27 10:17",
-  "result": "posted",
-  "summary": "카드 2장 올림",
+  "started_kst": "2026-12-27 10:18",
+  "finished_kst": "2026-12-27 10:18",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "아직 진행 중 5경기"
+   "최고: 랜들 3점슛 74점 (장면 30 / 선수 28 / 상황 12 / 팀 2 / 이야기 2), 점수 매긴 후보 4개"
   ],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "CHA 111 @ ATL 107",
-    "instagram": "https://www.instagram.com/p/DhbtXmqJXkU/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhbtUG_HSd2"
-   },
-   {
-    "kind": "card",
-    "title": "IND 118 @ UTAH 114",
-    "instagram": "https://www.instagram.com/p/DhbunW_JSN6/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhbukTlnYy6"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "51535509886",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-24 16:24",
-   "finished_kst": "2026-12-24 16:34",
-   "result": "posted",
-   "summary": "하이라이트 1개 올림",
-   "notes": [
-    "최고: 커리 로고 근처 장거리 3점 90점 (장면 33 / 선수 35 / 상황 9 / 팀 8 / 이야기 5), 점수 매긴 후보 1개"
-   ],
-   "posted": [
-    {
-     "kind": "highlight",
-     "title": "골스 109 @ 클리퍼스 114 (Final)",
-     "instagram": "https://www.instagram.com/reel/DhUrVi3tnqc/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhUrOreSjO5"
-    }
-   ]
-  },
   {
    "run_id": "51698585693",
    "mode": "cards",
@@ -439,6 +406,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhbukTlnYy6"
     }
    ]
+  },
+  {
+   "run_id": "52036468929",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-27 10:18",
+   "finished_kst": "2026-12-27 10:18",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 랜들 3점슛 74점 (장면 30 / 선수 28 / 상황 12 / 팀 2 / 이야기 2), 점수 매긴 후보 4개"
+   ],
+   "posted": []
   }
  ]
 }
