@@ -1,40 +1,19 @@
 {
- "updated_kst": "2026-12-28 11:08",
+ "updated_kst": "2026-12-28 11:14",
  "latest": {
-  "run_id": "52206578165",
-  "mode": "cards",
+  "run_id": "52207820506",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-28 11:03",
-  "finished_kst": "2026-12-28 11:08",
-  "result": "posted",
-  "summary": "카드 1장 올림",
+  "started_kst": "2026-12-28 11:13",
+  "finished_kst": "2026-12-28 11:14",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "사진 못 찾아 다시 시도할 경기 1개",
-   "아직 진행 중 6경기"
+   "최고: 타운스 덩크 71점 (장면 30 / 선수 28 / 상황 5 / 팀 6 / 이야기 2), 점수 매긴 후보 14개"
   ],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "CHA 129 @ MIA 123",
-    "instagram": "https://www.instagram.com/p/DheZLBJjifa/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DheZHrooNob"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "51875894932",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-26 10:30",
-   "finished_kst": "2026-12-26 10:31",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 르브론 부자 맞대결 화제 영상 (특정 득점 장면 없음) 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 3개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "51881284134",
    "mode": "cards",
@@ -459,6 +438,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DheZHrooNob"
     }
    ]
+  },
+  {
+   "run_id": "52207820506",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-28 11:13",
+   "finished_kst": "2026-12-28 11:14",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 타운스 덩크 71점 (장면 30 / 선수 28 / 상황 5 / 팀 6 / 이야기 2), 점수 매긴 후보 14개"
+   ],
+   "posted": []
   }
  ]
 }
