@@ -1,28 +1,26 @@
 {
- "updated_kst": "2026-12-27 16:09",
+ "updated_kst": "2026-12-28 10:06",
  "latest": {
-  "run_id": "52073133042",
-  "mode": "highlights",
+  "run_id": "52199346996",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-27 16:09",
-  "finished_kst": "2026-12-27 16:09",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [],
-  "posted": []
+  "started_kst": "2026-12-28 10:03",
+  "finished_kst": "2026-12-28 10:06",
+  "result": "posted",
+  "summary": "카드 1장 올림",
+  "notes": [
+   "아직 진행 중 11경기"
+  ],
+  "posted": [
+   {
+    "kind": "card",
+    "title": "OKC 119 @ HOU 102",
+    "instagram": "https://www.instagram.com/p/DheSH9lmVuJ/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DheSEbnGNIz"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "51748496179",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-25 16:36",
-   "finished_kst": "2026-12-25 16:36",
-   "result": "nothing",
-   "summary": "올릴 경기 없음",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "51748901606",
    "mode": "highlights",
@@ -449,6 +447,26 @@
    "summary": "올릴 만한 하이라이트 없음",
    "notes": [],
    "posted": []
+  },
+  {
+   "run_id": "52199346996",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-28 10:03",
+   "finished_kst": "2026-12-28 10:06",
+   "result": "posted",
+   "summary": "카드 1장 올림",
+   "notes": [
+    "아직 진행 중 11경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "OKC 119 @ HOU 102",
+     "instagram": "https://www.instagram.com/p/DheSH9lmVuJ/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DheSEbnGNIz"
+    }
+   ]
   }
  ]
 }
