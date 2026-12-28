@@ -1,51 +1,27 @@
 {
- "updated_kst": "2026-12-28 10:14",
+ "updated_kst": "2026-12-28 11:08",
  "latest": {
-  "run_id": "52200584839",
-  "mode": "highlights",
+  "run_id": "52206578165",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-28 10:13",
-  "finished_kst": "2026-12-28 10:14",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "started_kst": "2026-12-28 11:03",
+  "finished_kst": "2026-12-28 11:08",
+  "result": "posted",
+  "summary": "카드 1장 올림",
   "notes": [
-   "최고: 아누노비 3점슛 61점 (장면 30 / 선수 20 / 상황 5 / 팀 6 / 이야기 0), 점수 매긴 후보 13개"
+   "사진 못 찾아 다시 시도할 경기 1개",
+   "아직 진행 중 6경기"
   ],
-  "posted": []
+  "posted": [
+   {
+    "kind": "card",
+    "title": "CHA 129 @ MIA 123",
+    "instagram": "https://www.instagram.com/p/DheZLBJjifa/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DheZHrooNob"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "51874776291",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-26 10:03",
-   "finished_kst": "2026-12-26 10:30",
-   "result": "posted",
-   "summary": "카드 3장 올림",
-   "notes": [
-    "아직 진행 중 2경기"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "SA 93 @ NY 91",
-     "instagram": "https://www.instagram.com/p/DhZIzZej8ml/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhZIxcvDfMm"
-    },
-    {
-     "kind": "card",
-     "title": "MIA 85 @ BOS 131",
-     "instagram": "https://www.instagram.com/p/DhZKBa-ibSD/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhZJ-objVb3"
-    },
-    {
-     "kind": "card",
-     "title": "PHI 126 @ LAL 104",
-     "instagram": "https://www.instagram.com/p/DhZLP6UG8Mf/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhZLM1jDXs6"
-    }
-   ]
-  },
   {
    "run_id": "51875894932",
    "mode": "highlights",
@@ -462,6 +438,27 @@
     "최고: 아누노비 3점슛 61점 (장면 30 / 선수 20 / 상황 5 / 팀 6 / 이야기 0), 점수 매긴 후보 13개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "52206578165",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-28 11:03",
+   "finished_kst": "2026-12-28 11:08",
+   "result": "posted",
+   "summary": "카드 1장 올림",
+   "notes": [
+    "사진 못 찾아 다시 시도할 경기 1개",
+    "아직 진행 중 6경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "CHA 129 @ MIA 123",
+     "instagram": "https://www.instagram.com/p/DheZLBJjifa/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DheZHrooNob"
+    }
+   ]
   }
  ]
 }
