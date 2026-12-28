@@ -1,39 +1,30 @@
 {
- "updated_kst": "2026-12-28 13:20",
+ "updated_kst": "2026-12-28 14:17",
  "latest": {
-  "run_id": "52222484232",
-  "mode": "highlights",
+  "run_id": "52228564260",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-28 13:19",
-  "finished_kst": "2026-12-28 13:20",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [
-   "최고: 맥시 3점슛 76점 (장면 30 / 선수 28 / 상황 9 / 팀 4 / 이야기 5), 점수 매긴 후보 16개"
-  ],
-  "posted": []
+  "started_kst": "2026-12-28 14:03",
+  "finished_kst": "2026-12-28 14:17",
+  "result": "posted",
+  "summary": "카드 2장 올림",
+  "notes": [],
+  "posted": [
+   {
+    "kind": "card",
+    "title": "PHI 119 @ LAC 117",
+    "instagram": "https://www.instagram.com/p/Dhetot8j-bJ/",
+    "threads": "https://www.threads.com/@nba.sosick/post/Dhetm6DjmSS"
+   },
+   {
+    "kind": "card",
+    "title": "MEM 98 @ LAL 110",
+    "instagram": "https://www.instagram.com/p/Dheu3VjFI9K/",
+    "threads": "https://www.threads.com/@nba.sosick/post/Dheu0KyjvQM"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "51894100906",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-26 13:03",
-   "finished_kst": "2026-12-26 13:08",
-   "result": "posted",
-   "summary": "카드 1장 올림",
-   "notes": [
-    "아직 진행 중 1경기"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "OKC 114 @ MIN 107",
-     "instagram": "https://www.instagram.com/p/DhZdT2ADS9W/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhZdQXZHHND"
-    }
-   ]
-  },
   {
    "run_id": "51895155957",
    "mode": "highlights",
@@ -477,6 +468,30 @@
     "최고: 맥시 3점슛 76점 (장면 30 / 선수 28 / 상황 9 / 팀 4 / 이야기 5), 점수 매긴 후보 16개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "52228564260",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-28 14:03",
+   "finished_kst": "2026-12-28 14:17",
+   "result": "posted",
+   "summary": "카드 2장 올림",
+   "notes": [],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "PHI 119 @ LAC 117",
+     "instagram": "https://www.instagram.com/p/Dhetot8j-bJ/",
+     "threads": "https://www.threads.com/@nba.sosick/post/Dhetm6DjmSS"
+    },
+    {
+     "kind": "card",
+     "title": "MEM 98 @ LAL 110",
+     "instagram": "https://www.instagram.com/p/Dheu3VjFI9K/",
+     "threads": "https://www.threads.com/@nba.sosick/post/Dheu0KyjvQM"
+    }
+   ]
   }
  ]
 }
