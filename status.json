@@ -1,45 +1,19 @@
 {
- "updated_kst": "2026-12-28 13:19",
+ "updated_kst": "2026-12-28 13:20",
  "latest": {
-  "run_id": "52221253634",
-  "mode": "cards",
+  "run_id": "52222484232",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-28 13:03",
-  "finished_kst": "2026-12-28 13:19",
-  "result": "posted",
-  "summary": "카드 2장 올림",
+  "started_kst": "2026-12-28 13:19",
+  "finished_kst": "2026-12-28 13:20",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "아직 진행 중 2경기"
+   "최고: 맥시 3점슛 76점 (장면 30 / 선수 28 / 상황 9 / 팀 4 / 이야기 5), 점수 매긴 후보 16개"
   ],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "IND 102 @ DEN 125",
-    "instagram": "https://www.instagram.com/p/Dhem641iXmw/",
-    "threads": "https://www.threads.com/@nba.sosick/post/Dhem3oDoS1w"
-   },
-   {
-    "kind": "card",
-    "title": "MIN 104 @ GS 105",
-    "instagram": "https://www.instagram.com/p/DheoLOUCe5y/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DheoHuFobWk"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "51888804594",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-26 12:13",
-   "finished_kst": "2026-12-26 12:14",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 길저스알렉산더 띄워 준 앨리웁 패스로 쉬운 득점 76점 (장면 30 / 선수 35 / 상황 0 / 팀 6 / 이야기 5), 점수 매긴 후보 13개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "51894100906",
    "mode": "cards",
@@ -490,6 +464,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DheoHuFobWk"
     }
    ]
+  },
+  {
+   "run_id": "52222484232",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-28 13:19",
+   "finished_kst": "2026-12-28 13:20",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 맥시 3점슛 76점 (장면 30 / 선수 28 / 상황 9 / 팀 4 / 이야기 5), 점수 매긴 후보 16개"
+   ],
+   "posted": []
   }
  ]
 }
