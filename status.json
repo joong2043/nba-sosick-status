@@ -1,32 +1,32 @@
 {
- "updated_kst": "2026-12-28 12:20",
+ "updated_kst": "2026-12-28 13:19",
  "latest": {
-  "run_id": "52215178220",
-  "mode": "highlights",
+  "run_id": "52221253634",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-28 12:19",
-  "finished_kst": "2026-12-28 12:20",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "started_kst": "2026-12-28 13:03",
+  "finished_kst": "2026-12-28 13:19",
+  "result": "posted",
+  "summary": "카드 2장 올림",
   "notes": [
-   "최고: 머레이 점수 차 큰 4쿼터 3점 67점 (장면 30 / 선수 28 / 상황 0 / 팀 4 / 이야기 5), 점수 매긴 후보 12개"
+   "아직 진행 중 2경기"
   ],
-  "posted": []
+  "posted": [
+   {
+    "kind": "card",
+    "title": "IND 102 @ DEN 125",
+    "instagram": "https://www.instagram.com/p/Dhem641iXmw/",
+    "threads": "https://www.threads.com/@nba.sosick/post/Dhem3oDoS1w"
+   },
+   {
+    "kind": "card",
+    "title": "MIN 104 @ GS 105",
+    "instagram": "https://www.instagram.com/p/DheoLOUCe5y/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DheoHuFobWk"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "51887728686",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-26 12:03",
-   "finished_kst": "2026-12-26 12:03",
-   "result": "nothing",
-   "summary": "오늘 올릴 카드 다 올림",
-   "notes": [
-    "아직 진행 중 2경기"
-   ],
-   "posted": []
-  },
   {
    "run_id": "51888804594",
    "mode": "highlights",
@@ -464,6 +464,32 @@
     "최고: 머레이 점수 차 큰 4쿼터 3점 67점 (장면 30 / 선수 28 / 상황 0 / 팀 4 / 이야기 5), 점수 매긴 후보 12개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "52221253634",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-28 13:03",
+   "finished_kst": "2026-12-28 13:19",
+   "result": "posted",
+   "summary": "카드 2장 올림",
+   "notes": [
+    "아직 진행 중 2경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "IND 102 @ DEN 125",
+     "instagram": "https://www.instagram.com/p/Dhem641iXmw/",
+     "threads": "https://www.threads.com/@nba.sosick/post/Dhem3oDoS1w"
+    },
+    {
+     "kind": "card",
+     "title": "MIN 104 @ GS 105",
+     "instagram": "https://www.instagram.com/p/DheoLOUCe5y/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DheoHuFobWk"
+    }
+   ]
   }
  ]
 }
