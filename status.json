@@ -1,32 +1,17 @@
 {
- "updated_kst": "2026-12-28 14:18",
+ "updated_kst": "2026-12-28 15:03",
  "latest": {
-  "run_id": "52229801063",
-  "mode": "highlights",
+  "run_id": "52236279305",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-28 14:18",
-  "finished_kst": "2026-12-28 14:18",
+  "started_kst": "2026-12-28 15:03",
+  "finished_kst": "2026-12-28 15:03",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [
-   "최고: 발로우 원핸드 포스터 덩크 73점 (장면 36 / 선수 35 / 상황 0 / 팀 2 / 이야기 0), 점수 매긴 후보 5개"
-  ],
+  "summary": "오늘 올릴 카드 다 올림",
+  "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "51900368002",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-26 14:03",
-   "finished_kst": "2026-12-26 14:03",
-   "result": "nothing",
-   "summary": "오늘 올릴 카드 다 올림",
-   "notes": [
-    "아직 진행 중 1경기"
-   ],
-   "posted": []
-  },
   {
    "run_id": "51901430478",
    "mode": "highlights",
@@ -480,6 +465,17 @@
    "notes": [
     "최고: 발로우 원핸드 포스터 덩크 73점 (장면 36 / 선수 35 / 상황 0 / 팀 2 / 이야기 0), 점수 매긴 후보 5개"
    ],
+   "posted": []
+  },
+  {
+   "run_id": "52236279305",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-28 15:03",
+   "finished_kst": "2026-12-28 15:03",
+   "result": "nothing",
+   "summary": "오늘 올릴 카드 다 올림",
+   "notes": [],
    "posted": []
   }
  ]
