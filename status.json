@@ -1,45 +1,19 @@
 {
- "updated_kst": "2026-12-28 12:19",
+ "updated_kst": "2026-12-28 12:20",
  "latest": {
-  "run_id": "52213930201",
-  "mode": "cards",
+  "run_id": "52215178220",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-28 12:03",
-  "finished_kst": "2026-12-28 12:19",
-  "result": "posted",
-  "summary": "카드 2장 올림",
+  "started_kst": "2026-12-28 12:19",
+  "finished_kst": "2026-12-28 12:20",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "아직 진행 중 4경기"
+   "최고: 머레이 점수 차 큰 4쿼터 3점 67점 (장면 30 / 선수 28 / 상황 0 / 팀 4 / 이야기 5), 점수 매긴 후보 12개"
   ],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "UTAH 122 @ SAC 117",
-    "instagram": "https://www.instagram.com/p/DhegE-8Gi61/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhegB-eoakM"
-   },
-   {
-    "kind": "card",
-    "title": "ATL 96 @ SA 132",
-    "instagram": "https://www.instagram.com/p/DhehUo_jbzA/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhehRk7oWnC"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "51882364414",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-26 11:13",
-   "finished_kst": "2026-12-26 11:14",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 라멜로 볼 특유의 외발 3점 64점 (장면 30 / 선수 28 / 상황 2 / 팀 4 / 이야기 0), 점수 매긴 후보 7개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "51887728686",
    "mode": "cards",
@@ -477,6 +451,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhehRk7oWnC"
     }
    ]
+  },
+  {
+   "run_id": "52215178220",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-28 12:19",
+   "finished_kst": "2026-12-28 12:20",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 머레이 점수 차 큰 4쿼터 3점 67점 (장면 30 / 선수 28 / 상황 0 / 팀 4 / 이야기 5), 점수 매긴 후보 12개"
+   ],
+   "posted": []
   }
  ]
 }
