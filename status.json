@@ -1,37 +1,19 @@
 {
- "updated_kst": "2026-12-28 10:06",
+ "updated_kst": "2026-12-28 10:14",
  "latest": {
-  "run_id": "52199346996",
-  "mode": "cards",
+  "run_id": "52200584839",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-28 10:03",
-  "finished_kst": "2026-12-28 10:06",
-  "result": "posted",
-  "summary": "카드 1장 올림",
+  "started_kst": "2026-12-28 10:13",
+  "finished_kst": "2026-12-28 10:14",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "아직 진행 중 11경기"
+   "최고: 아누노비 3점슛 61점 (장면 30 / 선수 20 / 상황 5 / 팀 6 / 이야기 0), 점수 매긴 후보 13개"
   ],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "OKC 119 @ HOU 102",
-    "instagram": "https://www.instagram.com/p/DheSH9lmVuJ/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DheSEbnGNIz"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "51748901606",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-25 16:39",
-   "finished_kst": "2026-12-25 16:39",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "51874776291",
    "mode": "cards",
@@ -467,6 +449,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DheSEbnGNIz"
     }
    ]
+  },
+  {
+   "run_id": "52200584839",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-28 10:13",
+   "finished_kst": "2026-12-28 10:14",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 아누노비 3점슛 61점 (장면 30 / 선수 20 / 상황 5 / 팀 6 / 이야기 0), 점수 매긴 후보 13개"
+   ],
+   "posted": []
   }
  ]
 }
