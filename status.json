@@ -1,43 +1,19 @@
 {
- "updated_kst": "2026-12-28 14:17",
+ "updated_kst": "2026-12-28 14:18",
  "latest": {
-  "run_id": "52228564260",
-  "mode": "cards",
+  "run_id": "52229801063",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-28 14:03",
-  "finished_kst": "2026-12-28 14:17",
-  "result": "posted",
-  "summary": "카드 2장 올림",
-  "notes": [],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "PHI 119 @ LAC 117",
-    "instagram": "https://www.instagram.com/p/Dhetot8j-bJ/",
-    "threads": "https://www.threads.com/@nba.sosick/post/Dhetm6DjmSS"
-   },
-   {
-    "kind": "card",
-    "title": "MEM 98 @ LAL 110",
-    "instagram": "https://www.instagram.com/p/Dheu3VjFI9K/",
-    "threads": "https://www.threads.com/@nba.sosick/post/Dheu0KyjvQM"
-   }
-  ]
+  "started_kst": "2026-12-28 14:18",
+  "finished_kst": "2026-12-28 14:18",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
+  "notes": [
+   "최고: 발로우 원핸드 포스터 덩크 73점 (장면 36 / 선수 35 / 상황 0 / 팀 2 / 이야기 0), 점수 매긴 후보 5개"
+  ],
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "51895155957",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-26 13:13",
-   "finished_kst": "2026-12-26 13:13",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 매케인 제한시간 종료 직전 뱅크 로고 3점 69점 (장면 33 / 선수 20 / 상황 5 / 팀 6 / 이야기 5), 점수 매긴 후보 10개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "51900368002",
    "mode": "cards",
@@ -492,6 +468,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/Dheu0KyjvQM"
     }
    ]
+  },
+  {
+   "run_id": "52229801063",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-28 14:18",
+   "finished_kst": "2026-12-28 14:18",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 발로우 원핸드 포스터 덩크 73점 (장면 36 / 선수 35 / 상황 0 / 팀 2 / 이야기 0), 점수 매긴 후보 5개"
+   ],
+   "posted": []
   }
  ]
 }
