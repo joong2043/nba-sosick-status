@@ -1,30 +1,17 @@
 {
- "updated_kst": "2026-12-28 15:03",
+ "updated_kst": "2026-12-28 15:13",
  "latest": {
-  "run_id": "52236279305",
-  "mode": "cards",
+  "run_id": "52237599104",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-28 15:03",
-  "finished_kst": "2026-12-28 15:03",
+  "started_kst": "2026-12-28 15:13",
+  "finished_kst": "2026-12-28 15:13",
   "result": "nothing",
-  "summary": "오늘 올릴 카드 다 올림",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "51901430478",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-26 14:13",
-   "finished_kst": "2026-12-26 14:14",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 요키치 3쿼터 앤드원 71점 (장면 30 / 선수 35 / 상황 2 / 팀 4 / 이야기 0), 점수 매긴 후보 3개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "51906606205",
    "mode": "cards",
@@ -475,6 +462,17 @@
    "finished_kst": "2026-12-28 15:03",
    "result": "nothing",
    "summary": "오늘 올릴 카드 다 올림",
+   "notes": [],
+   "posted": []
+  },
+  {
+   "run_id": "52237599104",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-28 15:13",
+   "finished_kst": "2026-12-28 15:13",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
    "notes": [],
    "posted": []
   }
