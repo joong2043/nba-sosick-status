@@ -1,32 +1,32 @@
 {
- "updated_kst": "2026-12-28 11:14",
+ "updated_kst": "2026-12-28 12:19",
  "latest": {
-  "run_id": "52207820506",
-  "mode": "highlights",
+  "run_id": "52213930201",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-28 11:13",
-  "finished_kst": "2026-12-28 11:14",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "started_kst": "2026-12-28 12:03",
+  "finished_kst": "2026-12-28 12:19",
+  "result": "posted",
+  "summary": "카드 2장 올림",
   "notes": [
-   "최고: 타운스 덩크 71점 (장면 30 / 선수 28 / 상황 5 / 팀 6 / 이야기 2), 점수 매긴 후보 14개"
+   "아직 진행 중 4경기"
   ],
-  "posted": []
+  "posted": [
+   {
+    "kind": "card",
+    "title": "UTAH 122 @ SAC 117",
+    "instagram": "https://www.instagram.com/p/DhegE-8Gi61/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhegB-eoakM"
+   },
+   {
+    "kind": "card",
+    "title": "ATL 96 @ SA 132",
+    "instagram": "https://www.instagram.com/p/DhehUo_jbzA/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhehRk7oWnC"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "51881284134",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-26 11:03",
-   "finished_kst": "2026-12-26 11:03",
-   "result": "nothing",
-   "summary": "오늘 올릴 카드 다 올림",
-   "notes": [
-    "아직 진행 중 2경기"
-   ],
-   "posted": []
-  },
   {
    "run_id": "51882364414",
    "mode": "highlights",
@@ -451,6 +451,32 @@
     "최고: 타운스 덩크 71점 (장면 30 / 선수 28 / 상황 5 / 팀 6 / 이야기 2), 점수 매긴 후보 14개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "52213930201",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-28 12:03",
+   "finished_kst": "2026-12-28 12:19",
+   "result": "posted",
+   "summary": "카드 2장 올림",
+   "notes": [
+    "아직 진행 중 4경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "UTAH 122 @ SAC 117",
+     "instagram": "https://www.instagram.com/p/DhegE-8Gi61/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhegB-eoakM"
+    },
+    {
+     "kind": "card",
+     "title": "ATL 96 @ SA 132",
+     "instagram": "https://www.instagram.com/p/DhehUo_jbzA/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhehRk7oWnC"
+    }
+   ]
   }
  ]
 }
