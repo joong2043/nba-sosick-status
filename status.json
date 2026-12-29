@@ -1,43 +1,17 @@
 {
- "updated_kst": "2026-12-29 10:13",
+ "updated_kst": "2026-12-29 11:03",
  "latest": {
-  "run_id": "52423282893",
-  "mode": "highlights",
+  "run_id": "52429988832",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-29 10:13",
-  "finished_kst": "2026-12-29 10:13",
+  "started_kst": "2026-12-29 11:03",
+  "finished_kst": "2026-12-29 11:03",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "summary": "끝난 경기 없음 (진행 중 4경기)",
   "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "52035383701",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-27 10:03",
-   "finished_kst": "2026-12-27 10:17",
-   "result": "posted",
-   "summary": "카드 2장 올림",
-   "notes": [
-    "아직 진행 중 5경기"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "CHA 111 @ ATL 107",
-     "instagram": "https://www.instagram.com/p/DhbtXmqJXkU/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhbtUG_HSd2"
-    },
-    {
-     "kind": "card",
-     "title": "IND 118 @ UTAH 114",
-     "instagram": "https://www.instagram.com/p/DhbunW_JSN6/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhbukTlnYy6"
-    }
-   ]
-  },
   {
    "run_id": "52036468929",
    "mode": "highlights",
@@ -460,6 +434,17 @@
    "finished_kst": "2026-12-29 10:13",
    "result": "nothing",
    "summary": "올릴 만한 하이라이트 없음",
+   "notes": [],
+   "posted": []
+  },
+  {
+   "run_id": "52429988832",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-29 11:03",
+   "finished_kst": "2026-12-29 11:03",
+   "result": "nothing",
+   "summary": "끝난 경기 없음 (진행 중 4경기)",
    "notes": [],
    "posted": []
   }
