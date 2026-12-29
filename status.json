@@ -1,39 +1,19 @@
 {
- "updated_kst": "2026-12-29 13:14",
+ "updated_kst": "2026-12-29 14:13",
  "latest": {
-  "run_id": "52446984334",
+  "run_id": "52454696934",
   "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-29 13:13",
-  "finished_kst": "2026-12-29 13:14",
+  "started_kst": "2026-12-29 14:13",
+  "finished_kst": "2026-12-29 14:13",
   "result": "nothing",
   "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "최고: 브리지스 한 손 앨리웁 포스터 덩크 60점 (장면 36 / 선수 20 / 상황 0 / 팀 2 / 이야기 2), 점수 매긴 후보 7개"
+   "최고: 경기 하이라이트 모음 영상 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 1개"
   ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "52054223383",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-27 13:03",
-   "finished_kst": "2026-12-27 13:06",
-   "result": "posted",
-   "summary": "카드 1장 올림",
-   "notes": [
-    "아직 진행 중 1경기"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "PHX 109 @ DAL 117",
-     "instagram": "https://www.instagram.com/p/DhcB3ksDnpo/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhcB0YiDikT"
-    }
-   ]
-  },
   {
    "run_id": "52055250534",
    "mode": "highlights",
@@ -439,6 +419,19 @@
    "summary": "올릴 만한 하이라이트 없음",
    "notes": [
     "최고: 브리지스 한 손 앨리웁 포스터 덩크 60점 (장면 36 / 선수 20 / 상황 0 / 팀 2 / 이야기 2), 점수 매긴 후보 7개"
+   ],
+   "posted": []
+  },
+  {
+   "run_id": "52454696934",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-29 14:13",
+   "finished_kst": "2026-12-29 14:13",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 경기 하이라이트 모음 영상 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 1개"
    ],
    "posted": []
   }
