@@ -1,32 +1,20 @@
 {
- "updated_kst": "2026-12-29 14:13",
+ "updated_kst": "2026-12-29 14:48",
  "latest": {
-  "run_id": "52454696934",
-  "mode": "highlights",
+  "run_id": "52453394709",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-29 14:13",
-  "finished_kst": "2026-12-29 14:13",
+  "started_kst": "2026-12-29 14:45",
+  "finished_kst": "2026-12-29 14:48",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "summary": "이번엔 올린 것 없음",
   "notes": [
-   "최고: 경기 하이라이트 모음 영상 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 1개"
+   "다음 실행 대기 2개",
+   "아직 진행 중 1경기"
   ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "52055250534",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-27 13:13",
-   "finished_kst": "2026-12-27 13:14",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 개퍼드 앨리웁 덩크 59점 (장면 30 / 선수 20 / 상황 5 / 팀 4 / 이야기 0), 점수 매긴 후보 5개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "52060278030",
    "mode": "cards",
@@ -432,6 +420,20 @@
    "summary": "올릴 만한 하이라이트 없음",
    "notes": [
     "최고: 경기 하이라이트 모음 영상 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 1개"
+   ],
+   "posted": []
+  },
+  {
+   "run_id": "52453394709",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-29 14:45",
+   "finished_kst": "2026-12-29 14:48",
+   "result": "nothing",
+   "summary": "이번엔 올린 것 없음",
+   "notes": [
+    "다음 실행 대기 2개",
+    "아직 진행 중 1경기"
    ],
    "posted": []
   }
