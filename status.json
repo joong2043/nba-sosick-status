@@ -1,30 +1,36 @@
 {
- "updated_kst": "2026-12-29 15:13",
+ "updated_kst": "2026-12-29 17:27",
  "latest": {
-  "run_id": "52462522371",
-  "mode": "highlights",
+  "run_id": "52477986467",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-29 15:13",
-  "finished_kst": "2026-12-29 15:13",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [
-   "최고: 요키치 장거리 3점슛 74점 (장면 30 / 선수 35 / 상황 0 / 팀 4 / 이야기 5), 점수 매긴 후보 7개"
-  ],
-  "posted": []
+  "started_kst": "2026-12-29 17:03",
+  "finished_kst": "2026-12-29 17:27",
+  "result": "posted",
+  "summary": "카드 3장 올림",
+  "notes": [],
+  "posted": [
+   {
+    "kind": "card",
+    "title": "CLE 120 @ BOS 134",
+    "instagram": "https://www.instagram.com/p/Dhhm24ijg1G/",
+    "threads": "https://www.threads.com/@nba.sosick/post/Dhhm02IEZTI"
+   },
+   {
+    "kind": "card",
+    "title": "GS 107 @ PHX 110",
+    "instagram": "https://www.instagram.com/p/DhhoHSlDnkm/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhhoECHkV6r"
+   },
+   {
+    "kind": "card",
+    "title": "MIN 113 @ DEN 101",
+    "instagram": "https://www.instagram.com/p/DhhpWuHDlsO/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhhpTtxkRi3"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "52066335003",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-27 15:03",
-   "finished_kst": "2026-12-27 15:03",
-   "result": "nothing",
-   "summary": "오늘 올릴 카드 다 올림",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "52067355869",
    "mode": "highlights",
@@ -435,6 +441,36 @@
     "최고: 요키치 장거리 3점슛 74점 (장면 30 / 선수 35 / 상황 0 / 팀 4 / 이야기 5), 점수 매긴 후보 7개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "52477986467",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-29 17:03",
+   "finished_kst": "2026-12-29 17:27",
+   "result": "posted",
+   "summary": "카드 3장 올림",
+   "notes": [],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "CLE 120 @ BOS 134",
+     "instagram": "https://www.instagram.com/p/Dhhm24ijg1G/",
+     "threads": "https://www.threads.com/@nba.sosick/post/Dhhm02IEZTI"
+    },
+    {
+     "kind": "card",
+     "title": "GS 107 @ PHX 110",
+     "instagram": "https://www.instagram.com/p/DhhoHSlDnkm/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhhoECHkV6r"
+    },
+    {
+     "kind": "card",
+     "title": "MIN 113 @ DEN 101",
+     "instagram": "https://www.instagram.com/p/DhhpWuHDlsO/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhhpTtxkRi3"
+    }
+   ]
   }
  ]
 }
