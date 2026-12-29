@@ -1,30 +1,19 @@
 {
- "updated_kst": "2026-12-29 12:03",
+ "updated_kst": "2026-12-29 12:14",
  "latest": {
-  "run_id": "52437873001",
-  "mode": "cards",
+  "run_id": "52439198215",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-29 12:03",
-  "finished_kst": "2026-12-29 12:03",
+  "started_kst": "2026-12-29 12:13",
+  "finished_kst": "2026-12-29 12:14",
   "result": "nothing",
-  "summary": "끝난 경기 없음 (진행 중 3경기)",
-  "notes": [],
+  "summary": "올릴 만한 하이라이트 없음",
+  "notes": [
+   "최고: 퀴클리 3점슛 54점 (장면 30 / 선수 20 / 상황 0 / 팀 2 / 이야기 2), 점수 매긴 후보 5개"
+  ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "52042836213",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-27 11:13",
-   "finished_kst": "2026-12-27 11:14",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 플래그 앤드원 66점 (장면 30 / 선수 28 / 상황 2 / 팀 4 / 이야기 2), 점수 매긴 후보 11개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "52048038062",
    "mode": "cards",
@@ -437,6 +426,19 @@
    "result": "nothing",
    "summary": "끝난 경기 없음 (진행 중 3경기)",
    "notes": [],
+   "posted": []
+  },
+  {
+   "run_id": "52439198215",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-29 12:13",
+   "finished_kst": "2026-12-29 12:14",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 퀴클리 3점슛 54점 (장면 30 / 선수 20 / 상황 0 / 팀 2 / 이야기 2), 점수 매긴 후보 5개"
+   ],
    "posted": []
   }
  ]
