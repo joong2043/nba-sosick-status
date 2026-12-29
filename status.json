@@ -1,39 +1,17 @@
 {
- "updated_kst": "2026-12-29 11:13",
+ "updated_kst": "2026-12-29 12:03",
  "latest": {
-  "run_id": "52431312687",
-  "mode": "highlights",
+  "run_id": "52437873001",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-29 11:13",
-  "finished_kst": "2026-12-29 11:13",
+  "started_kst": "2026-12-29 12:03",
+  "finished_kst": "2026-12-29 12:03",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [
-   "최고: 머레이보일스 3쿼터 평범한 덩크 44점 (장면 30 / 선수 12 / 상황 0 / 팀 2 / 이야기 0), 점수 매긴 후보 1개"
-  ],
+  "summary": "끝난 경기 없음 (진행 중 3경기)",
+  "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "52041750316",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-27 11:03",
-   "finished_kst": "2026-12-27 11:07",
-   "result": "posted",
-   "summary": "카드 1장 올림",
-   "notes": [
-    "아직 진행 중 4경기"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "NO 110 @ BKN 113",
-     "instagram": "https://www.instagram.com/p/Dhb0RzEiR1j/",
-     "threads": "https://www.threads.com/@nba.sosick/post/Dhb0Ovelcgq"
-    }
-   ]
-  },
   {
    "run_id": "52042836213",
    "mode": "highlights",
@@ -448,6 +426,17 @@
    "notes": [
     "최고: 머레이보일스 3쿼터 평범한 덩크 44점 (장면 30 / 선수 12 / 상황 0 / 팀 2 / 이야기 0), 점수 매긴 후보 1개"
    ],
+   "posted": []
+  },
+  {
+   "run_id": "52437873001",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-29 12:03",
+   "finished_kst": "2026-12-29 12:03",
+   "result": "nothing",
+   "summary": "끝난 경기 없음 (진행 중 3경기)",
+   "notes": [],
    "posted": []
   }
  ]
