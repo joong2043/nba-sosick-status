@@ -1,33 +1,19 @@
 {
- "updated_kst": "2026-12-29 13:06",
+ "updated_kst": "2026-12-29 13:14",
  "latest": {
-  "run_id": "52445689447",
-  "mode": "cards",
+  "run_id": "52446984334",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-29 13:03",
-  "finished_kst": "2026-12-29 13:06",
+  "started_kst": "2026-12-29 13:13",
+  "finished_kst": "2026-12-29 13:14",
   "result": "nothing",
-  "summary": "이번엔 올린 것 없음",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "다음 실행 대기 1개",
-   "아직 진행 중 2경기"
+   "최고: 브리지스 한 손 앨리웁 포스터 덩크 60점 (장면 36 / 선수 20 / 상황 0 / 팀 2 / 이야기 2), 점수 매긴 후보 7개"
   ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "52049091329",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-27 12:13",
-   "finished_kst": "2026-12-27 12:13",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 플래그 강한 덩크 79점 (장면 30 / 선수 28 / 상황 12 / 팀 4 / 이야기 5), 점수 매긴 후보 6개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "52054223383",
    "mode": "cards",
@@ -440,6 +426,19 @@
    "notes": [
     "다음 실행 대기 1개",
     "아직 진행 중 2경기"
+   ],
+   "posted": []
+  },
+  {
+   "run_id": "52446984334",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-29 13:13",
+   "finished_kst": "2026-12-29 13:14",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 브리지스 한 손 앨리웁 포스터 덩크 60점 (장면 36 / 선수 20 / 상황 0 / 팀 2 / 이야기 2), 점수 매긴 후보 7개"
    ],
    "posted": []
   }
