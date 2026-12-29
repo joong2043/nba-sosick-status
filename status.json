@@ -1,33 +1,19 @@
 {
- "updated_kst": "2026-12-29 14:48",
+ "updated_kst": "2026-12-29 15:08",
  "latest": {
-  "run_id": "52453394709",
+  "run_id": "52461172336",
   "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-29 14:45",
-  "finished_kst": "2026-12-29 14:48",
+  "started_kst": "2026-12-29 15:03",
+  "finished_kst": "2026-12-29 15:08",
   "result": "nothing",
   "summary": "이번엔 올린 것 없음",
   "notes": [
-   "다음 실행 대기 2개",
-   "아직 진행 중 1경기"
+   "다음 실행 대기 2개"
   ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "52060278030",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-27 14:03",
-   "finished_kst": "2026-12-27 14:03",
-   "result": "nothing",
-   "summary": "오늘 올릴 카드 다 올림",
-   "notes": [
-    "아직 진행 중 1경기"
-   ],
-   "posted": []
-  },
   {
    "run_id": "52061308384",
    "mode": "highlights",
@@ -434,6 +420,19 @@
    "notes": [
     "다음 실행 대기 2개",
     "아직 진행 중 1경기"
+   ],
+   "posted": []
+  },
+  {
+   "run_id": "52461172336",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-29 15:03",
+   "finished_kst": "2026-12-29 15:08",
+   "result": "nothing",
+   "summary": "이번엔 올린 것 없음",
+   "notes": [
+    "다음 실행 대기 2개"
    ],
    "posted": []
   }
