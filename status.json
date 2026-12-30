@@ -1,32 +1,19 @@
 {
- "updated_kst": "2026-12-30 14:03",
+ "updated_kst": "2026-12-30 14:13",
  "latest": {
-  "run_id": "52683617774",
-  "mode": "cards",
+  "run_id": "52684942929",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-30 14:03",
-  "finished_kst": "2026-12-30 14:03",
+  "started_kst": "2026-12-30 14:13",
+  "finished_kst": "2026-12-30 14:13",
   "result": "nothing",
-  "summary": "오늘 올릴 카드 다 올림",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "아직 진행 중 3경기"
+   "최고: 르브론 날아올라 꽂은 덩크 69점 (장면 30 / 선수 35 / 상황 0 / 팀 4 / 이야기 0), 점수 매긴 후보 3개"
   ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "52222484232",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-28 13:19",
-   "finished_kst": "2026-12-28 13:20",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 맥시 3점슛 76점 (장면 30 / 선수 28 / 상황 9 / 팀 4 / 이야기 5), 점수 매긴 후보 16개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "52228564260",
    "mode": "cards",
@@ -450,6 +437,19 @@
    "summary": "오늘 올릴 카드 다 올림",
    "notes": [
     "아직 진행 중 3경기"
+   ],
+   "posted": []
+  },
+  {
+   "run_id": "52684942929",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-30 14:13",
+   "finished_kst": "2026-12-30 14:13",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 르브론 날아올라 꽂은 덩크 69점 (장면 30 / 선수 35 / 상황 0 / 팀 4 / 이야기 0), 점수 매긴 후보 3개"
    ],
    "posted": []
   }
