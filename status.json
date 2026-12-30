@@ -1,40 +1,32 @@
 {
- "updated_kst": "2026-12-30 11:13",
+ "updated_kst": "2026-12-30 12:20",
  "latest": {
-  "run_id": "52660943828",
-  "mode": "highlights",
+  "run_id": "52667741057",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-30 11:13",
-  "finished_kst": "2026-12-30 11:13",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "started_kst": "2026-12-30 12:03",
+  "finished_kst": "2026-12-30 12:20",
+  "result": "posted",
+  "summary": "카드 2장 올림",
   "notes": [
-   "최고: 부젤리스 덩크 68점 (장면 30 / 선수 20 / 상황 12 / 팀 6 / 이야기 0), 점수 매긴 후보 4개"
+   "아직 진행 중 6경기"
   ],
-  "posted": []
+  "posted": [
+   {
+    "kind": "card",
+    "title": "CHI 111 @ ATL 112",
+    "instagram": "https://www.instagram.com/p/Dhjpw_6CcDh/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhjpuGyFQ0_"
+   },
+   {
+    "kind": "card",
+    "title": "LAC 118 @ IND 120",
+    "instagram": "https://www.instagram.com/p/Dhjq_CcCUFf/",
+    "threads": "https://www.threads.com/@nba.sosick/post/Dhjq8AsFfJm"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "52206578165",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-28 11:03",
-   "finished_kst": "2026-12-28 11:08",
-   "result": "posted",
-   "summary": "카드 1장 올림",
-   "notes": [
-    "사진 못 찾아 다시 시도할 경기 1개",
-    "아직 진행 중 6경기"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "CHA 129 @ MIA 123",
-     "instagram": "https://www.instagram.com/p/DheZLBJjifa/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DheZHrooNob"
-    }
-   ]
-  },
   {
    "run_id": "52207820506",
    "mode": "highlights",
@@ -447,6 +439,32 @@
     "최고: 부젤리스 덩크 68점 (장면 30 / 선수 20 / 상황 12 / 팀 6 / 이야기 0), 점수 매긴 후보 4개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "52667741057",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-30 12:03",
+   "finished_kst": "2026-12-30 12:20",
+   "result": "posted",
+   "summary": "카드 2장 올림",
+   "notes": [
+    "아직 진행 중 6경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "CHI 111 @ ATL 112",
+     "instagram": "https://www.instagram.com/p/Dhjpw_6CcDh/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhjpuGyFQ0_"
+    },
+    {
+     "kind": "card",
+     "title": "LAC 118 @ IND 120",
+     "instagram": "https://www.instagram.com/p/Dhjq_CcCUFf/",
+     "threads": "https://www.threads.com/@nba.sosick/post/Dhjq8AsFfJm"
+    }
+   ]
   }
  ]
 }
