@@ -1,45 +1,19 @@
 {
- "updated_kst": "2026-12-30 13:33",
+ "updated_kst": "2026-12-30 14:03",
  "latest": {
-  "run_id": "52677133615",
-  "mode": "highlights",
+  "run_id": "52683617774",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-30 13:32",
-  "finished_kst": "2026-12-30 13:33",
+  "started_kst": "2026-12-30 14:03",
+  "finished_kst": "2026-12-30 14:03",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "summary": "오늘 올릴 카드 다 올림",
   "notes": [
-   "최고: 플래그 수비를 이겨낸 앤드원 67점 (장면 30 / 선수 28 / 상황 0 / 팀 4 / 이야기 5), 점수 매긴 후보 10개"
+   "아직 진행 중 3경기"
   ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "52221253634",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-28 13:03",
-   "finished_kst": "2026-12-28 13:19",
-   "result": "posted",
-   "summary": "카드 2장 올림",
-   "notes": [
-    "아직 진행 중 2경기"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "IND 102 @ DEN 125",
-     "instagram": "https://www.instagram.com/p/Dhem641iXmw/",
-     "threads": "https://www.threads.com/@nba.sosick/post/Dhem3oDoS1w"
-    },
-    {
-     "kind": "card",
-     "title": "MIN 104 @ GS 105",
-     "instagram": "https://www.instagram.com/p/DheoLOUCe5y/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DheoHuFobWk"
-    }
-   ]
-  },
   {
    "run_id": "52222484232",
    "mode": "highlights",
@@ -463,6 +437,19 @@
    "summary": "올릴 만한 하이라이트 없음",
    "notes": [
     "최고: 플래그 수비를 이겨낸 앤드원 67점 (장면 30 / 선수 28 / 상황 0 / 팀 4 / 이야기 5), 점수 매긴 후보 10개"
+   ],
+   "posted": []
+  },
+  {
+   "run_id": "52683617774",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-30 14:03",
+   "finished_kst": "2026-12-30 14:03",
+   "result": "nothing",
+   "summary": "오늘 올릴 카드 다 올림",
+   "notes": [
+    "아직 진행 중 3경기"
    ],
    "posted": []
   }
