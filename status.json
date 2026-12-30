@@ -1,39 +1,19 @@
 {
- "updated_kst": "2026-12-30 15:05",
+ "updated_kst": "2026-12-30 15:13",
  "latest": {
-  "run_id": "52691464024",
-  "mode": "cards",
+  "run_id": "52692818541",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-30 15:03",
-  "finished_kst": "2026-12-30 15:05",
-  "result": "posted",
-  "summary": "카드 1장 올림",
+  "started_kst": "2026-12-30 15:13",
+  "finished_kst": "2026-12-30 15:13",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "아직 진행 중 1경기"
+   "최고: 모란트 앨리웁 덩크 63점 (장면 33 / 선수 28 / 상황 0 / 팀 2 / 이야기 0), 점수 매긴 후보 3개"
   ],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "PHI 128 @ SAC 85",
-    "instagram": "https://www.instagram.com/p/Dhj94f3jMEV/",
-    "threads": "https://www.threads.com/@nba.sosick/post/Dhj91oLEWVy"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "52229801063",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-28 14:18",
-   "finished_kst": "2026-12-28 14:18",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 발로우 원핸드 포스터 덩크 73점 (장면 36 / 선수 35 / 상황 0 / 팀 2 / 이야기 0), 점수 매긴 후보 5개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "52236279305",
    "mode": "cards",
@@ -455,6 +435,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/Dhj91oLEWVy"
     }
    ]
+  },
+  {
+   "run_id": "52692818541",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-30 15:13",
+   "finished_kst": "2026-12-30 15:13",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 모란트 앨리웁 덩크 63점 (장면 33 / 선수 28 / 상황 0 / 팀 2 / 이야기 0), 점수 매긴 후보 3개"
+   ],
+   "posted": []
   }
  ]
 }
