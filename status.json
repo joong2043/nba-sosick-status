@@ -1,28 +1,19 @@
 {
- "updated_kst": "2026-12-30 10:03",
+ "updated_kst": "2026-12-30 10:13",
  "latest": {
-  "run_id": "52651136370",
-  "mode": "cards",
+  "run_id": "52652592543",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-30 10:03",
-  "finished_kst": "2026-12-30 10:03",
+  "started_kst": "2026-12-30 10:13",
+  "finished_kst": "2026-12-30 10:13",
   "result": "nothing",
-  "summary": "끝난 경기 없음 (진행 중 9경기)",
-  "notes": [],
+  "summary": "올릴 만한 하이라이트 없음",
+  "notes": [
+   "최고: 부젤리스 림을 흔든 덩크 56점 (장면 30 / 선수 20 / 상황 0 / 팀 6 / 이야기 0), 점수 매긴 후보 6개"
+  ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "52073133042",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-27 16:09",
-   "finished_kst": "2026-12-27 16:09",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "52199346996",
    "mode": "cards",
@@ -451,6 +442,19 @@
    "result": "nothing",
    "summary": "끝난 경기 없음 (진행 중 9경기)",
    "notes": [],
+   "posted": []
+  },
+  {
+   "run_id": "52652592543",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-30 10:13",
+   "finished_kst": "2026-12-30 10:13",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 부젤리스 림을 흔든 덩크 56점 (장면 30 / 선수 20 / 상황 0 / 팀 6 / 이야기 0), 점수 매긴 후보 6개"
+   ],
    "posted": []
   }
  ]
