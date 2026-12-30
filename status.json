@@ -1,39 +1,17 @@
 {
- "updated_kst": "2026-12-30 10:13",
+ "updated_kst": "2026-12-30 11:03",
  "latest": {
-  "run_id": "52652592543",
-  "mode": "highlights",
+  "run_id": "52659558231",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-30 10:13",
-  "finished_kst": "2026-12-30 10:13",
+  "started_kst": "2026-12-30 11:03",
+  "finished_kst": "2026-12-30 11:03",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [
-   "최고: 부젤리스 림을 흔든 덩크 56점 (장면 30 / 선수 20 / 상황 0 / 팀 6 / 이야기 0), 점수 매긴 후보 6개"
-  ],
+  "summary": "끝난 경기 없음 (진행 중 9경기)",
+  "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "52199346996",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-28 10:03",
-   "finished_kst": "2026-12-28 10:06",
-   "result": "posted",
-   "summary": "카드 1장 올림",
-   "notes": [
-    "아직 진행 중 11경기"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "OKC 119 @ HOU 102",
-     "instagram": "https://www.instagram.com/p/DheSH9lmVuJ/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DheSEbnGNIz"
-    }
-   ]
-  },
   {
    "run_id": "52200584839",
    "mode": "highlights",
@@ -455,6 +433,17 @@
    "notes": [
     "최고: 부젤리스 림을 흔든 덩크 56점 (장면 30 / 선수 20 / 상황 0 / 팀 6 / 이야기 0), 점수 매긴 후보 6개"
    ],
+   "posted": []
+  },
+  {
+   "run_id": "52659558231",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-30 11:03",
+   "finished_kst": "2026-12-30 11:03",
+   "result": "nothing",
+   "summary": "끝난 경기 없음 (진행 중 9경기)",
+   "notes": [],
    "posted": []
   }
  ]
