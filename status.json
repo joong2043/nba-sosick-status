@@ -1,52 +1,38 @@
 {
- "updated_kst": "2026-12-30 12:25",
+ "updated_kst": "2026-12-30 13:32",
  "latest": {
-  "run_id": "52669115210",
-  "mode": "highlights",
+  "run_id": "52675800373",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-30 12:20",
-  "finished_kst": "2026-12-30 12:25",
+  "started_kst": "2026-12-30 13:03",
+  "finished_kst": "2026-12-30 13:32",
   "result": "posted",
-  "summary": "하이라이트 1개 올림",
+  "summary": "카드 3장 올림",
   "notes": [
-   "최고: 우브레 23점 차 뒤집기를 완성한 코너 3점 84점 (장면 40 / 선수 25 / 상황 12 / 팀 2 / 이야기 5), 점수 매긴 후보 17개"
+   "아직 진행 중 3경기"
   ],
   "posted": [
    {
-    "kind": "highlight",
-    "title": "우브레 종료 6.7초 남기고 코너 역전 3점 꽂았다!!",
-    "instagram": "https://www.instagram.com/reel/DhjrkouBXtB/",
-    "threads": "https://www.threads.com/@nba.sosick/post/Dhjrcp0RXI8"
+    "kind": "card",
+    "title": "MIA 99 @ DAL 115",
+    "instagram": "https://www.instagram.com/p/Dhjw1taHakQ/",
+    "threads": "https://www.threads.com/@nba.sosick/post/Dhjwz5-lFwI"
+   },
+   {
+    "kind": "card",
+    "title": "SA 123 @ MEM 104",
+    "instagram": "https://www.instagram.com/p/DhjyDt6CcO-/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhjyA1RkXP3"
+   },
+   {
+    "kind": "card",
+    "title": "MIL 104 @ OKC 116",
+    "instagram": "https://www.instagram.com/p/DhjzRy9jPhc/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhjzO1KkZJj"
    }
   ]
  },
  "runs": [
-  {
-   "run_id": "52213930201",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-28 12:03",
-   "finished_kst": "2026-12-28 12:19",
-   "result": "posted",
-   "summary": "카드 2장 올림",
-   "notes": [
-    "아직 진행 중 4경기"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "UTAH 122 @ SAC 117",
-     "instagram": "https://www.instagram.com/p/DhegE-8Gi61/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhegB-eoakM"
-    },
-    {
-     "kind": "card",
-     "title": "ATL 96 @ SA 132",
-     "instagram": "https://www.instagram.com/p/DhehUo_jbzA/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhehRk7oWnC"
-    }
-   ]
-  },
   {
    "run_id": "52215178220",
    "mode": "highlights",
@@ -464,6 +450,38 @@
      "title": "우브레 종료 6.7초 남기고 코너 역전 3점 꽂았다!!",
      "instagram": "https://www.instagram.com/reel/DhjrkouBXtB/",
      "threads": "https://www.threads.com/@nba.sosick/post/Dhjrcp0RXI8"
+    }
+   ]
+  },
+  {
+   "run_id": "52675800373",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-30 13:03",
+   "finished_kst": "2026-12-30 13:32",
+   "result": "posted",
+   "summary": "카드 3장 올림",
+   "notes": [
+    "아직 진행 중 3경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "MIA 99 @ DAL 115",
+     "instagram": "https://www.instagram.com/p/Dhjw1taHakQ/",
+     "threads": "https://www.threads.com/@nba.sosick/post/Dhjwz5-lFwI"
+    },
+    {
+     "kind": "card",
+     "title": "SA 123 @ MEM 104",
+     "instagram": "https://www.instagram.com/p/DhjyDt6CcO-/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhjyA1RkXP3"
+    },
+    {
+     "kind": "card",
+     "title": "MIL 104 @ OKC 116",
+     "instagram": "https://www.instagram.com/p/DhjzRy9jPhc/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhjzO1KkZJj"
     }
    ]
   }
