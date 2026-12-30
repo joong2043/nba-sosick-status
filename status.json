@@ -1,43 +1,26 @@
 {
- "updated_kst": "2026-12-30 14:13",
+ "updated_kst": "2026-12-30 15:05",
  "latest": {
-  "run_id": "52684942929",
-  "mode": "highlights",
+  "run_id": "52691464024",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-30 14:13",
-  "finished_kst": "2026-12-30 14:13",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "started_kst": "2026-12-30 15:03",
+  "finished_kst": "2026-12-30 15:05",
+  "result": "posted",
+  "summary": "카드 1장 올림",
   "notes": [
-   "최고: 르브론 날아올라 꽂은 덩크 69점 (장면 30 / 선수 35 / 상황 0 / 팀 4 / 이야기 0), 점수 매긴 후보 3개"
+   "아직 진행 중 1경기"
   ],
-  "posted": []
+  "posted": [
+   {
+    "kind": "card",
+    "title": "PHI 128 @ SAC 85",
+    "instagram": "https://www.instagram.com/p/Dhj94f3jMEV/",
+    "threads": "https://www.threads.com/@nba.sosick/post/Dhj91oLEWVy"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "52228564260",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-28 14:03",
-   "finished_kst": "2026-12-28 14:17",
-   "result": "posted",
-   "summary": "카드 2장 올림",
-   "notes": [],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "PHI 119 @ LAC 117",
-     "instagram": "https://www.instagram.com/p/Dhetot8j-bJ/",
-     "threads": "https://www.threads.com/@nba.sosick/post/Dhetm6DjmSS"
-    },
-    {
-     "kind": "card",
-     "title": "MEM 98 @ LAL 110",
-     "instagram": "https://www.instagram.com/p/Dheu3VjFI9K/",
-     "threads": "https://www.threads.com/@nba.sosick/post/Dheu0KyjvQM"
-    }
-   ]
-  },
   {
    "run_id": "52229801063",
    "mode": "highlights",
@@ -452,6 +435,26 @@
     "최고: 르브론 날아올라 꽂은 덩크 69점 (장면 30 / 선수 35 / 상황 0 / 팀 4 / 이야기 0), 점수 매긴 후보 3개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "52691464024",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-30 15:03",
+   "finished_kst": "2026-12-30 15:05",
+   "result": "posted",
+   "summary": "카드 1장 올림",
+   "notes": [
+    "아직 진행 중 1경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "PHI 128 @ SAC 85",
+     "instagram": "https://www.instagram.com/p/Dhj94f3jMEV/",
+     "threads": "https://www.threads.com/@nba.sosick/post/Dhj91oLEWVy"
+    }
+   ]
   }
  ]
 }
