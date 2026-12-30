@@ -1,30 +1,17 @@
 {
- "updated_kst": "2026-12-29 17:28",
+ "updated_kst": "2026-12-30 10:03",
  "latest": {
-  "run_id": "52480280292",
-  "mode": "highlights",
+  "run_id": "52651136370",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-29 17:27",
-  "finished_kst": "2026-12-29 17:28",
+  "started_kst": "2026-12-30 10:03",
+  "finished_kst": "2026-12-30 10:03",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [
-   "최고: 라멜로 경기 후 인터뷰 장난 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 1개"
-  ],
+  "summary": "끝난 경기 없음 (진행 중 9경기)",
+  "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "52072348877",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-27 16:01",
-   "finished_kst": "2026-12-27 16:02",
-   "result": "nothing",
-   "summary": "오늘 올릴 카드 다 올림",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "52073133042",
    "mode": "highlights",
@@ -453,6 +440,17 @@
    "notes": [
     "최고: 라멜로 경기 후 인터뷰 장난 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 1개"
    ],
+   "posted": []
+  },
+  {
+   "run_id": "52651136370",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-30 10:03",
+   "finished_kst": "2026-12-30 10:03",
+   "result": "nothing",
+   "summary": "끝난 경기 없음 (진행 중 9경기)",
+   "notes": [],
    "posted": []
   }
  ]
