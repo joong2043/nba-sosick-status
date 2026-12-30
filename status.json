@@ -1,30 +1,24 @@
 {
- "updated_kst": "2026-12-30 15:13",
+ "updated_kst": "2026-12-30 16:51",
  "latest": {
-  "run_id": "52692818541",
-  "mode": "highlights",
+  "run_id": "52706174889",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-30 15:13",
-  "finished_kst": "2026-12-30 15:13",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [
-   "최고: 모란트 앨리웁 덩크 63점 (장면 33 / 선수 28 / 상황 0 / 팀 2 / 이야기 0), 점수 매긴 후보 3개"
-  ],
-  "posted": []
+  "started_kst": "2026-12-30 16:49",
+  "finished_kst": "2026-12-30 16:51",
+  "result": "posted",
+  "summary": "카드 1장 올림",
+  "notes": [],
+  "posted": [
+   {
+    "kind": "card",
+    "title": "HOU 113 @ LAL 131",
+    "instagram": "https://www.instagram.com/p/DhkKECQDf7C/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhkKBK7ln6S"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "52236279305",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-28 15:03",
-   "finished_kst": "2026-12-28 15:03",
-   "result": "nothing",
-   "summary": "오늘 올릴 카드 다 올림",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "52237599104",
    "mode": "highlights",
@@ -448,6 +442,24 @@
     "최고: 모란트 앨리웁 덩크 63점 (장면 33 / 선수 28 / 상황 0 / 팀 2 / 이야기 0), 점수 매긴 후보 3개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "52706174889",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-30 16:49",
+   "finished_kst": "2026-12-30 16:51",
+   "result": "posted",
+   "summary": "카드 1장 올림",
+   "notes": [],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "HOU 113 @ LAL 131",
+     "instagram": "https://www.instagram.com/p/DhkKECQDf7C/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhkKBK7ln6S"
+    }
+   ]
   }
  ]
 }
