@@ -1,45 +1,26 @@
 {
- "updated_kst": "2026-12-30 12:20",
+ "updated_kst": "2026-12-30 12:25",
  "latest": {
-  "run_id": "52667741057",
-  "mode": "cards",
+  "run_id": "52669115210",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-30 12:03",
-  "finished_kst": "2026-12-30 12:20",
+  "started_kst": "2026-12-30 12:20",
+  "finished_kst": "2026-12-30 12:25",
   "result": "posted",
-  "summary": "카드 2장 올림",
+  "summary": "하이라이트 1개 올림",
   "notes": [
-   "아직 진행 중 6경기"
+   "최고: 우브레 23점 차 뒤집기를 완성한 코너 3점 84점 (장면 40 / 선수 25 / 상황 12 / 팀 2 / 이야기 5), 점수 매긴 후보 17개"
   ],
   "posted": [
    {
-    "kind": "card",
-    "title": "CHI 111 @ ATL 112",
-    "instagram": "https://www.instagram.com/p/Dhjpw_6CcDh/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhjpuGyFQ0_"
-   },
-   {
-    "kind": "card",
-    "title": "LAC 118 @ IND 120",
-    "instagram": "https://www.instagram.com/p/Dhjq_CcCUFf/",
-    "threads": "https://www.threads.com/@nba.sosick/post/Dhjq8AsFfJm"
+    "kind": "highlight",
+    "title": "우브레 종료 6.7초 남기고 코너 역전 3점 꽂았다!!",
+    "instagram": "https://www.instagram.com/reel/DhjrkouBXtB/",
+    "threads": "https://www.threads.com/@nba.sosick/post/Dhjrcp0RXI8"
    }
   ]
  },
  "runs": [
-  {
-   "run_id": "52207820506",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-28 11:13",
-   "finished_kst": "2026-12-28 11:14",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 타운스 덩크 71점 (장면 30 / 선수 28 / 상황 5 / 팀 6 / 이야기 2), 점수 매긴 후보 14개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "52213930201",
    "mode": "cards",
@@ -463,6 +444,26 @@
      "title": "LAC 118 @ IND 120",
      "instagram": "https://www.instagram.com/p/Dhjq_CcCUFf/",
      "threads": "https://www.threads.com/@nba.sosick/post/Dhjq8AsFfJm"
+    }
+   ]
+  },
+  {
+   "run_id": "52669115210",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-30 12:20",
+   "finished_kst": "2026-12-30 12:25",
+   "result": "posted",
+   "summary": "하이라이트 1개 올림",
+   "notes": [
+    "최고: 우브레 23점 차 뒤집기를 완성한 코너 3점 84점 (장면 40 / 선수 25 / 상황 12 / 팀 2 / 이야기 5), 점수 매긴 후보 17개"
+   ],
+   "posted": [
+    {
+     "kind": "highlight",
+     "title": "우브레 종료 6.7초 남기고 코너 역전 3점 꽂았다!!",
+     "instagram": "https://www.instagram.com/reel/DhjrkouBXtB/",
+     "threads": "https://www.threads.com/@nba.sosick/post/Dhjrcp0RXI8"
     }
    ]
   }
