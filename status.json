@@ -1,35 +1,17 @@
 {
- "updated_kst": "2026-12-30 16:51",
+ "updated_kst": "2026-12-30 16:53",
  "latest": {
-  "run_id": "52706174889",
-  "mode": "cards",
+  "run_id": "52706782559",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-30 16:49",
-  "finished_kst": "2026-12-30 16:51",
-  "result": "posted",
-  "summary": "카드 1장 올림",
+  "started_kst": "2026-12-30 16:53",
+  "finished_kst": "2026-12-30 16:53",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "HOU 113 @ LAL 131",
-    "instagram": "https://www.instagram.com/p/DhkKECQDf7C/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhkKBK7ln6S"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "52237599104",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-28 15:13",
-   "finished_kst": "2026-12-28 15:13",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "52252219380",
    "mode": "cards",
@@ -460,6 +442,17 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhkKBK7ln6S"
     }
    ]
+  },
+  {
+   "run_id": "52706782559",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-30 16:53",
+   "finished_kst": "2026-12-30 16:53",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [],
+   "posted": []
   }
  ]
 }
