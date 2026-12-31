@@ -1,32 +1,24 @@
 {
- "updated_kst": "2026-12-31 14:21",
+ "updated_kst": "2026-12-31 15:05",
  "latest": {
-  "run_id": "52906879614",
-  "mode": "highlights",
+  "run_id": "52912867239",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-31 14:20",
-  "finished_kst": "2026-12-31 14:21",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [
-   "최고: 포지엠스키 3점슛 72점 (장면 30 / 선수 20 / 상황 12 / 팀 8 / 이야기 2), 점수 매긴 후보 9개"
-  ],
-  "posted": []
+  "started_kst": "2026-12-31 15:03",
+  "finished_kst": "2026-12-31 15:05",
+  "result": "posted",
+  "summary": "카드 1장 올림",
+  "notes": [],
+  "posted": [
+   {
+    "kind": "card",
+    "title": "HOU 105 @ GS 106",
+    "instagram": "https://www.instagram.com/p/DhmirSFjO59/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhmipfpFdiq"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "52454696934",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-29 14:13",
-   "finished_kst": "2026-12-29 14:13",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 경기 하이라이트 모음 영상 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 1개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "52453394709",
    "mode": "cards",
@@ -480,6 +472,24 @@
     "최고: 포지엠스키 3점슛 72점 (장면 30 / 선수 20 / 상황 12 / 팀 8 / 이야기 2), 점수 매긴 후보 9개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "52912867239",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-31 15:03",
+   "finished_kst": "2026-12-31 15:05",
+   "result": "posted",
+   "summary": "카드 1장 올림",
+   "notes": [],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "HOU 105 @ GS 106",
+     "instagram": "https://www.instagram.com/p/DhmirSFjO59/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhmipfpFdiq"
+    }
+   ]
   }
  ]
 }
