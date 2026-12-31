@@ -1,33 +1,32 @@
 {
- "updated_kst": "2026-12-31 13:13",
+ "updated_kst": "2026-12-31 14:20",
  "latest": {
-  "run_id": "52899578925",
-  "mode": "highlights",
+  "run_id": "52905649282",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-31 13:13",
-  "finished_kst": "2026-12-31 13:13",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "started_kst": "2026-12-31 14:03",
+  "finished_kst": "2026-12-31 14:20",
+  "result": "posted",
+  "summary": "카드 2장 올림",
   "notes": [
-   "최고: 마카넨 앤드원 74점 (장면 30 / 선수 28 / 상황 12 / 팀 2 / 이야기 2), 점수 매긴 후보 8개"
+   "아직 진행 중 1경기"
   ],
-  "posted": []
+  "posted": [
+   {
+    "kind": "card",
+    "title": "PHI 117 @ PHX 123",
+    "instagram": "https://www.instagram.com/p/DhmcTnMoJWJ/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhmcQNNkX7A"
+   },
+   {
+    "kind": "card",
+    "title": "NY 115 @ UTAH 111",
+    "instagram": "https://www.instagram.com/p/Dhmdh8HDoom/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhmdeyeEeOf"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "52445689447",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-29 13:03",
-   "finished_kst": "2026-12-29 13:06",
-   "result": "nothing",
-   "summary": "이번엔 올린 것 없음",
-   "notes": [
-    "다음 실행 대기 1개",
-    "아직 진행 중 2경기"
-   ],
-   "posted": []
-  },
   {
    "run_id": "52446984334",
    "mode": "highlights",
@@ -468,6 +467,32 @@
     "최고: 마카넨 앤드원 74점 (장면 30 / 선수 28 / 상황 12 / 팀 2 / 이야기 2), 점수 매긴 후보 8개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "52905649282",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-31 14:03",
+   "finished_kst": "2026-12-31 14:20",
+   "result": "posted",
+   "summary": "카드 2장 올림",
+   "notes": [
+    "아직 진행 중 1경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "PHI 117 @ PHX 123",
+     "instagram": "https://www.instagram.com/p/DhmcTnMoJWJ/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhmcQNNkX7A"
+    },
+    {
+     "kind": "card",
+     "title": "NY 115 @ UTAH 111",
+     "instagram": "https://www.instagram.com/p/Dhmdh8HDoom/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhmdeyeEeOf"
+    }
+   ]
   }
  ]
 }
