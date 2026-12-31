@@ -1,30 +1,17 @@
 {
- "updated_kst": "2026-12-31 10:13",
+ "updated_kst": "2026-12-31 11:03",
  "latest": {
-  "run_id": "52876796066",
-  "mode": "highlights",
+  "run_id": "52883271192",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-31 10:13",
-  "finished_kst": "2026-12-31 10:13",
+  "started_kst": "2026-12-31 11:03",
+  "finished_kst": "2026-12-31 11:03",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [
-   "최고: 제일런 그린 멋진 덩크 62점 (장면 30 / 선수 28 / 상황 2 / 팀 2 / 이야기 0), 점수 매긴 후보 8개"
-  ],
+  "summary": "끝난 경기 없음 (진행 중 6경기)",
+  "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "52421891091",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-29 10:03",
-   "finished_kst": "2026-12-29 10:03",
-   "result": "nothing",
-   "summary": "끝난 경기 없음 (진행 중 4경기)",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "52423282893",
    "mode": "highlights",
@@ -456,6 +443,17 @@
    "notes": [
     "최고: 제일런 그린 멋진 덩크 62점 (장면 30 / 선수 28 / 상황 2 / 팀 2 / 이야기 0), 점수 매긴 후보 8개"
    ],
+   "posted": []
+  },
+  {
+   "run_id": "52883271192",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-31 11:03",
+   "finished_kst": "2026-12-31 11:03",
+   "result": "nothing",
+   "summary": "끝난 경기 없음 (진행 중 6경기)",
+   "notes": [],
    "posted": []
   }
  ]
