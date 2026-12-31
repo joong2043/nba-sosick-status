@@ -1,38 +1,17 @@
 {
- "updated_kst": "2026-12-31 15:05",
+ "updated_kst": "2026-12-31 16:53",
  "latest": {
-  "run_id": "52912867239",
+  "run_id": "52926834282",
   "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-31 15:03",
-  "finished_kst": "2026-12-31 15:05",
-  "result": "posted",
-  "summary": "카드 1장 올림",
+  "started_kst": "2026-12-31 16:53",
+  "finished_kst": "2026-12-31 16:53",
+  "result": "nothing",
+  "summary": "오늘 올릴 카드 다 올림",
   "notes": [],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "HOU 105 @ GS 106",
-    "instagram": "https://www.instagram.com/p/DhmirSFjO59/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhmipfpFdiq"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "52453394709",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-29 14:45",
-   "finished_kst": "2026-12-29 14:48",
-   "result": "nothing",
-   "summary": "이번엔 올린 것 없음",
-   "notes": [
-    "다음 실행 대기 2개",
-    "아직 진행 중 1경기"
-   ],
-   "posted": []
-  },
   {
    "run_id": "52461172336",
    "mode": "cards",
@@ -490,6 +469,17 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhmipfpFdiq"
     }
    ]
+  },
+  {
+   "run_id": "52926834282",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-31 16:53",
+   "finished_kst": "2026-12-31 16:53",
+   "result": "nothing",
+   "summary": "오늘 올릴 카드 다 올림",
+   "notes": [],
+   "posted": []
   }
  ]
 }
