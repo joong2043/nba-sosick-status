@@ -1,45 +1,19 @@
 {
- "updated_kst": "2026-12-31 14:20",
+ "updated_kst": "2026-12-31 14:21",
  "latest": {
-  "run_id": "52905649282",
-  "mode": "cards",
+  "run_id": "52906879614",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-31 14:03",
-  "finished_kst": "2026-12-31 14:20",
-  "result": "posted",
-  "summary": "카드 2장 올림",
+  "started_kst": "2026-12-31 14:20",
+  "finished_kst": "2026-12-31 14:21",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "아직 진행 중 1경기"
+   "최고: 포지엠스키 3점슛 72점 (장면 30 / 선수 20 / 상황 12 / 팀 8 / 이야기 2), 점수 매긴 후보 9개"
   ],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "PHI 117 @ PHX 123",
-    "instagram": "https://www.instagram.com/p/DhmcTnMoJWJ/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhmcQNNkX7A"
-   },
-   {
-    "kind": "card",
-    "title": "NY 115 @ UTAH 111",
-    "instagram": "https://www.instagram.com/p/Dhmdh8HDoom/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhmdeyeEeOf"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "52446984334",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-29 13:13",
-   "finished_kst": "2026-12-29 13:14",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 브리지스 한 손 앨리웁 포스터 덩크 60점 (장면 36 / 선수 20 / 상황 0 / 팀 2 / 이야기 2), 점수 매긴 후보 7개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "52454696934",
    "mode": "highlights",
@@ -493,6 +467,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhmdeyeEeOf"
     }
    ]
+  },
+  {
+   "run_id": "52906879614",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-31 14:20",
+   "finished_kst": "2026-12-31 14:21",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 포지엠스키 3점슛 72점 (장면 30 / 선수 20 / 상황 12 / 팀 8 / 이야기 2), 점수 매긴 후보 9개"
+   ],
+   "posted": []
   }
  ]
 }
