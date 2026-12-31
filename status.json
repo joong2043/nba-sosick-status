@@ -1,30 +1,19 @@
 {
- "updated_kst": "2026-12-31 12:03",
+ "updated_kst": "2026-12-31 12:13",
  "latest": {
-  "run_id": "52890872191",
-  "mode": "cards",
+  "run_id": "52892148493",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-31 12:03",
-  "finished_kst": "2026-12-31 12:03",
+  "started_kst": "2026-12-31 12:13",
+  "finished_kst": "2026-12-31 12:13",
   "result": "nothing",
-  "summary": "끝난 경기 없음 (진행 중 5경기)",
-  "notes": [],
+  "summary": "올릴 만한 하이라이트 없음",
+  "notes": [
+   "최고: 브라운 덩크 64점 (장면 30 / 선수 28 / 상황 2 / 팀 4 / 이야기 0), 점수 매긴 후보 14개"
+  ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "52431312687",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-29 11:13",
-   "finished_kst": "2026-12-29 11:13",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 머레이보일스 3쿼터 평범한 덩크 44점 (장면 30 / 선수 12 / 상황 0 / 팀 2 / 이야기 0), 점수 매긴 후보 1개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "52437873001",
    "mode": "cards",
@@ -456,6 +445,19 @@
    "result": "nothing",
    "summary": "끝난 경기 없음 (진행 중 5경기)",
    "notes": [],
+   "posted": []
+  },
+  {
+   "run_id": "52892148493",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-31 12:13",
+   "finished_kst": "2026-12-31 12:13",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 브라운 덩크 64점 (장면 30 / 선수 28 / 상황 2 / 팀 4 / 이야기 0), 점수 매긴 후보 14개"
+   ],
    "posted": []
   }
  ]
