@@ -1,30 +1,26 @@
 {
- "updated_kst": "2026-12-31 12:13",
+ "updated_kst": "2026-12-31 13:05",
  "latest": {
-  "run_id": "52892148493",
-  "mode": "highlights",
+  "run_id": "52898302128",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-31 12:13",
-  "finished_kst": "2026-12-31 12:13",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "started_kst": "2026-12-31 13:03",
+  "finished_kst": "2026-12-31 13:05",
+  "result": "posted",
+  "summary": "카드 1장 올림",
   "notes": [
-   "최고: 브라운 덩크 64점 (장면 30 / 선수 28 / 상황 2 / 팀 4 / 이야기 0), 점수 매긴 후보 14개"
+   "아직 진행 중 3경기"
   ],
-  "posted": []
+  "posted": [
+   {
+    "kind": "card",
+    "title": "BOS 115 @ CHI 100",
+    "instagram": "https://www.instagram.com/p/DhmVABVDVAu/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhmU-JQjfxH"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "52437873001",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-29 12:03",
-   "finished_kst": "2026-12-29 12:03",
-   "result": "nothing",
-   "summary": "끝난 경기 없음 (진행 중 3경기)",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "52439198215",
    "mode": "highlights",
@@ -459,6 +455,26 @@
     "최고: 브라운 덩크 64점 (장면 30 / 선수 28 / 상황 2 / 팀 4 / 이야기 0), 점수 매긴 후보 14개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "52898302128",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2026-12-31 13:03",
+   "finished_kst": "2026-12-31 13:05",
+   "result": "posted",
+   "summary": "카드 1장 올림",
+   "notes": [
+    "아직 진행 중 3경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "BOS 115 @ CHI 100",
+     "instagram": "https://www.instagram.com/p/DhmVABVDVAu/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhmU-JQjfxH"
+    }
+   ]
   }
  ]
 }
