@@ -1,28 +1,19 @@
 {
- "updated_kst": "2026-12-31 11:03",
+ "updated_kst": "2026-12-31 11:14",
  "latest": {
-  "run_id": "52883271192",
-  "mode": "cards",
+  "run_id": "52884556947",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2026-12-31 11:03",
-  "finished_kst": "2026-12-31 11:03",
+  "started_kst": "2026-12-31 11:13",
+  "finished_kst": "2026-12-31 11:14",
   "result": "nothing",
-  "summary": "끝난 경기 없음 (진행 중 6경기)",
-  "notes": [],
+  "summary": "올릴 만한 하이라이트 없음",
+  "notes": [
+   "최고: 프리차드 평범한 3점 56점 (장면 30 / 선수 20 / 상황 0 / 팀 6 / 이야기 0), 점수 매긴 후보 6개"
+  ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "52423282893",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-29 10:13",
-   "finished_kst": "2026-12-29 10:13",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "52429988832",
    "mode": "cards",
@@ -454,6 +445,19 @@
    "result": "nothing",
    "summary": "끝난 경기 없음 (진행 중 6경기)",
    "notes": [],
+   "posted": []
+  },
+  {
+   "run_id": "52884556947",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2026-12-31 11:13",
+   "finished_kst": "2026-12-31 11:14",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 프리차드 평범한 3점 56점 (장면 30 / 선수 20 / 상황 0 / 팀 6 / 이야기 0), 점수 매긴 후보 6개"
+   ],
    "posted": []
   }
  ]
