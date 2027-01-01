@@ -1,39 +1,17 @@
 {
- "updated_kst": "2027-01-01 13:28",
+ "updated_kst": "2027-01-01 14:03",
  "latest": {
-  "run_id": "53086907699",
-  "mode": "highlights",
+  "run_id": "53091975379",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2027-01-01 13:20",
-  "finished_kst": "2027-01-01 13:28",
+  "started_kst": "2027-01-01 14:03",
+  "finished_kst": "2027-01-01 14:03",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [
-   "최고: 돈치치 3점슛 87점 (장면 30 / 선수 35 / 상황 9 / 팀 8 / 이야기 5), 점수 매긴 후보 6개"
-  ],
+  "summary": "오늘 올릴 카드 다 올림",
+  "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "52669115210",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-30 12:20",
-   "finished_kst": "2026-12-30 12:25",
-   "result": "posted",
-   "summary": "하이라이트 1개 올림",
-   "notes": [
-    "최고: 우브레 23점 차 뒤집기를 완성한 코너 3점 84점 (장면 40 / 선수 25 / 상황 12 / 팀 2 / 이야기 5), 점수 매긴 후보 17개"
-   ],
-   "posted": [
-    {
-     "kind": "highlight",
-     "title": "우브레 종료 6.7초 남기고 코너 역전 3점 꽂았다!!",
-     "instagram": "https://www.instagram.com/reel/DhjrkouBXtB/",
-     "threads": "https://www.threads.com/@nba.sosick/post/Dhjrcp0RXI8"
-    }
-   ]
-  },
   {
    "run_id": "52675800373",
    "mode": "cards",
@@ -485,6 +463,17 @@
    "notes": [
     "최고: 돈치치 3점슛 87점 (장면 30 / 선수 35 / 상황 9 / 팀 8 / 이야기 5), 점수 매긴 후보 6개"
    ],
+   "posted": []
+  },
+  {
+   "run_id": "53091975379",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2027-01-01 14:03",
+   "finished_kst": "2027-01-01 14:03",
+   "result": "nothing",
+   "summary": "오늘 올릴 카드 다 올림",
+   "notes": [],
    "posted": []
   }
  ]
