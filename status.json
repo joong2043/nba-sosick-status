@@ -1,49 +1,19 @@
 {
- "updated_kst": "2027-01-01 14:03",
+ "updated_kst": "2027-01-01 14:13",
  "latest": {
-  "run_id": "53091975379",
-  "mode": "cards",
+  "run_id": "53092992760",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2027-01-01 14:03",
-  "finished_kst": "2027-01-01 14:03",
+  "started_kst": "2027-01-01 14:13",
+  "finished_kst": "2027-01-01 14:13",
   "result": "nothing",
-  "summary": "오늘 올릴 카드 다 올림",
-  "notes": [],
+  "summary": "올릴 만한 하이라이트 없음",
+  "notes": [
+   "최고: 이고다로 앨리웁 득점 44점 (장면 30 / 선수 12 / 상황 0 / 팀 2 / 이야기 0), 점수 매긴 후보 3개"
+  ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "52675800373",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-30 13:03",
-   "finished_kst": "2026-12-30 13:32",
-   "result": "posted",
-   "summary": "카드 3장 올림",
-   "notes": [
-    "아직 진행 중 3경기"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "MIA 99 @ DAL 115",
-     "instagram": "https://www.instagram.com/p/Dhjw1taHakQ/",
-     "threads": "https://www.threads.com/@nba.sosick/post/Dhjwz5-lFwI"
-    },
-    {
-     "kind": "card",
-     "title": "SA 123 @ MEM 104",
-     "instagram": "https://www.instagram.com/p/DhjyDt6CcO-/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhjyA1RkXP3"
-    },
-    {
-     "kind": "card",
-     "title": "MIL 104 @ OKC 116",
-     "instagram": "https://www.instagram.com/p/DhjzRy9jPhc/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhjzO1KkZJj"
-    }
-   ]
-  },
   {
    "run_id": "52677133615",
    "mode": "highlights",
@@ -474,6 +444,19 @@
    "result": "nothing",
    "summary": "오늘 올릴 카드 다 올림",
    "notes": [],
+   "posted": []
+  },
+  {
+   "run_id": "53092992760",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2027-01-01 14:13",
+   "finished_kst": "2027-01-01 14:13",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 이고다로 앨리웁 득점 44점 (장면 30 / 선수 12 / 상황 0 / 팀 2 / 이야기 0), 점수 매긴 후보 3개"
+   ],
    "posted": []
   }
  ]
