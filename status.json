@@ -1,37 +1,17 @@
 {
- "updated_kst": "2027-01-01 17:04",
+ "updated_kst": "2027-01-01 17:12",
  "latest": {
-  "run_id": "53110591779",
-  "mode": "cards",
+  "run_id": "53111499341",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2027-01-01 17:04",
-  "finished_kst": "2027-01-01 17:04",
+  "started_kst": "2027-01-01 17:12",
+  "finished_kst": "2027-01-01 17:12",
   "result": "nothing",
-  "summary": "오늘 올릴 카드 다 올림",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "52691464024",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-30 15:03",
-   "finished_kst": "2026-12-30 15:05",
-   "result": "posted",
-   "summary": "카드 1장 올림",
-   "notes": [
-    "아직 진행 중 1경기"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "PHI 128 @ SAC 85",
-     "instagram": "https://www.instagram.com/p/Dhj94f3jMEV/",
-     "threads": "https://www.threads.com/@nba.sosick/post/Dhj91oLEWVy"
-    }
-   ]
-  },
   {
    "run_id": "52692818541",
    "mode": "highlights",
@@ -448,6 +428,17 @@
    "finished_kst": "2027-01-01 17:04",
    "result": "nothing",
    "summary": "오늘 올릴 카드 다 올림",
+   "notes": [],
+   "posted": []
+  },
+  {
+   "run_id": "53111499341",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2027-01-01 17:12",
+   "finished_kst": "2027-01-01 17:12",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
    "notes": [],
    "posted": []
   }
