@@ -1,30 +1,38 @@
 {
- "updated_kst": "2026-12-31 16:56",
+ "updated_kst": "2027-01-01 10:31",
  "latest": {
-  "run_id": "52927193443",
-  "mode": "highlights",
+  "run_id": "53066359226",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2026-12-31 16:56",
-  "finished_kst": "2026-12-31 16:56",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [],
-  "posted": []
+  "started_kst": "2027-01-01 10:03",
+  "finished_kst": "2027-01-01 10:31",
+  "result": "posted",
+  "summary": "카드 3장 올림",
+  "notes": [
+   "아직 진행 중 3경기"
+  ],
+  "posted": [
+   {
+    "kind": "card",
+    "title": "SA 115 @ CHA 93",
+    "instagram": "https://www.instagram.com/p/DholtWwGn0J/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DholqOBlKR2"
+   },
+   {
+    "kind": "card",
+    "title": "LAC 123 @ CLE 135",
+    "instagram": "https://www.instagram.com/p/Dhom8Y4DXwT/",
+    "threads": "https://www.threads.com/@nba.sosick/post/Dhom5u-lApw"
+   },
+   {
+    "kind": "card",
+    "title": "DEN 123 @ MIN 114",
+    "instagram": "https://www.instagram.com/p/DhooK5tjb_p/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhooIeRlG2d"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "52462522371",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-29 15:13",
-   "finished_kst": "2026-12-29 15:13",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 요키치 장거리 3점슛 74점 (장면 30 / 선수 35 / 상황 0 / 팀 4 / 이야기 5), 점수 매긴 후보 7개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "52477986467",
    "mode": "cards",
@@ -478,6 +486,38 @@
    "summary": "올릴 만한 하이라이트 없음",
    "notes": [],
    "posted": []
+  },
+  {
+   "run_id": "53066359226",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2027-01-01 10:03",
+   "finished_kst": "2027-01-01 10:31",
+   "result": "posted",
+   "summary": "카드 3장 올림",
+   "notes": [
+    "아직 진행 중 3경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "SA 115 @ CHA 93",
+     "instagram": "https://www.instagram.com/p/DholtWwGn0J/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DholqOBlKR2"
+    },
+    {
+     "kind": "card",
+     "title": "LAC 123 @ CLE 135",
+     "instagram": "https://www.instagram.com/p/Dhom8Y4DXwT/",
+     "threads": "https://www.threads.com/@nba.sosick/post/Dhom5u-lApw"
+    },
+    {
+     "kind": "card",
+     "title": "DEN 123 @ MIN 114",
+     "instagram": "https://www.instagram.com/p/DhooK5tjb_p/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhooIeRlG2d"
+    }
+   ]
   }
  ]
 }
