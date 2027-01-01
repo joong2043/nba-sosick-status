@@ -1,58 +1,19 @@
 {
- "updated_kst": "2027-01-01 13:20",
+ "updated_kst": "2027-01-01 13:28",
  "latest": {
-  "run_id": "53085871810",
-  "mode": "cards",
+  "run_id": "53086907699",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2027-01-01 13:03",
-  "finished_kst": "2027-01-01 13:20",
-  "result": "posted",
-  "summary": "카드 2장 올림",
+  "started_kst": "2027-01-01 13:20",
+  "finished_kst": "2027-01-01 13:28",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "아직 진행 중 1경기"
+   "최고: 돈치치 3점슛 87점 (장면 30 / 선수 35 / 상황 9 / 팀 8 / 이야기 5), 점수 매긴 후보 6개"
   ],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "LAL 116 @ NO 111",
-    "instagram": "https://www.instagram.com/p/Dho6OHxiSpm/",
-    "threads": "https://www.threads.com/@nba.sosick/post/Dho6LB7jR4M"
-   },
-   {
-    "kind": "card",
-    "title": "MIA 109 @ OKC 114",
-    "instagram": "https://www.instagram.com/p/Dho7dlvCaGK/",
-    "threads": "https://www.threads.com/@nba.sosick/post/Dho7alMjZ_R"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "52667741057",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-30 12:03",
-   "finished_kst": "2026-12-30 12:20",
-   "result": "posted",
-   "summary": "카드 2장 올림",
-   "notes": [
-    "아직 진행 중 6경기"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "CHI 111 @ ATL 112",
-     "instagram": "https://www.instagram.com/p/Dhjpw_6CcDh/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhjpuGyFQ0_"
-    },
-    {
-     "kind": "card",
-     "title": "LAC 118 @ IND 120",
-     "instagram": "https://www.instagram.com/p/Dhjq_CcCUFf/",
-     "threads": "https://www.threads.com/@nba.sosick/post/Dhjq8AsFfJm"
-    }
-   ]
-  },
   {
    "run_id": "52669115210",
    "mode": "highlights",
@@ -512,6 +473,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/Dho7alMjZ_R"
     }
    ]
+  },
+  {
+   "run_id": "53086907699",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2027-01-01 13:20",
+   "finished_kst": "2027-01-01 13:28",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 돈치치 3점슛 87점 (장면 30 / 선수 35 / 상황 9 / 팀 8 / 이야기 5), 점수 매긴 후보 6개"
+   ],
+   "posted": []
   }
  ]
 }
