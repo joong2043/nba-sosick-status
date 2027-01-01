@@ -1,30 +1,19 @@
 {
- "updated_kst": "2027-01-01 11:03",
+ "updated_kst": "2027-01-01 11:13",
  "latest": {
-  "run_id": "53073134069",
-  "mode": "cards",
+  "run_id": "53074253738",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2027-01-01 11:03",
-  "finished_kst": "2027-01-01 11:03",
+  "started_kst": "2027-01-01 11:13",
+  "finished_kst": "2027-01-01 11:13",
   "result": "nothing",
-  "summary": "오늘 올릴 카드 다 올림",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "아직 진행 중 3경기"
+   "최고: 아데바요 앨리웁 덩크 64점 (장면 30 / 선수 28 / 상황 2 / 팀 4 / 이야기 0), 점수 매긴 후보 3개"
   ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "52651136370",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-30 10:03",
-   "finished_kst": "2026-12-30 10:03",
-   "result": "nothing",
-   "summary": "끝난 경기 없음 (진행 중 9경기)",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "52652592543",
    "mode": "highlights",
@@ -480,6 +469,19 @@
    "summary": "오늘 올릴 카드 다 올림",
    "notes": [
     "아직 진행 중 3경기"
+   ],
+   "posted": []
+  },
+  {
+   "run_id": "53074253738",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2027-01-01 11:13",
+   "finished_kst": "2027-01-01 11:13",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 아데바요 앨리웁 덩크 64점 (장면 30 / 선수 28 / 상황 2 / 팀 4 / 이야기 0), 점수 매긴 후보 3개"
    ],
    "posted": []
   }
