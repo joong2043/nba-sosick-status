@@ -1,32 +1,19 @@
 {
- "updated_kst": "2027-01-01 10:32",
+ "updated_kst": "2027-01-01 11:03",
  "latest": {
-  "run_id": "53067493908",
-  "mode": "highlights",
+  "run_id": "53073134069",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2027-01-01 10:32",
-  "finished_kst": "2027-01-01 10:32",
+  "started_kst": "2027-01-01 11:03",
+  "finished_kst": "2027-01-01 11:03",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "summary": "오늘 올릴 카드 다 올림",
   "notes": [
-   "최고: 피어스 높이 뛰어올라 꽂은 덩크 52점 (장면 30 / 선수 20 / 상황 0 / 팀 2 / 이야기 0), 점수 매긴 후보 1개"
+   "아직 진행 중 3경기"
   ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "52480280292",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-29 17:27",
-   "finished_kst": "2026-12-29 17:28",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 라멜로 경기 후 인터뷰 장난 0점 (장면 0 / 선수 0 / 상황 0 / 팀 0 / 이야기 0), 점수 매긴 후보 1개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "52651136370",
    "mode": "cards",
@@ -480,6 +467,19 @@
    "summary": "올릴 만한 하이라이트 없음",
    "notes": [
     "최고: 피어스 높이 뛰어올라 꽂은 덩크 52점 (장면 30 / 선수 20 / 상황 0 / 팀 2 / 이야기 0), 점수 매긴 후보 1개"
+   ],
+   "posted": []
+  },
+  {
+   "run_id": "53073134069",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2027-01-01 11:03",
+   "finished_kst": "2027-01-01 11:03",
+   "result": "nothing",
+   "summary": "오늘 올릴 카드 다 올림",
+   "notes": [
+    "아직 진행 중 3경기"
    ],
    "posted": []
   }
