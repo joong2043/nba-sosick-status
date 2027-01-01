@@ -1,68 +1,19 @@
 {
- "updated_kst": "2027-01-01 10:31",
+ "updated_kst": "2027-01-01 10:32",
  "latest": {
-  "run_id": "53066359226",
-  "mode": "cards",
+  "run_id": "53067493908",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2027-01-01 10:03",
-  "finished_kst": "2027-01-01 10:31",
-  "result": "posted",
-  "summary": "카드 3장 올림",
+  "started_kst": "2027-01-01 10:32",
+  "finished_kst": "2027-01-01 10:32",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "아직 진행 중 3경기"
+   "최고: 피어스 높이 뛰어올라 꽂은 덩크 52점 (장면 30 / 선수 20 / 상황 0 / 팀 2 / 이야기 0), 점수 매긴 후보 1개"
   ],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "SA 115 @ CHA 93",
-    "instagram": "https://www.instagram.com/p/DholtWwGn0J/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DholqOBlKR2"
-   },
-   {
-    "kind": "card",
-    "title": "LAC 123 @ CLE 135",
-    "instagram": "https://www.instagram.com/p/Dhom8Y4DXwT/",
-    "threads": "https://www.threads.com/@nba.sosick/post/Dhom5u-lApw"
-   },
-   {
-    "kind": "card",
-    "title": "DEN 123 @ MIN 114",
-    "instagram": "https://www.instagram.com/p/DhooK5tjb_p/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhooIeRlG2d"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "52477986467",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-29 17:03",
-   "finished_kst": "2026-12-29 17:27",
-   "result": "posted",
-   "summary": "카드 3장 올림",
-   "notes": [],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "CLE 120 @ BOS 134",
-     "instagram": "https://www.instagram.com/p/Dhhm24ijg1G/",
-     "threads": "https://www.threads.com/@nba.sosick/post/Dhhm02IEZTI"
-    },
-    {
-     "kind": "card",
-     "title": "GS 107 @ PHX 110",
-     "instagram": "https://www.instagram.com/p/DhhoHSlDnkm/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhhoECHkV6r"
-    },
-    {
-     "kind": "card",
-     "title": "MIN 113 @ DEN 101",
-     "instagram": "https://www.instagram.com/p/DhhpWuHDlsO/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhhpTtxkRi3"
-    }
-   ]
-  },
   {
    "run_id": "52480280292",
    "mode": "highlights",
@@ -518,6 +469,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhooIeRlG2d"
     }
    ]
+  },
+  {
+   "run_id": "53067493908",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2027-01-01 10:32",
+   "finished_kst": "2027-01-01 10:32",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 피어스 높이 뛰어올라 꽂은 덩크 52점 (장면 30 / 선수 20 / 상황 0 / 팀 2 / 이야기 0), 점수 매긴 후보 1개"
+   ],
+   "posted": []
   }
  ]
 }
