@@ -1,32 +1,17 @@
 {
- "updated_kst": "2027-01-01 14:13",
+ "updated_kst": "2027-01-01 15:03",
  "latest": {
-  "run_id": "53092992760",
-  "mode": "highlights",
+  "run_id": "53098039073",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2027-01-01 14:13",
-  "finished_kst": "2027-01-01 14:13",
+  "started_kst": "2027-01-01 15:03",
+  "finished_kst": "2027-01-01 15:03",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [
-   "최고: 이고다로 앨리웁 득점 44점 (장면 30 / 선수 12 / 상황 0 / 팀 2 / 이야기 0), 점수 매긴 후보 3개"
-  ],
+  "summary": "오늘 올릴 카드 다 올림",
+  "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "52677133615",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-30 13:32",
-   "finished_kst": "2026-12-30 13:33",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 플래그 수비를 이겨낸 앤드원 67점 (장면 30 / 선수 28 / 상황 0 / 팀 4 / 이야기 5), 점수 매긴 후보 10개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "52683617774",
    "mode": "cards",
@@ -457,6 +442,17 @@
    "notes": [
     "최고: 이고다로 앨리웁 득점 44점 (장면 30 / 선수 12 / 상황 0 / 팀 2 / 이야기 0), 점수 매긴 후보 3개"
    ],
+   "posted": []
+  },
+  {
+   "run_id": "53098039073",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2027-01-01 15:03",
+   "finished_kst": "2027-01-01 15:03",
+   "result": "nothing",
+   "summary": "오늘 올릴 카드 다 올림",
+   "notes": [],
    "posted": []
   }
  ]
