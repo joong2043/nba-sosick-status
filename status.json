@@ -1,32 +1,32 @@
 {
- "updated_kst": "2027-01-01 12:13",
+ "updated_kst": "2027-01-01 13:20",
  "latest": {
-  "run_id": "53080672784",
-  "mode": "highlights",
+  "run_id": "53085871810",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2027-01-01 12:13",
-  "finished_kst": "2027-01-01 12:13",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "started_kst": "2027-01-01 13:03",
+  "finished_kst": "2027-01-01 13:20",
+  "result": "posted",
+  "summary": "카드 2장 올림",
   "notes": [
-   "최고: 콘웰 4쿼터 장거리 3점 58점 (장면 30 / 선수 12 / 상황 12 / 팀 4 / 이야기 0), 점수 매긴 후보 2개"
+   "아직 진행 중 1경기"
   ],
-  "posted": []
+  "posted": [
+   {
+    "kind": "card",
+    "title": "LAL 116 @ NO 111",
+    "instagram": "https://www.instagram.com/p/Dho6OHxiSpm/",
+    "threads": "https://www.threads.com/@nba.sosick/post/Dho6LB7jR4M"
+   },
+   {
+    "kind": "card",
+    "title": "MIA 109 @ OKC 114",
+    "instagram": "https://www.instagram.com/p/Dho7dlvCaGK/",
+    "threads": "https://www.threads.com/@nba.sosick/post/Dho7alMjZ_R"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "52660943828",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-30 11:13",
-   "finished_kst": "2026-12-30 11:13",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 부젤리스 덩크 68점 (장면 30 / 선수 20 / 상황 12 / 팀 6 / 이야기 0), 점수 매긴 후보 4개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "52667741057",
    "mode": "cards",
@@ -486,6 +486,32 @@
     "최고: 콘웰 4쿼터 장거리 3점 58점 (장면 30 / 선수 12 / 상황 12 / 팀 4 / 이야기 0), 점수 매긴 후보 2개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "53085871810",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2027-01-01 13:03",
+   "finished_kst": "2027-01-01 13:20",
+   "result": "posted",
+   "summary": "카드 2장 올림",
+   "notes": [
+    "아직 진행 중 1경기"
+   ],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "LAL 116 @ NO 111",
+     "instagram": "https://www.instagram.com/p/Dho6OHxiSpm/",
+     "threads": "https://www.threads.com/@nba.sosick/post/Dho6LB7jR4M"
+    },
+    {
+     "kind": "card",
+     "title": "MIA 109 @ OKC 114",
+     "instagram": "https://www.instagram.com/p/Dho7dlvCaGK/",
+     "threads": "https://www.threads.com/@nba.sosick/post/Dho7alMjZ_R"
+    }
+   ]
   }
  ]
 }
