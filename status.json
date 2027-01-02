@@ -1,44 +1,19 @@
 {
- "updated_kst": "2027-01-02 10:05",
+ "updated_kst": "2027-01-02 10:14",
  "latest": {
-  "run_id": "53226808736",
-  "mode": "cards",
+  "run_id": "53227906380",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2027-01-02 10:03",
-  "finished_kst": "2027-01-02 10:05",
-  "result": "posted",
-  "summary": "카드 1장 올림",
+  "started_kst": "2027-01-02 10:13",
+  "finished_kst": "2027-01-02 10:14",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "아직 진행 중 5경기"
+   "최고: 톰슨 앨리웁 덩크 52점 (장면 30 / 선수 20 / 상황 0 / 팀 2 / 이야기 0), 점수 매긴 후보 4개"
   ],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "SA 120 @ WSH 101",
-    "instagram": "https://www.instagram.com/p/DhrJ-O6F49k/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhrJ6--jbBT"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "52706174889",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-30 16:49",
-   "finished_kst": "2026-12-30 16:51",
-   "result": "posted",
-   "summary": "카드 1장 올림",
-   "notes": [],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "HOU 113 @ LAL 131",
-     "instagram": "https://www.instagram.com/p/DhkKECQDf7C/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhkKBK7ln6S"
-    }
-   ]
-  },
   {
    "run_id": "52706782559",
    "mode": "highlights",
@@ -457,6 +432,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhrJ6--jbBT"
     }
    ]
+  },
+  {
+   "run_id": "53227906380",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2027-01-02 10:13",
+   "finished_kst": "2027-01-02 10:14",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 톰슨 앨리웁 덩크 52점 (장면 30 / 선수 20 / 상황 0 / 팀 2 / 이야기 0), 점수 매긴 후보 4개"
+   ],
+   "posted": []
   }
  ]
 }
