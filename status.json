@@ -1,50 +1,17 @@
 {
- "updated_kst": "2027-01-02 15:05",
+ "updated_kst": "2027-01-02 15:13",
  "latest": {
-  "run_id": "53257647412",
-  "mode": "cards",
+  "run_id": "53258659543",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2027-01-02 15:03",
-  "finished_kst": "2027-01-02 15:05",
-  "result": "posted",
-  "summary": "카드 1장 올림",
+  "started_kst": "2027-01-02 15:13",
+  "finished_kst": "2027-01-02 15:13",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "BOS 121 @ UTAH 107",
-    "instagram": "https://www.instagram.com/p/DhrsUyxDQ6l/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhrsR9VFppL"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "52905649282",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-31 14:03",
-   "finished_kst": "2026-12-31 14:20",
-   "result": "posted",
-   "summary": "카드 2장 올림",
-   "notes": [
-    "아직 진행 중 1경기"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "PHI 117 @ PHX 123",
-     "instagram": "https://www.instagram.com/p/DhmcTnMoJWJ/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhmcQNNkX7A"
-    },
-    {
-     "kind": "card",
-     "title": "NY 115 @ UTAH 111",
-     "instagram": "https://www.instagram.com/p/Dhmdh8HDoom/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhmdeyeEeOf"
-    }
-   ]
-  },
   {
    "run_id": "52906879614",
    "mode": "highlights",
@@ -476,6 +443,17 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhrsR9VFppL"
     }
    ]
+  },
+  {
+   "run_id": "53258659543",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2027-01-02 15:13",
+   "finished_kst": "2027-01-02 15:13",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [],
+   "posted": []
   }
  ]
 }
