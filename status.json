@@ -1,30 +1,26 @@
 {
- "updated_kst": "2027-01-02 12:03",
+ "updated_kst": "2027-01-02 12:22",
  "latest": {
-  "run_id": "53239463701",
-  "mode": "cards",
+  "run_id": "53240507316",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2027-01-02 12:03",
-  "finished_kst": "2027-01-02 12:03",
-  "result": "nothing",
-  "summary": "오늘 올릴 카드 다 올림",
+  "started_kst": "2027-01-02 12:13",
+  "finished_kst": "2027-01-02 12:22",
+  "result": "posted",
+  "summary": "하이라이트 1개 올림",
   "notes": [
-   "아직 진행 중 3경기"
+   "최고: 엠비드 덩크 83점 (장면 30 / 선수 35 / 상황 12 / 팀 4 / 이야기 2), 점수 매긴 후보 10개"
   ],
-  "posted": []
+  "posted": [
+   {
+    "kind": "highlight",
+    "title": "필라델피아 100 @ 밀워키 98 (3:32 - 4th)",
+    "instagram": "https://www.instagram.com/reel/DhrZmuDhpun/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhrZd4Xp6bF"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "52883271192",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-31 11:03",
-   "finished_kst": "2026-12-31 11:03",
-   "result": "nothing",
-   "summary": "끝난 경기 없음 (진행 중 6경기)",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "52884556947",
    "mode": "highlights",
@@ -449,6 +445,26 @@
     "아직 진행 중 3경기"
    ],
    "posted": []
+  },
+  {
+   "run_id": "53240507316",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2027-01-02 12:13",
+   "finished_kst": "2027-01-02 12:22",
+   "result": "posted",
+   "summary": "하이라이트 1개 올림",
+   "notes": [
+    "최고: 엠비드 덩크 83점 (장면 30 / 선수 35 / 상황 12 / 팀 4 / 이야기 2), 점수 매긴 후보 10개"
+   ],
+   "posted": [
+    {
+     "kind": "highlight",
+     "title": "필라델피아 100 @ 밀워키 98 (3:32 - 4th)",
+     "instagram": "https://www.instagram.com/reel/DhrZmuDhpun/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhrZd4Xp6bF"
+    }
+   ]
   }
  ]
 }
