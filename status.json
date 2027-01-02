@@ -1,32 +1,19 @@
 {
- "updated_kst": "2027-01-02 11:13",
+ "updated_kst": "2027-01-02 12:03",
  "latest": {
-  "run_id": "53234277897",
-  "mode": "highlights",
+  "run_id": "53239463701",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2027-01-02 11:13",
-  "finished_kst": "2027-01-02 11:13",
+  "started_kst": "2027-01-02 12:03",
+  "finished_kst": "2027-01-02 12:03",
   "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
+  "summary": "오늘 올릴 카드 다 올림",
   "notes": [
-   "최고: 르브론 1쿼터 종료 버저비터 74점 (장면 33 / 선수 35 / 상황 2 / 팀 4 / 이야기 0), 점수 매긴 후보 6개"
+   "아직 진행 중 3경기"
   ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "52876796066",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-31 10:13",
-   "finished_kst": "2026-12-31 10:13",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 제일런 그린 멋진 덩크 62점 (장면 30 / 선수 28 / 상황 2 / 팀 2 / 이야기 0), 점수 매긴 후보 8개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "52883271192",
    "mode": "cards",
@@ -447,6 +434,19 @@
    "summary": "올릴 만한 하이라이트 없음",
    "notes": [
     "최고: 르브론 1쿼터 종료 버저비터 74점 (장면 33 / 선수 35 / 상황 2 / 팀 4 / 이야기 0), 점수 매긴 후보 6개"
+   ],
+   "posted": []
+  },
+  {
+   "run_id": "53239463701",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2027-01-02 12:03",
+   "finished_kst": "2027-01-02 12:03",
+   "result": "nothing",
+   "summary": "오늘 올릴 카드 다 올림",
+   "notes": [
+    "아직 진행 중 3경기"
    ],
    "posted": []
   }
