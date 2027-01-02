@@ -1,43 +1,19 @@
 {
- "updated_kst": "2027-01-02 13:20",
+ "updated_kst": "2027-01-02 13:21",
  "latest": {
-  "run_id": "53245638881",
-  "mode": "cards",
+  "run_id": "53246665060",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2027-01-02 13:03",
-  "finished_kst": "2027-01-02 13:20",
-  "result": "posted",
-  "summary": "카드 2장 올림",
+  "started_kst": "2027-01-02 13:20",
+  "finished_kst": "2027-01-02 13:21",
+  "result": "nothing",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "아직 진행 중 1경기"
+   "최고: 폴 조지 패스 연결에 이은 3점 71점 (장면 30 / 선수 28 / 상황 2 / 팀 6 / 이야기 5), 점수 매긴 후보 7개"
   ],
-  "posted": [
-   {
-    "kind": "card",
-    "title": "PHI 113 @ MIL 101",
-    "instagram": "https://www.instagram.com/p/DhrfC_tiavK/",
-    "threads": "https://www.threads.com/@nba.sosick/post/Dhre_tHDTXd"
-   },
-   {
-    "kind": "card",
-    "title": "DAL 114 @ HOU 104",
-    "instagram": "https://www.instagram.com/p/DhrgRQwibKi/",
-    "threads": "https://www.threads.com/@nba.sosick/post/DhrgPhQjUcN"
-   }
-  ]
+  "posted": []
  },
  "runs": [
-  {
-   "run_id": "52890872191",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-31 12:03",
-   "finished_kst": "2026-12-31 12:03",
-   "result": "nothing",
-   "summary": "끝난 경기 없음 (진행 중 5경기)",
-   "notes": [],
-   "posted": []
-  },
   {
    "run_id": "52892148493",
    "mode": "highlights",
@@ -484,6 +460,19 @@
      "threads": "https://www.threads.com/@nba.sosick/post/DhrgPhQjUcN"
     }
    ]
+  },
+  {
+   "run_id": "53246665060",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2027-01-02 13:20",
+   "finished_kst": "2027-01-02 13:21",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 폴 조지 패스 연결에 이은 3점 71점 (장면 30 / 선수 28 / 상황 2 / 팀 6 / 이야기 5), 점수 매긴 후보 7개"
+   ],
+   "posted": []
   }
  ]
 }
