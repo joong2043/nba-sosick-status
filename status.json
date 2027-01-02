@@ -1,39 +1,19 @@
 {
- "updated_kst": "2027-01-02 14:05",
+ "updated_kst": "2027-01-02 14:14",
  "latest": {
-  "run_id": "53251678848",
-  "mode": "cards",
+  "run_id": "53252704560",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2027-01-02 14:03",
-  "finished_kst": "2027-01-02 14:05",
+  "started_kst": "2027-01-02 14:13",
+  "finished_kst": "2027-01-02 14:14",
   "result": "nothing",
-  "summary": "이번엔 올린 것 없음",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [
-   "사진 못 찾아 다시 시도할 경기 1개"
+   "최고: 화이트 3점슛 58점 (장면 30 / 선수 20 / 상황 0 / 팀 6 / 이야기 2), 점수 매긴 후보 4개"
   ],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "52898302128",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-31 13:03",
-   "finished_kst": "2026-12-31 13:05",
-   "result": "posted",
-   "summary": "카드 1장 올림",
-   "notes": [
-    "아직 진행 중 3경기"
-   ],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "BOS 115 @ CHI 100",
-     "instagram": "https://www.instagram.com/p/DhmVABVDVAu/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhmU-JQjfxH"
-    }
-   ]
-  },
   {
    "run_id": "52899578925",
    "mode": "highlights",
@@ -471,6 +451,19 @@
    "summary": "이번엔 올린 것 없음",
    "notes": [
     "사진 못 찾아 다시 시도할 경기 1개"
+   ],
+   "posted": []
+  },
+  {
+   "run_id": "53252704560",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2027-01-02 14:13",
+   "finished_kst": "2027-01-02 14:14",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
+   "notes": [
+    "최고: 화이트 3점슛 58점 (장면 30 / 선수 20 / 상황 0 / 팀 6 / 이야기 2), 점수 매긴 후보 4개"
    ],
    "posted": []
   }
