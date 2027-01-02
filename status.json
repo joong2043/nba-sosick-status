@@ -1,32 +1,24 @@
 {
- "updated_kst": "2027-01-02 14:14",
+ "updated_kst": "2027-01-02 15:05",
  "latest": {
-  "run_id": "53252704560",
-  "mode": "highlights",
+  "run_id": "53257647412",
+  "mode": "cards",
   "dry_run": false,
-  "started_kst": "2027-01-02 14:13",
-  "finished_kst": "2027-01-02 14:14",
-  "result": "nothing",
-  "summary": "올릴 만한 하이라이트 없음",
-  "notes": [
-   "최고: 화이트 3점슛 58점 (장면 30 / 선수 20 / 상황 0 / 팀 6 / 이야기 2), 점수 매긴 후보 4개"
-  ],
-  "posted": []
+  "started_kst": "2027-01-02 15:03",
+  "finished_kst": "2027-01-02 15:05",
+  "result": "posted",
+  "summary": "카드 1장 올림",
+  "notes": [],
+  "posted": [
+   {
+    "kind": "card",
+    "title": "BOS 121 @ UTAH 107",
+    "instagram": "https://www.instagram.com/p/DhrsUyxDQ6l/",
+    "threads": "https://www.threads.com/@nba.sosick/post/DhrsR9VFppL"
+   }
+  ]
  },
  "runs": [
-  {
-   "run_id": "52899578925",
-   "mode": "highlights",
-   "dry_run": false,
-   "started_kst": "2026-12-31 13:13",
-   "finished_kst": "2026-12-31 13:13",
-   "result": "nothing",
-   "summary": "올릴 만한 하이라이트 없음",
-   "notes": [
-    "최고: 마카넨 앤드원 74점 (장면 30 / 선수 28 / 상황 12 / 팀 2 / 이야기 2), 점수 매긴 후보 8개"
-   ],
-   "posted": []
-  },
   {
    "run_id": "52905649282",
    "mode": "cards",
@@ -466,6 +458,24 @@
     "최고: 화이트 3점슛 58점 (장면 30 / 선수 20 / 상황 0 / 팀 6 / 이야기 2), 점수 매긴 후보 4개"
    ],
    "posted": []
+  },
+  {
+   "run_id": "53257647412",
+   "mode": "cards",
+   "dry_run": false,
+   "started_kst": "2027-01-02 15:03",
+   "finished_kst": "2027-01-02 15:05",
+   "result": "posted",
+   "summary": "카드 1장 올림",
+   "notes": [],
+   "posted": [
+    {
+     "kind": "card",
+     "title": "BOS 121 @ UTAH 107",
+     "instagram": "https://www.instagram.com/p/DhrsUyxDQ6l/",
+     "threads": "https://www.threads.com/@nba.sosick/post/DhrsR9VFppL"
+    }
+   ]
   }
  ]
 }
