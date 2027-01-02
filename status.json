@@ -1,35 +1,17 @@
 {
- "updated_kst": "2027-01-02 16:40",
+ "updated_kst": "2027-01-02 16:43",
  "latest": {
-  "run_id": "53267408529",
-  "mode": "cards",
+  "run_id": "53267700346",
+  "mode": "highlights",
   "dry_run": false,
-  "started_kst": "2027-01-02 16:40",
-  "finished_kst": "2027-01-02 16:40",
+  "started_kst": "2027-01-02 16:43",
+  "finished_kst": "2027-01-02 16:43",
   "result": "nothing",
-  "summary": "오늘 올릴 카드 다 올림",
+  "summary": "올릴 만한 하이라이트 없음",
   "notes": [],
   "posted": []
  },
  "runs": [
-  {
-   "run_id": "52912867239",
-   "mode": "cards",
-   "dry_run": false,
-   "started_kst": "2026-12-31 15:03",
-   "finished_kst": "2026-12-31 15:05",
-   "result": "posted",
-   "summary": "카드 1장 올림",
-   "notes": [],
-   "posted": [
-    {
-     "kind": "card",
-     "title": "HOU 105 @ GS 106",
-     "instagram": "https://www.instagram.com/p/DhmirSFjO59/",
-     "threads": "https://www.threads.com/@nba.sosick/post/DhmipfpFdiq"
-    }
-   ]
-  },
   {
    "run_id": "52926834282",
    "mode": "cards",
@@ -450,6 +432,17 @@
    "finished_kst": "2027-01-02 16:40",
    "result": "nothing",
    "summary": "오늘 올릴 카드 다 올림",
+   "notes": [],
+   "posted": []
+  },
+  {
+   "run_id": "53267700346",
+   "mode": "highlights",
+   "dry_run": false,
+   "started_kst": "2027-01-02 16:43",
+   "finished_kst": "2027-01-02 16:43",
+   "result": "nothing",
+   "summary": "올릴 만한 하이라이트 없음",
    "notes": [],
    "posted": []
   }
